@@ -1,17 +1,20 @@
 Connector Classes
 =================
 
-The connector classes provide message communication using nng.
+The connector classes provide message communication using nng, over TCP, IPC
+or TLS.
 
-Most of the nng patterns have been wrapped in a class structure
-with a common interface to allow easy swapping out of network methods.
-   
+Most of the nng patterns are wrapped in a class structure with a common
+interface (``start``, ``write``, ``read``) to allow easy swapping of network
+methods.
+
 Base
 ----
 
 - :ref:`exhale_class_classO3DS_1_1Connector`
-- :ref:`exhale_class_classO3DS_1_1BlockingConnector`
+- :ref:`exhale_class_classO3DS_1_1BlockingNngConnector`
 - :ref:`exhale_class_classO3DS_1_1AsyncConnector`
+- :ref:`exhale_class_classO3DS_1_1AsyncNngConnector`
 
 Async
 -----
@@ -22,6 +25,8 @@ Async
 - :ref:`exhale_class_classO3DS_1_1AsyncReply`
 - :ref:`exhale_class_classO3DS_1_1AsyncPublisher`
 - :ref:`exhale_class_classO3DS_1_1AsyncPipeline`
+- :ref:`exhale_class_classO3DS_1_1AsyncPipelinePush`
+- :ref:`exhale_class_classO3DS_1_1AsyncPipelinePull`
 - :ref:`exhale_class_classO3DS_1_1AsyncPair`
 - :ref:`exhale_class_classO3DS_1_1AsyncPairClient`
 - :ref:`exhale_class_classO3DS_1_1AsyncPairServer`
@@ -29,8 +34,8 @@ Async
 Blocking
 --------
 
-- :ref:`exhale_class_classO3DS_1_1Push`
-- :ref:`exhale_class_classO3DS_1_1Pull`
+- :ref:`exhale_class_classO3DS_1_1PipelinePush`
+- :ref:`exhale_class_classO3DS_1_1PipelinePull`
 - :ref:`exhale_class_classO3DS_1_1ClientPair`
 - :ref:`exhale_class_classO3DS_1_1ServerPair`
 - :ref:`exhale_class_classO3DS_1_1Publisher`

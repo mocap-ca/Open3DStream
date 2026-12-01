@@ -1,5 +1,5 @@
 project = 'Open3DStream'
-copyright = '2022, Alastair Macleod'
+copyright = '2022-2026, Alastair Macleod'
 author = 'Alastair Macleod'
 
 extensions = [ "breathe", "exhale", "sphinx.ext.autosectionlabel", "sphinx.ext.graphviz", "sphinx.ext.autodoc"]

@@ -1,6 +1,12 @@
 Model
 =====
-      
+
+Context
+-------
+
+- :ref:`exhale_class_classO3DS_1_1Context`
+- :ref:`exhale_class_classO3DS_1_1ConversionContext`
+
 Transform
 ---------
 
@@ -17,5 +23,9 @@ Subject
 -------
 
 - :ref:`exhale_class_classO3DS_1_1Subject`
+- :ref:`exhale_class_classO3DS_1_1PerformerSubject`
+- :ref:`exhale_class_classO3DS_1_1RigidbodySubject`
+- :ref:`exhale_class_classO3DS_1_1CameraSubject`
+- :ref:`exhale_class_classO3DS_1_1CurveSubject`
 - :ref:`exhale_class_classO3DS_1_1SubjectList`
-- :ref:`exhale_class_classO3DS_1_1`
+- :ref:`exhale_struct_structO3DS_1_1TimeEnvelope`

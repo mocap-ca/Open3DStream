@@ -4,6 +4,8 @@ Versions are wire-protocol versions (`O3DS_VERSION_TAG` in `CMakeLists.txt`).
 
 ## Unreleased
 
+- Documentation: refreshed the Sphinx pages (connector and model class lists,
+  app usage, plugins, getting started) and removed references to missing pages.
 - Repository tidy-up:
   - Removed the Repeater and XSensTest apps, the xsens parser and the unbuilt
     websocket connector.
