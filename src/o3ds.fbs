@@ -127,6 +127,33 @@ table CameraUpdate {
   aperture:float;         // f-stop
 }
 
+// --- Named curves ------------------------------------------------------------
+// A set of named float values per frame - a face's blendshape weights, for
+// one. Not a transform: no unit, no coordinate conversion; the values go
+// through as sent.
+//
+// uuid is the subject the curves belong to. When a performer, rigidbody or
+// camera in the same stream has that uuid, the curves are that subject's
+// (one subject on the receiver, transforms and curves). When none does, the
+// curves are a subject of their own, with this name.
+//
+// Curves is the static half (sent in a full packet, or when the names
+// change); CurvesUpdate the per-frame half: every value, in the order of the
+// names, every frame (no delta threshold - a face is a sample, not a pose that
+// may be unchanged). A receiver ignores an update whose count is not the
+// count of the names it holds.
+
+table Curves {
+  uuid:string;
+  name:string;
+  names:[string];
+}
+
+table CurvesUpdate {
+  uuid:string;
+  values:[float];
+}
+
 // --- Roster --------------------------------------------------------------------
 // One subject a sender's roster lists. See SubjectList.roster.
 
@@ -242,6 +269,13 @@ table SubjectList {
   roster_version:ubyte;    // 0 = this packet carries no roster
   sender_id:string;        // the sending instance; a receiver keeps one roster per sender
   roster:[RosterEntry];
+
+  // --- Named curves (1.0.7) --------------------------------------------------
+  // See Curves above. Appended, so a receiver built before them reads the rest
+  // of the packet unchanged and never sees the curves; a packet carrying only
+  // a curves subject reads to it as a packet with no subjects.
+  curves:        [Curves];
+  curve_updates: [CurvesUpdate];
 }
 
 root_type SubjectList;

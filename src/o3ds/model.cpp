@@ -631,6 +631,24 @@ namespace O3DS
 		mUuid.clear();
 		mReference = nullptr;
 		mError.clear();
+		mCurveNames.clear();
+		mCurveValues.clear();
+	}
+
+	flatbuffers::Offset<O3DS::Data::Curves> Subject::serializeCurves(flatbuffers::FlatBufferBuilder& builder)
+	{
+		auto uuid = builder.CreateString(mUuid);
+		auto name = builder.CreateString(mName);
+		auto names = builder.CreateVectorOfStrings(mCurveNames);
+		return O3DS::Data::CreateCurves(builder, uuid, name, names);
+	}
+
+	flatbuffers::Offset<O3DS::Data::CurvesUpdate> Subject::serializeCurvesUpdate(flatbuffers::FlatBufferBuilder& builder, size_t& count)
+	{
+		auto uuid = builder.CreateString(mUuid);
+		auto values = builder.CreateVector(mCurveValues);
+		++count;
+		return O3DS::Data::CreateCurvesUpdate(builder, uuid, values);
 	}
 
 	void Subject::update()
@@ -645,6 +663,12 @@ namespace O3DS
 
 	bool Subject::calcMatrices(O3DS::ConversionContext* conv)
 	{
+		// A curve set has no transforms, so no root - not an error. Without
+		// this, one curves subject would fail the parse of every packet,
+		// because SubjectList::parse() checks the whole list.
+		if (mTransforms.mItems.empty() && dynamic_cast<CurveSubject*>(this))
+			return true;
+
 		for (Transform* transform : this->mTransforms)
 		{
 			if (!transform->allFinite())
@@ -1021,9 +1045,16 @@ namespace O3DS
 		double timestamp,
 		flatbuffers::Offset<flatbuffers::String> timecode,
 		const Context& context,
-		const TimeEnvelope& env)
+		const TimeEnvelope& env,
+		flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::Curves>>>         curves,
+		flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::CurvesUpdate>>>   curveUpdates)
 	{
 		O3DS::Data::SubjectListBuilder b(builder);
+
+		// Only when there are any, so a packet with no curves is byte for
+		// byte what a 1.0.6 sender wrote.
+		if (!curves.IsNull())            b.add_curves(curves);
+		if (!curveUpdates.IsNull())      b.add_curve_updates(curveUpdates);
 
 		if (!performers.IsNull())        b.add_performers(performers);
 		if (!performerUpdates.IsNull())  b.add_performer_updates(performerUpdates);
@@ -1099,11 +1130,20 @@ namespace O3DS
 		std::vector<flatbuffers::Offset<O3DS::Data::RigidbodyUpdate>> outRigidbodyUpdates;
 		std::vector<flatbuffers::Offset<O3DS::Data::CameraUpdate>>    outCameraUpdates;
 
+		std::vector<flatbuffers::Offset<O3DS::Data::Curves>>          outCurves;
+		std::vector<flatbuffers::Offset<O3DS::Data::CurvesUpdate>>    outCurveUpdates;
+
 		size_t count = 0;
 
 		for (const auto& subject : mItems)
 		{
 			if (subject->mEnabled) {
+				// Curves first, for any kind: a CurveSubject is only these.
+				if (subject->hasCurves()) {
+					outCurves.push_back(subject->serializeCurves(builder));
+					outCurveUpdates.push_back(subject->serializeCurvesUpdate(builder, count));
+				}
+
 				CameraSubject* cameraSubject = dynamic_cast<CameraSubject*>(subject.get());
 				if (cameraSubject) {
 					outCameras.push_back(cameraSubject->serialize(builder));
@@ -1137,12 +1177,20 @@ namespace O3DS
 		auto ovRigidbodyUpdates = builder.CreateVector(outRigidbodyUpdates);
 		auto ovCameraUpdates = builder.CreateVector(outCameraUpdates);
 
+		flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::Curves>>> ovCurves;
+		flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::CurvesUpdate>>> ovCurveUpdates;
+		if (!outCurves.empty()) {
+			ovCurves = builder.CreateVector(outCurves);
+			ovCurveUpdates = builder.CreateVector(outCurveUpdates);
+		}
+
 		auto root = createRoot(builder,
 			oPerformers, ovPerformerUpdates,
 			oRigidbodies, ovRigidbodyUpdates,
 			oCameras, ovCameraUpdates,
 			timestamp, oTimecode,
-			this->mContext, this->mTimeEnvelope);
+			this->mContext, this->mTimeEnvelope,
+			ovCurves, ovCurveUpdates);
 
 		builder.Finish(root);
 
@@ -1200,10 +1248,14 @@ namespace O3DS
 		std::vector<flatbuffers::Offset<O3DS::Data::PerformerUpdate>> outPerformerUpdates;
 		std::vector<flatbuffers::Offset<O3DS::Data::RigidbodyUpdate>> outRigidbodyUpdates;
 		std::vector<flatbuffers::Offset<O3DS::Data::CameraUpdate>>    outCameraUpdates;
+		std::vector<flatbuffers::Offset<O3DS::Data::CurvesUpdate>>    outCurveUpdates;
 
 		for (auto& subject : this->mItems)
 		{
 			if (subject->mEnabled) {
+				if (subject->hasCurves()) {
+					outCurveUpdates.push_back(subject->serializeCurvesUpdate(builder, count));
+				}
 				auto cameraSubject = dynamic_cast<CameraSubject*>(subject.get());
 				if (cameraSubject) {
 					outCameraUpdates.push_back(cameraSubject->serializeUpdate(builder, count, mDeltaThreshold));
@@ -1226,6 +1278,11 @@ namespace O3DS
 		auto ovRigidbodyUpdates = builder.CreateVector(outRigidbodyUpdates);
 		auto ovCameraUpdates = builder.CreateVector(outCameraUpdates);
 
+		flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::CurvesUpdate>>> ovCurveUpdates;
+		if (!outCurveUpdates.empty()) {
+			ovCurveUpdates = builder.CreateVector(outCurveUpdates);
+		}
+
 		auto oTimecode = builder.CreateString(timecode);
 
 		auto root = createRoot(builder,
@@ -1233,7 +1290,8 @@ namespace O3DS
 			0, ovRigidbodyUpdates,
 			0, ovCameraUpdates,
 			timestamp, oTimecode,
-			this->mContext, this->mTimeEnvelope);
+			this->mContext, this->mTimeEnvelope,
+			0, ovCurveUpdates);
 
 		builder.Finish(root);
 
@@ -1477,6 +1535,66 @@ namespace O3DS
 				auto camera = this->findSubjectByUuid<CameraSubject>(uuid);
 				if (camera) {
 					camera->parseUpdate(inCam);
+					mPacketUuids.insert(uuid);
+				}
+			}
+		}
+
+		// Curves after every other kind, so a curve set whose uuid a
+		// performer, rigidbody or camera in this packet (or an earlier one)
+		// carries lands on that subject. Any other uuid is a curve set of its
+		// own (CurveSubject).
+		if (auto curves_data = root->curves())
+		{
+			for (uint32_t i = 0; i < curves_data->size(); i++)
+			{
+				auto inCurves = curves_data->Get(i);
+				if (!inCurves->uuid())
+					continue;
+				std::string uuid = inCurves->uuid()->str();
+
+				Subject* subject = this->findSubjectByUuid<Subject>(uuid);
+				if (!subject) {
+					subject = this->findOrAddSubject<CurveSubject>(uuid);
+				}
+				if (dynamic_cast<CurveSubject*>(subject) && inCurves->name()) {
+					subject->mName = inCurves->name()->str();
+				}
+
+				std::vector<std::string> names;
+				if (auto inNames = inCurves->names()) {
+					names.reserve(inNames->size());
+					for (uint32_t k = 0; k < inNames->size(); k++) {
+						auto n = inNames->Get(k);
+						names.push_back(n ? n->str() : std::string());
+					}
+				}
+				if (names != subject->mCurveNames) {
+					subject->mCurveNames = std::move(names);
+					subject->mCurveValues.assign(subject->mCurveNames.size(), 0.0f);
+				}
+				mPacketUuids.insert(uuid);
+			}
+		}
+
+		if (auto curve_updates = root->curve_updates())
+		{
+			for (uint32_t i = 0; i < curve_updates->size(); i++)
+			{
+				auto inUpdate = curve_updates->Get(i);
+				if (!inUpdate->uuid() || !inUpdate->values())
+					continue;
+				std::string uuid = inUpdate->uuid()->str();
+
+				// Values only for a subject whose names arrived, and only in
+				// their count: an update before the first full packet, or one
+				// from before a names change, has no order to be read in.
+				Subject* subject = this->findSubjectByUuid<Subject>(uuid);
+				auto values = inUpdate->values();
+				if (subject && !subject->mCurveNames.empty()
+					&& values->size() == subject->mCurveNames.size())
+				{
+					subject->mCurveValues.assign(values->begin(), values->end());
 					mPacketUuids.insert(uuid);
 				}
 			}

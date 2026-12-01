@@ -13,6 +13,18 @@ Versions are wire-protocol versions (`O3DS_VERSION_TAG` in `CMakeLists.txt`).
   - FbxStream finds the FBX SDK through `FBX_SDK_ROOT` and is skipped if the
     SDK is missing.
 
+## 1.0.7
+
+- Named curves: `Curves {uuid, name, names}` and `CurvesUpdate {uuid, values}`,
+  appended to `SubjectList` as `curves` and `curve_updates`. Curves under the
+  uuid of a performer, rigidbody or camera belong to that subject; under any
+  other uuid they are a subject of their own (`CurveSubject`). Every value is
+  sent every packet, in the order of the names.
+- `Subject::mCurveNames` / `mCurveValues` on every subject; a `CurveSubject`
+  with no transforms passes `calcMatrices()`.
+- Additive: a 1.0.6 receiver reads a 1.0.7 packet unchanged and never sees the
+  curves. A packet with no curves is unchanged.
+
 ## 1.0.6
 
 - `Subject::parse()` clears its own transform list. This is a receiver-side

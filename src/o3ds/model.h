@@ -357,6 +357,29 @@ namespace O3DS
 
 		//! Set to false to tell the parse to skip this subject while encoding.
 		bool mEnabled;
+
+		//! Named float curves (o3ds.fbs Curves / CurvesUpdate), e.g. a face's
+		//! blendshape weights. Any subject can carry them: on the wire they
+		//! go under this subject's uuid, so a receiver puts them on the same
+		//! subject. mCurveValues is in the order of mCurveNames; a subject
+		//! with no names sends no curves. The values are sent whole every
+		//! packet (no delta threshold) and are not checked by allFinite():
+		//! they are not a transform, and one odd curve must not stop the
+		//! stream of every subject.
+		std::vector<std::string> mCurveNames;
+		std::vector<float>       mCurveValues;
+
+		//! The static half: uuid, name, curve names. Only when mCurveNames is
+		//! not empty.
+		flatbuffers::Offset<O3DS::Data::Curves> serializeCurves(flatbuffers::FlatBufferBuilder& builder);
+
+		//! The per-frame half: every value. Counts one in 'count' (so an
+		//! update carrying only curves is still a packet). Only when
+		//! mCurveValues has one value per name.
+		flatbuffers::Offset<O3DS::Data::CurvesUpdate> serializeCurvesUpdate(flatbuffers::FlatBufferBuilder& builder, size_t& count);
+
+		//! True when this subject has curves to send.
+		bool hasCurves() const { return !mCurveNames.empty() && mCurveValues.size() == mCurveNames.size(); }
 	};
 
 
@@ -456,6 +479,22 @@ namespace O3DS
 
 		//! Aperture in f-stops
 		float aperture;
+	};
+
+
+
+	/*! \class CurveSubject model.h o3ds/model.h
+	 * A subject that is only its curves: on the wire a Curves entry whose uuid
+	 * no performer, rigidbody or camera carries. Its transforms, if a sender
+	 * gives it any, are never serialized; on a receiver it has none, and
+	 * calcMatrices() passes it (no root is not an error for a curve set). */
+	//! Named curves on their own, e.g. a face.
+	class CurveSubject : public Subject
+	{
+	public:
+		CurveSubject(void* ref = nullptr) : Subject(ref) {}
+		CurveSubject(const std::string& name, const std::string& uuid, void* ref = nullptr)
+			: Subject(name, uuid, ref) {}
 	};
 
 

@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION  3.13)
 
 # Wire protocol version. See CHANGELOG.md for what changed in each version.
-set(O3DS_VERSION_TAG "1.0.6")
+set(O3DS_VERSION_TAG "1.0.7")
 
 project(Open3DStream VERSION ${O3DS_VERSION_TAG} LANGUAGES C CXX)
 
