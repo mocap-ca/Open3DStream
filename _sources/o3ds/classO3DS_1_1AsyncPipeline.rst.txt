@@ -18,8 +18,8 @@ Base Type
 Derived Types
 *************
 
-- ``public O3DS::AsyncClient`` (:ref:`exhale_class_classO3DS_1_1AsyncClient`)
-- ``public O3DS::AsyncServer`` (:ref:`exhale_class_classO3DS_1_1AsyncServer`)
+- ``public O3DS::AsyncPipelinePull`` (:ref:`exhale_class_classO3DS_1_1AsyncPipelinePull`)
+- ``public O3DS::AsyncPipelinePush`` (:ref:`exhale_class_classO3DS_1_1AsyncPipelinePush`)
 
 
 Class Documentation

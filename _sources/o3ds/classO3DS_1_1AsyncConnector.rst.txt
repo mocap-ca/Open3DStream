@@ -15,11 +15,10 @@ Base Type
 - ``public O3DS::Connector`` (:ref:`exhale_class_classO3DS_1_1Connector`)
 
 
-Derived Types
-*************
+Derived Type
+************
 
 - ``public O3DS::AsyncNngConnector`` (:ref:`exhale_class_classO3DS_1_1AsyncNngConnector`)
-- ``public O3DS::Websocket`` (:ref:`exhale_class_classO3DS_1_1Websocket`)
 
 
 Class Documentation

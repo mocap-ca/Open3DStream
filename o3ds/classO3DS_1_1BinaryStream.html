@@ -1,0 +1,356 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class BinaryStream &mdash; Open3DStream  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Class BlockingNngConnector" href="classO3DS_1_1BlockingNngConnector.html" />
+    <link rel="prev" title="Class AsyncSubscriber" href="classO3DS_1_1AsyncSubscriber.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Open3DStream
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../background.html">Background</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../downloads.html">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../connectors.html">Connector Classes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../model.html">Model</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../utilities.html">Utilities</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="o3ds.html">Reference</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="o3ds.html#class-hierarchy">Class Hierarchy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="o3ds.html#file-hierarchy">File Hierarchy</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="o3ds.html#full-api">Full API</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#namespaces">Namespaces</a></li>
+<li class="toctree-l3 current"><a class="reference internal" href="o3ds.html#classes-and-structs">Classes and Structs</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1BuilderSet.html">Struct BuilderSet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1SubjectList_1_1iterator.html">Struct SubjectList::iterator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1SubjectList_1_1RosterEntry.html">Struct SubjectList::RosterEntry</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1TransformList_1_1iterator.html">Struct TransformList::iterator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structwork.html">Struct work</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncConnector.html">Class AsyncConnector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncNngConnector.html">Class AsyncNngConnector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPair.html">Class AsyncPair</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPairClient.html">Class AsyncPairClient</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPairServer.html">Class AsyncPairServer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipeline.html">Class AsyncPipeline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipelinePull.html">Class AsyncPipelinePull</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipelinePush.html">Class AsyncPipelinePush</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPublisher.html">Class AsyncPublisher</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncReply.html">Class AsyncReply</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncRequest.html">Class AsyncRequest</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncRequestReply.html">Class AsyncRequestReply</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncSubscriber.html">Class AsyncSubscriber</a></li>
+<li class="toctree-l4 current"><a class="current reference internal" href="#">Class BinaryStream</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1BlockingNngConnector.html">Class BlockingNngConnector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CameraBuilder.html">Class CameraBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CameraSubject.html">Class CameraSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ClientPair.html">Class ClientPair</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Connector.html">Class Connector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Context.html">Class Context</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ConversionContext.html">Class ConversionContext</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CurveSubject.html">Class CurveSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1JointBuilder.html">Class JointBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PerformerSubject.html">Class PerformerSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PipelinePull.html">Class PipelinePull</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PipelinePush.html">Class PipelinePush</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Publisher.html">Class Publisher</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Reply.html">Class Reply</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Request.html">Class Request</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1RigidbodyBuilder.html">Class RigidbodyBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1RigidbodySubject.html">Class RigidbodySubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ServerPair.html">Class ServerPair</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Socket.html">Class Socket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SocketAddress.html">Class SocketAddress</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SocketException.html">Class SocketException</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1StreamException.html">Class StreamException</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Subject.html">Class Subject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SubjectList.html">Class SubjectList</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Subscriber.html">Class Subscriber</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TcpSocket.html">Class TcpSocket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="class_structO3DS_1_1TimeEnvelope.html">Class TimeEnvelope</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Transform.html">Class Transform</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformBuilder.html">Class TransformBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformComponent.html">Class TransformComponent</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformList.html">Class TransformList</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformMatrix.html">Class TransformMatrix</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformRotation.html">Class TransformRotation</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformScale.html">Class TransformScale</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformTranslation.html">Class TransformTranslation</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1UdpSocket.html">Class UdpSocket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classStarts.html">Class Starts</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpCombiner.html">Class UdpCombiner</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpFragmenter.html">Class UdpFragmenter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpMapper.html">Class UdpMapper</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#enums">Enums</a></li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#functions">Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#defines">Defines</a></li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#typedefs">Typedefs</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../license.html">License</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Open3DStream</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="o3ds.html">Reference</a></li>
+      <li class="breadcrumb-item active">Class BinaryStream</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/o3ds/classO3DS_1_1BinaryStream.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="class-binarystream">
+<span id="exhale-class-classo3ds-1-1binarystream"></span><h1>Class BinaryStream<a class="headerlink" href="#class-binarystream" title="Link to this heading"></a></h1>
+<ul class="simple">
+<li><p>Defined in <a class="reference internal" href="file_src_o3ds_binary_stream.h.html#file-src-o3ds-binary-stream-h"><span class="std std-ref">File binary_stream.h</span></a></p></li>
+</ul>
+<section id="inheritance-relationships">
+<h2>Inheritance Relationships<a class="headerlink" href="#inheritance-relationships" title="Link to this heading"></a></h2>
+<section id="base-type">
+<h3>Base Type<a class="headerlink" href="#base-type" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">std::vector&lt;</span> <span class="pre">uint8_t</span> <span class="pre">&gt;</span></code></p></li>
+</ul>
+</section>
+</section>
+<section id="class-documentation">
+<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Link to this heading"></a></h2>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStreamE">
+<span id="_CPPv3N4O3DS12BinaryStreamE"></span><span id="_CPPv2N4O3DS12BinaryStreamE"></span><span id="O3DS::BinaryStream"></span><span class="target" id="classO3DS_1_1BinaryStream"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">BinaryStream</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="p"><span class="pre">&gt;</span></span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStreamE" title="Link to this definition"></a><br /></dt>
+<dd><div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream12BinaryStreamEv">
+<span id="_CPPv3N4O3DS12BinaryStream12BinaryStreamEv"></span><span id="_CPPv2N4O3DS12BinaryStream12BinaryStreamEv"></span><span id="O3DS::BinaryStream::BinaryStream"></span><span class="target" id="classO3DS_1_1BinaryStream_1abb1ad3d100e8d6a93e5dc67de1bb1da9"></span><span class="sig-name descname"><span class="n"><span class="pre">BinaryStream</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream12BinaryStreamEv" title="Link to this definition"></a><br /></dt>
+<dd><p>Holds a character array and allows traversing and popping typed values from it. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream12BinaryStreamEP7uint8_t6size_t">
+<span id="_CPPv3N4O3DS12BinaryStream12BinaryStreamEP7uint8_t6size_t"></span><span id="_CPPv2N4O3DS12BinaryStream12BinaryStreamEP7uint8_t6size_t"></span><span id="O3DS::BinaryStream::BinaryStream__uint8_tP.s"></span><span class="target" id="classO3DS_1_1BinaryStream_1ada0d576f4c50521d137af587b80a7d89"></span><span class="sig-name descname"><span class="n"><span class="pre">BinaryStream</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">data</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">len</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream12BinaryStreamEP7uint8_t6size_t" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream4doneEv">
+<span id="_CPPv3N4O3DS12BinaryStream4doneEv"></span><span id="_CPPv2N4O3DS12BinaryStream4doneEv"></span><span id="O3DS::BinaryStream::done"></span><span class="target" id="classO3DS_1_1BinaryStream_1a6029fb81225d66a767ff9b5a2aca6d38"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">done</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream4doneEv" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream3posEv">
+<span id="_CPPv3N4O3DS12BinaryStream3posEv"></span><span id="_CPPv2N4O3DS12BinaryStream3posEv"></span><span id="O3DS::BinaryStream::pos"></span><span class="target" id="classO3DS_1_1BinaryStream_1a398a060ab3f42f8427d94cd243f53cf8"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="p"><span class="pre">&gt;</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">iterator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">pos</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream3posEv" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream5clearEv">
+<span id="_CPPv3N4O3DS12BinaryStream5clearEv"></span><span id="_CPPv2N4O3DS12BinaryStream5clearEv"></span><span id="O3DS::BinaryStream::clear"></span><span class="target" id="classO3DS_1_1BinaryStream_1a8dc057095480405e1396c3f7136c266b"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">clear</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream5clearEv" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream4peekEP7uint8_t6size_t">
+<span id="_CPPv3N4O3DS12BinaryStream4peekEP7uint8_t6size_t"></span><span id="_CPPv2N4O3DS12BinaryStream4peekEP7uint8_t6size_t"></span><span id="O3DS::BinaryStream::peek__uint8_tP.s"></span><span class="target" id="classO3DS_1_1BinaryStream_1adad7ed40922f0f251864f3fbcfdaf5af"></span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">peek</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">data</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">dataSize</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream4peekEP7uint8_t6size_t" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream3getEPv6size_tPKc">
+<span id="_CPPv3N4O3DS12BinaryStream3getEPv6size_tPKc"></span><span id="_CPPv2N4O3DS12BinaryStream3getEPv6size_tPKc"></span><span id="O3DS::BinaryStream::get__voidP.s.cCP"></span><span class="target" id="classO3DS_1_1BinaryStream_1afe008c8904c8580ca57338d73ee14f73"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">buf</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">len</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">msg</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream3getEPv6size_tPKc" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream4pushEPv6size_t">
+<span id="_CPPv3N4O3DS12BinaryStream4pushEPv6size_t"></span><span id="_CPPv2N4O3DS12BinaryStream4pushEPv6size_t"></span><span id="O3DS::BinaryStream::push__voidP.s"></span><span class="target" id="classO3DS_1_1BinaryStream_1a36b74a0823888ed9b98e20f4f3ca7ffb"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">push</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">buf</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">len</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream4pushEPv6size_t" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream3getERfPKc">
+<span id="_CPPv3N4O3DS12BinaryStream3getERfPKc"></span><span id="_CPPv2N4O3DS12BinaryStream3getERfPKc"></span><span id="O3DS::BinaryStream::get__floatR.cCP"></span><span class="target" id="classO3DS_1_1BinaryStream_1a1de83c1aa17683676de9c71183a74976"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">float</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">value</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">msg</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream3getERfPKc" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream4pushEf">
+<span id="_CPPv3N4O3DS12BinaryStream4pushEf"></span><span id="_CPPv2N4O3DS12BinaryStream4pushEf"></span><span id="O3DS::BinaryStream::push__float"></span><span class="target" id="classO3DS_1_1BinaryStream_1a5a9cca32d7a52aae011a2d98685f605d"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">push</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">float</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">value</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream4pushEf" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream3getERdPKc">
+<span id="_CPPv3N4O3DS12BinaryStream3getERdPKc"></span><span id="_CPPv2N4O3DS12BinaryStream3getERdPKc"></span><span id="O3DS::BinaryStream::get__doubleR.cCP"></span><span class="target" id="classO3DS_1_1BinaryStream_1a1466fb1f23fde20df632b822f939c55b"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">value</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">msg</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream3getERdPKc" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream4pushEd">
+<span id="_CPPv3N4O3DS12BinaryStream4pushEd"></span><span id="_CPPv2N4O3DS12BinaryStream4pushEd"></span><span id="O3DS::BinaryStream::push__double"></span><span class="target" id="classO3DS_1_1BinaryStream_1a11254c6a814dafe9f4a5db77f5e7d067"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">push</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">value</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream4pushEd" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream3getER8uint16_tPKc">
+<span id="_CPPv3N4O3DS12BinaryStream3getER8uint16_tPKc"></span><span id="_CPPv2N4O3DS12BinaryStream3getER8uint16_tPKc"></span><span id="O3DS::BinaryStream::get__uint16_tR.cCP"></span><span class="target" id="classO3DS_1_1BinaryStream_1a3c2f293d3b9215695e326553142bd4dc"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uint16_t</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">value</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">msg</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream3getER8uint16_tPKc" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream4pushE8uint16_t">
+<span id="_CPPv3N4O3DS12BinaryStream4pushE8uint16_t"></span><span id="_CPPv2N4O3DS12BinaryStream4pushE8uint16_t"></span><span id="O3DS::BinaryStream::push__uint16_t"></span><span class="target" id="classO3DS_1_1BinaryStream_1a2ab728f15fa718086010324e49795e8a"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">push</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uint16_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">value</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream4pushE8uint16_t" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream3getER8uint32_tPKc">
+<span id="_CPPv3N4O3DS12BinaryStream3getER8uint32_tPKc"></span><span id="_CPPv2N4O3DS12BinaryStream3getER8uint32_tPKc"></span><span id="O3DS::BinaryStream::get__uint32_tR.cCP"></span><span class="target" id="classO3DS_1_1BinaryStream_1a1b8d8b55a8168ed398592e6403841b03"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">value</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">msg</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream3getER8uint32_tPKc" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream4pushE8uint32_t">
+<span id="_CPPv3N4O3DS12BinaryStream4pushE8uint32_t"></span><span id="_CPPv2N4O3DS12BinaryStream4pushE8uint32_t"></span><span id="O3DS::BinaryStream::push__uint32_t"></span><span class="target" id="classO3DS_1_1BinaryStream_1ae9babada0c7a21f501d4f363da117631"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">push</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">value</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream4pushE8uint32_t" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream3getER8uint64_tPKc">
+<span id="_CPPv3N4O3DS12BinaryStream3getER8uint64_tPKc"></span><span id="_CPPv2N4O3DS12BinaryStream3getER8uint64_tPKc"></span><span id="O3DS::BinaryStream::get__uint64_tR.cCP"></span><span class="target" id="classO3DS_1_1BinaryStream_1abca1bac61a4a8ebd04a5fd6bb507f116"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uint64_t</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">value</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">msg</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream3getER8uint64_tPKc" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream4pushE8uint64_t">
+<span id="_CPPv3N4O3DS12BinaryStream4pushE8uint64_t"></span><span id="_CPPv2N4O3DS12BinaryStream4pushE8uint64_t"></span><span id="O3DS::BinaryStream::push__uint64_t"></span><span class="target" id="classO3DS_1_1BinaryStream_1a4df00a4e6f2aee1c320b4d8303c457b9"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">push</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uint64_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">value</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream4pushE8uint64_t" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream3getER7uint8_tPKc">
+<span id="_CPPv3N4O3DS12BinaryStream3getER7uint8_tPKc"></span><span id="_CPPv2N4O3DS12BinaryStream3getER7uint8_tPKc"></span><span id="O3DS::BinaryStream::get__uint8_tR.cCP"></span><span class="target" id="classO3DS_1_1BinaryStream_1a486b0b32a6ad80ebe1752618059b45ca"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">value</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">msg</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream3getER7uint8_tPKc" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream4pushE7uint8_t">
+<span id="_CPPv3N4O3DS12BinaryStream4pushE7uint8_t"></span><span id="_CPPv2N4O3DS12BinaryStream4pushE7uint8_t"></span><span id="O3DS::BinaryStream::push__uint8_t"></span><span class="target" id="classO3DS_1_1BinaryStream_1ae3373e6c707b05b440b1fcfbf39036d8"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">push</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">value</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream4pushE7uint8_t" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream3getERNSt6vectorI7uint8_tEEPKc">
+<span id="_CPPv3N4O3DS12BinaryStream3getERNSt6vectorI7uint8_tEEPKc"></span><span id="_CPPv2N4O3DS12BinaryStream3getERNSt6vectorI7uint8_tEEPKc"></span><span id="O3DS::BinaryStream::get__std::vector:uint8_t:R.cCP"></span><span class="target" id="classO3DS_1_1BinaryStream_1a33d0f2881f45372ff02317c0b671181b"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">value</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">msg</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream3getERNSt6vectorI7uint8_tEEPKc" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream4pushENSt6vectorI7uint8_tEE">
+<span id="_CPPv3N4O3DS12BinaryStream4pushENSt6vectorI7uint8_tEE"></span><span id="_CPPv2N4O3DS12BinaryStream4pushENSt6vectorI7uint8_tEE"></span><span id="O3DS::BinaryStream::push__std::vector:uint8_t:"></span><span class="target" id="classO3DS_1_1BinaryStream_1a25411ec95d046f6d82a311694324ef53"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">push</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">value</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream4pushENSt6vectorI7uint8_tEE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream3getERNSt6stringEPKc">
+<span id="_CPPv3N4O3DS12BinaryStream3getERNSt6stringEPKc"></span><span id="_CPPv2N4O3DS12BinaryStream3getERNSt6stringEPKc"></span><span id="O3DS::BinaryStream::get__ssR.cCP"></span><span class="target" id="classO3DS_1_1BinaryStream_1a544748599f56a0d7a7d7b0bccd76e194"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">get</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">value</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">msg</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream3getERNSt6stringEPKc" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream4pushENSt6stringE">
+<span id="_CPPv3N4O3DS12BinaryStream4pushENSt6stringE"></span><span id="_CPPv2N4O3DS12BinaryStream4pushENSt6stringE"></span><span id="O3DS::BinaryStream::push__ss"></span><span class="target" id="classO3DS_1_1BinaryStream_1a31570178dad14e64e0703beea46a4cb0"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">push</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">value</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream4pushENSt6stringE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream4dumpEv">
+<span id="_CPPv3N4O3DS12BinaryStream4dumpEv"></span><span id="_CPPv2N4O3DS12BinaryStream4dumpEv"></span><span id="O3DS::BinaryStream::dump"></span><span class="target" id="classO3DS_1_1BinaryStream_1ae520a1fdea9d1ea753485e832ec3c618"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">dump</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream4dumpEv" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream3ptrE">
+<span id="_CPPv3N4O3DS12BinaryStream3ptrE"></span><span id="_CPPv2N4O3DS12BinaryStream3ptrE"></span><span id="O3DS::BinaryStream::ptr__s"></span><span class="target" id="classO3DS_1_1BinaryStream_1ae07cef561a3fb6c345f1bc7cd003051b"></span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ptr</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream3ptrE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12BinaryStream9swaporderE">
+<span id="_CPPv3N4O3DS12BinaryStream9swaporderE"></span><span id="_CPPv2N4O3DS12BinaryStream9swaporderE"></span><span id="O3DS::BinaryStream::swaporder__b"></span><span class="target" id="classO3DS_1_1BinaryStream_1a2e604579a1db05af4816644a3770e607"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">swaporder</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS12BinaryStream9swaporderE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+</dd></dl>
+
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="classO3DS_1_1AsyncSubscriber.html" class="btn btn-neutral float-left" title="Class AsyncSubscriber" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="classO3DS_1_1BlockingNngConnector.html" class="btn btn-neutral float-right" title="Class BlockingNngConnector" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2022, Alastair Macleod.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

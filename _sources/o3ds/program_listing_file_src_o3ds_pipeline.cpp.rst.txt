@@ -10,6 +10,30 @@ Program Listing for File pipeline.cpp
 
 .. code-block:: cpp
 
+   /*
+   Open 3D Stream
+   
+   Copyright 2022 Alastair Macleod
+   
+   Permission is hereby granted, free of charge, to any person obtaining a copy of
+   this software and associated documentation files (the "Software"), to deal in
+   the Software without restriction, including without limitation the rights to
+   use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+   of the Software, and to permit persons to whom the Software is furnished to do
+   so, subject to the following conditions:
+   
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+   
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+   */
+   
    #include "pipeline.h"
    
    #include <nng/protocol/pipeline0/pull.h>
@@ -17,42 +41,97 @@ Program Listing for File pipeline.cpp
    
    namespace O3DS
    {
-       bool Pull::start(const char* url)
+       bool PipelinePush::start(const char* url)
        {
            int ret;
    
            ret = nng_push0_open(&mSocket);
            if (ret != 0)
            {
-               setError("Could not create pair socket for dial", ret);
+               setError("Could not create push socket for dial", ret);
                return false;
            }
    
            ret = nng_dial(mSocket, url, NULL, 0);
            if (ret != 0)
            {
-               setError("Could not dial using pair", ret);
+               setError("Could not dial using push", ret);
                return false;
            }
    
            return true;
        }
    
-       bool Push::start(const char *url)
+       bool PipelinePull::open()
        {
-           int ret;
-   
-           ret = nng_pull0_open(&mSocket);
+           int ret = nng_pull0_open(&mSocket);
            if (ret != 0)
            {
-               setError("Could not create pair socket for listen", ret);
+               setError("Could not create pull socket", ret);
                return false;
            }
    
-           ret = nng_listen(mSocket, url, NULL, 0);
+           return true;
+       }
+   
+       bool PipelinePull::start(const char *url)
+       {
+           if (!open())
+           {
+               return false;
+           }
+   
+           return startListener(url, nullptr);
+       }
+   
+       bool PipelinePull::startListener(const char* url, nng_tls_config* tlsConfig)
+       {
+           int ret;
+   
+           ret = nng_listener_create(&mListenerHandle, mSocket, url);
            if (ret != 0)
            {
-               setError("Could not listen on pair connection", ret);
+               setError("Could not create pull listener", ret);
+               return false;
+           }
+   
+           if (tlsConfig != nullptr)
+           {
+               ret = nng_listener_set_ptr(mListenerHandle, NNG_OPT_TLS_CONFIG, tlsConfig);
+               if (ret != 0)
+               {
+                   setError("Could not attach TLS config to pull listener", ret);
+                   return false;
+               }
+           }
+   
+           ret = nng_listener_start(mListenerHandle, 0);
+           if (ret != 0)
+           {
+               setError("Could not start pull listener", ret);
+               return false;
+           }
+   
+           mHasListener = true;
+           return true;
+       }
+   
+       void PipelinePull::closeListener()
+       {
+           if (mHasListener)
+           {
+               nng_listener_close(mListenerHandle);
+               mListenerHandle = NNG_LISTENER_INITIALIZER;
+               mHasListener = false;
+           }
+       }
+   
+       bool PipelinePull::notifyPipeEvent(nng_pipe_ev event, nng_pipe_cb callback, void* context)
+       {
+           int ret = nng_pipe_notify(mSocket, event, callback, context);
+           if (ret != 0)
+           {
+               setError("Could not register pipe notify callback", ret);
                return false;
            }
    

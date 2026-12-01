@@ -6,6 +6,17 @@ Class TransformBuilder
 - Defined in :ref:`file_src_o3ds_model.h`
 
 
+Inheritance Relationships
+-------------------------
+
+Derived Types
+*************
+
+- ``public O3DS::CameraBuilder`` (:ref:`exhale_class_classO3DS_1_1CameraBuilder`)
+- ``public O3DS::JointBuilder`` (:ref:`exhale_class_classO3DS_1_1JointBuilder`)
+- ``public O3DS::RigidbodyBuilder`` (:ref:`exhale_class_classO3DS_1_1RigidbodyBuilder`)
+
+
 Class Documentation
 -------------------
 

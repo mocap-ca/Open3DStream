@@ -34,9 +34,39 @@ Program Listing for File math.h
    SOFTWARE.
    */
    
-   #ifndef O3DS_MATRIX_H
-   #define O3DS_MATRIX_H
+   #ifndef O3DS_MATH_H
+   #define O3DS_MATH_H
    
+   #include <Eigen/Dense>
+   #include <Eigen/Geometry>
+   
+   namespace O3DS
+   {
+       using Matrix = Eigen::Matrix<double, 4, 4, Eigen::ColMajor>;
+   
+       double rad(double deg);
+   
+       Matrix  rotateX(double a);
+   
+       Matrix  rotateY(double a);
+   
+       Matrix  rotateZ(double a);
+   
+       Matrix  fromQuaternion(const Eigen::Quaterniond& q);
+   
+       Eigen::Quaterniond toQuaternion(const Matrix& m);
+   
+       Matrix  scale(const Eigen::Vector3d& s);
+   
+       Matrix  translate(double tx, double ty, double tz);
+   
+       Matrix  translate(const Eigen::Vector3d& value);
+   
+   }
+   
+   
+   
+   #if 0
    #include <math.h>
    
    namespace O3DS
@@ -129,6 +159,17 @@ Program Listing for File math.h
                }
    
            }
+   
+           bool HasNan() const
+           {
+               for(int u=0; u < 4; u++) {
+                   for(int v = 0; v < 4; v++) {
+                       if(m[u][v] != m[u][v]) return true;
+                   }
+               }
+               return false;
+           }
+                       
    
            double& operator()(int u, int v) { return m[u][v]; }
    
@@ -395,3 +436,6 @@ Program Listing for File math.h
    } // O3DS
    
    #endif // O3DS_MATRIX_H
+   
+   
+   #endif

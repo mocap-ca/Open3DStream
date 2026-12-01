@@ -1,0 +1,14 @@
+.. _exhale_function_context_8cpp_1afddf05018fa7475b24c474d3285e0f10:
+
+Function O3DS::findAxis
+=======================
+
+- Defined in :ref:`file_src_o3ds_context.cpp`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: O3DS::findAxis(const Context&, Direction)
+   :project: o3ds

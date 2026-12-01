@@ -32,11 +32,7 @@ Includes
 
 - ``base_connector.h`` (:ref:`file_src_o3ds_base_connector.h`)
 
-- ``nng/nng.h``
-
 - ``string``
-
-- ``string.h``
 
 
 

@@ -30,7 +30,11 @@ Includes
 --------
 
 
+- ``atomic``
+
 - ``base_connector.h`` (:ref:`file_src_o3ds_base_connector.h`)
+
+- ``cstdint``
 
 - ``mutex``
 

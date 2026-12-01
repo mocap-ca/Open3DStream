@@ -1,0 +1,14 @@
+.. _exhale_function_binary__stream_8h_1a1a817606d0b7d2442245eda84292c7f7:
+
+Function O3DS::swap(uint16_t)
+=============================
+
+- Defined in :ref:`file_src_o3ds_binary_stream.h`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: O3DS::swap(uint16_t)
+   :project: o3ds

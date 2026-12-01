@@ -1,0 +1,96 @@
+
+.. _program_listing_file_src_o3ds_tcp.h:
+
+Program Listing for File tcp.h
+==============================
+
+|exhale_lsh| :ref:`Return to documentation for file <file_src_o3ds_tcp.h>` (``src/o3ds/tcp.h``)
+
+.. |exhale_lsh| unicode:: U+021B0 .. UPWARDS ARROW WITH TIP LEFTWARDS
+
+.. code-block:: cpp
+
+   /*
+   Open 3D Stream
+   
+   Copyright 2022 Alastair Macleod
+   
+   Permission is hereby granted, free of charge, to any person obtaining a copy of
+   this software and associated documentation files (the "Software"), to deal in
+   the Software without restriction, including without limitation the rights to
+   use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+   of the Software, and to permit persons to whom the Software is furnished to do
+   so, subject to the following conditions:
+   
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+   
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+   */
+   
+   #ifndef O3DS_TCP_H
+   #define O3DS_TCP_H
+   
+   #include <string>
+   #include <vector>
+   
+   #include "socket_exception.h"
+   #include "socket_util.h"
+   
+   
+   namespace O3DS
+   {
+       class TcpSocket : public Socket
+       {
+       public:
+           TcpSocket();
+           TcpSocket(SOCKET s);
+           ~TcpSocket();
+   
+           // Socket Creation/Destruction
+           
+           virtual void CreateSocket() override;
+   
+           void     Connect(const char* host, unsigned short port);
+   
+           void     Connect(sockaddr_in* host, unsigned short port);
+   
+           void     Disconnect();         
+           void     DisconnectSend();     
+           void     DisconnectReceive();  
+   
+   
+           void     Listen(int port, bool nonBlocking, int maxConnections);
+   
+   
+           bool     Accept(SOCKET& s, int timeout = 0);
+   
+           void     Send(std::vector<char>& data);  
+   
+           void     Send(void* data, int len);  
+   
+   
+           bool     Receive(std::vector<char>& data);
+   
+           void     Receive(void* buf, int len, int* recd);
+   
+           void     Receive(void* buf, int len);
+   
+   
+           bool     ReceiveToToken(void* data, int len, const char token, int* bytesRead = NULL);
+   
+   
+   
+       };
+   
+   }
+   
+   
+   
+   #endif

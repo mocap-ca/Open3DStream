@@ -1,0 +1,14 @@
+.. _exhale_function_math_8h_1a399e44a21aec2a9d41e82385d844a940:
+
+Function O3DS::translate(const Eigen::Vector3d&)
+================================================
+
+- Defined in :ref:`file_src_o3ds_math.h`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: O3DS::translate(const Eigen::Vector3d&)
+   :project: o3ds

@@ -1,0 +1,26 @@
+.. _exhale_class_classO3DS_1_1CameraBuilder:
+
+Class CameraBuilder
+===================
+
+- Defined in :ref:`file_src_o3ds_model.h`
+
+
+Inheritance Relationships
+-------------------------
+
+Base Type
+*********
+
+- ``public O3DS::TransformBuilder`` (:ref:`exhale_class_classO3DS_1_1TransformBuilder`)
+
+
+Class Documentation
+-------------------
+
+
+.. doxygenclass:: O3DS::CameraBuilder
+   :project: o3ds
+   :members:
+   :protected-members:
+   :undoc-members:

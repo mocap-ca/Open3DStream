@@ -1,0 +1,17 @@
+.. _exhale_class_structO3DS_1_1TimeEnvelope:
+
+Class TimeEnvelope
+==================
+
+- Defined in :ref:`file_src_o3ds_model.h`
+
+
+Class Documentation
+-------------------
+
+
+.. doxygenclass:: O3DS::TimeEnvelope
+   :project: o3ds
+   :members:
+   :protected-members:
+   :undoc-members:

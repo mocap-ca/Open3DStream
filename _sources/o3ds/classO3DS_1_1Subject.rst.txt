@@ -6,6 +6,18 @@ Class Subject
 - Defined in :ref:`file_src_o3ds_model.h`
 
 
+Inheritance Relationships
+-------------------------
+
+Derived Types
+*************
+
+- ``public O3DS::CameraSubject`` (:ref:`exhale_class_classO3DS_1_1CameraSubject`)
+- ``public O3DS::CurveSubject`` (:ref:`exhale_class_classO3DS_1_1CurveSubject`)
+- ``public O3DS::PerformerSubject`` (:ref:`exhale_class_classO3DS_1_1PerformerSubject`)
+- ``public O3DS::RigidbodySubject`` (:ref:`exhale_class_classO3DS_1_1RigidbodySubject`)
+
+
 Class Documentation
 -------------------
 

@@ -1,0 +1,14 @@
+.. _exhale_function_model_8cpp_1a77390e187a095536c54de91cd647587f:
+
+Function distUnit(O3DS::Data::DistanceUnit)
+===========================================
+
+- Defined in :ref:`file_src_o3ds_model.cpp`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: distUnit(O3DS::Data::DistanceUnit)
+   :project: o3ds

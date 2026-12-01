@@ -1,0 +1,14 @@
+.. _exhale_function_o3ds__pingServer_8c_1a42b1d5fa71ea309cc3f98c8dae572fd6:
+
+Function alloc_work
+===================
+
+- Defined in :ref:`file_src_cmd_o3ds_pingServer.c`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: alloc_work(nng_socket)
+   :project: o3ds

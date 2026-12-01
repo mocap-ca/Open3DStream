@@ -1,0 +1,14 @@
+.. _exhale_define_udp__fragment_8cpp_1aed732fc470f974350bb2b3e6acc81885:
+
+Define HEADERSIZE
+=================
+
+- Defined in :ref:`file_src_o3ds_udp_fragment.cpp`
+
+
+Define Documentation
+--------------------
+
+
+.. doxygendefine:: HEADERSIZE
+   :project: o3ds

@@ -1,26 +1,25 @@
+
+
 <!DOCTYPE html>
-<html class="writer-html5" lang="en" >
+<html class="writer-html5" lang="en" data-content_root="../">
 <head>
-  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>File context.cpp &mdash; Open3DStream  documentation</title>
-      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/graphviz.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/collapsible-lists/css/tree_view.css" type="text/css" />
-  <!--[if lt IE 9]>
-    <script src="../_static/js/html5shiv.min.js"></script>
-  <![endif]-->
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
   
-        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-        <script src="../_static/jquery.js"></script>
-        <script src="../_static/underscore.js"></script>
-        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
-        <script src="../_static/doctools.js"></script>
-        <script src="../_static/sphinx_highlight.js"></script>
-        <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js"></script>
-        <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js"></script>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" /> 
@@ -31,11 +30,15 @@
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
         <div class="wy-side-nav-search" >
-            <a href="../index.html" class="icon icon-home"> Open3DStream
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Open3DStream
           </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
@@ -65,8 +68,8 @@
         <div class="rst-content">
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
-      <li>File context.cpp</li>
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">File context.cpp</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/o3ds/file_src_o3ds_context.cpp.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -77,18 +80,46 @@
            <div itemprop="articleBody">
              
   <section id="file-context-cpp">
-<span id="file-src-o3ds-context-cpp"></span><h1>File context.cpp<a class="headerlink" href="#file-context-cpp" title="Permalink to this heading"></a></h1>
+<span id="file-src-o3ds-context-cpp"></span><h1>File context.cpp<a class="headerlink" href="#file-context-cpp" title="Link to this heading"></a></h1>
 <p>↰ <a class="reference internal" href="dir_src_o3ds.html#dir-src-o3ds"><span class="std std-ref">Parent directory</span></a> (<code class="docutils literal notranslate"><span class="pre">src/o3ds</span></code>)</p>
 <nav class="contents local" id="contents">
 <p class="topic-title">Contents</p>
 <ul class="simple">
 <li><p><a class="reference internal" href="#definition-src-o3ds-context-cpp" id="id1">Definition (<code class="docutils literal notranslate"><span class="pre">src/o3ds/context.cpp</span></code>)</a></p></li>
+<li><p><a class="reference internal" href="#includes" id="id2">Includes</a></p></li>
+<li><p><a class="reference internal" href="#namespaces" id="id3">Namespaces</a></p></li>
+<li><p><a class="reference internal" href="#functions" id="id4">Functions</a></p></li>
 </ul>
 </nav>
 <section id="definition-src-o3ds-context-cpp">
-<h2>Definition (<code class="docutils literal notranslate"><span class="pre">src/o3ds/context.cpp</span></code>)<a class="headerlink" href="#definition-src-o3ds-context-cpp" title="Permalink to this heading"></a></h2>
+<h2>Definition (<code class="docutils literal notranslate"><span class="pre">src/o3ds/context.cpp</span></code>)<a class="headerlink" href="#definition-src-o3ds-context-cpp" title="Link to this heading"></a></h2>
 <div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="program_listing_file_src_o3ds_context.cpp.html">Program Listing for File context.cpp</a></li>
+</ul>
 </div>
+</section>
+<section id="includes">
+<h2>Includes<a class="headerlink" href="#includes" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">array</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">cmath</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">context.h</span></code> (<a class="reference internal" href="file_src_o3ds_context.h.html#file-src-o3ds-context-h"><span class="std std-ref">File context.h</span></a>)</p></li>
+</ul>
+</section>
+<section id="namespaces">
+<h2>Namespaces<a class="headerlink" href="#namespaces" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="namespace_O3DS.html#namespace-o3ds"><span class="std std-ref">Namespace O3DS</span></a></p></li>
+</ul>
+</section>
+<section id="functions">
+<h2>Functions<a class="headerlink" href="#functions" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="function_context_8cpp_1af688058e6ca1a96b2ae4ff08f8a3d9ed.html#exhale-function-context-8cpp-1af688058e6ca1a96b2ae4ff08f8a3d9ed"><span class="std std-ref">Function O3DS::axisSign</span></a></p></li>
+<li><p><a class="reference internal" href="function_context_8cpp_1afddf05018fa7475b24c474d3285e0f10.html#exhale-function-context-8cpp-1afddf05018fa7475b24c474d3285e0f10"><span class="std std-ref">Function O3DS::findAxis</span></a></p></li>
+<li><p><a class="reference internal" href="function_context_8cpp_1a71981d6c97ddb5344c7f83ee8e0c9b65.html#exhale-function-context-8cpp-1a71981d6c97ddb5344c7f83ee8e0c9b65"><span class="std std-ref">Function O3DS::unitToMetres</span></a></p></li>
+</ul>
 </section>
 </section>
 

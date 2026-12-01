@@ -1,0 +1,26 @@
+.. _exhale_class_classO3DS_1_1StreamException:
+
+Class StreamException
+=====================
+
+- Defined in :ref:`file_src_o3ds_binary_stream.h`
+
+
+Inheritance Relationships
+-------------------------
+
+Base Type
+*********
+
+- ``public std::string``
+
+
+Class Documentation
+-------------------
+
+
+.. doxygenclass:: O3DS::StreamException
+   :project: o3ds
+   :members:
+   :protected-members:
+   :undoc-members:

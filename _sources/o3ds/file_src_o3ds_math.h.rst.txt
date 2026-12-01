@@ -30,7 +30,9 @@ Includes
 --------
 
 
-- ``math.h`` (:ref:`file_src_o3ds_math.h`)
+- ``Eigen/Dense``
+
+- ``Eigen/Geometry``
 
 
 
@@ -40,7 +42,7 @@ Included By
 
 - :ref:`file_src_o3ds_math.cpp`
 
-- :ref:`file_src_o3ds_math.h`
+- :ref:`file_src_o3ds_model.cpp`
 
 - :ref:`file_src_o3ds_model.h`
 
@@ -56,48 +58,32 @@ Namespaces
 - :ref:`namespace_O3DS`
 
 
-Classes
--------
-
-
-- :ref:`exhale_class_classO3DS_1_1Matrix`
-
-- :ref:`exhale_class_classO3DS_1_1Vector3`
-
-- :ref:`exhale_class_classO3DS_1_1Vector4`
-
-- :ref:`exhale_class_classVector`
-
-
 Functions
 ---------
 
 
-- :ref:`exhale_function_math_8h_1adbbde4d316892e10bade694d698601cf`
-
-- :ref:`exhale_function_math_8h_1a5748a0223959a81f8cfa53ac17b4fddb`
-
-- :ref:`exhale_function_math_8h_1a75c6dea51a423c8955bfb104fd2f2b37`
-
-- :ref:`exhale_function_math_8h_1a90102f9abbe4d01660682ba4f3855944`
+- :ref:`exhale_function_math_8h_1a130eeff542050e30b4f4f1fd0f2bff8e`
 
 - :ref:`exhale_function_math_8h_1a302281879be1f58b7287602af4f61de3`
 
+- :ref:`exhale_function_math_8h_1aa45241324945ec88c4846ad7496428e6`
 
-Defines
--------
+- :ref:`exhale_function_math_8h_1a844706245127c7afe8e1eb4c38275ad4`
 
+- :ref:`exhale_function_math_8h_1a822e5b0eb57cb453b5f7d96bc1167011`
 
-- :ref:`exhale_define_math_8h_1a874a0fd594492d1aed067d143660bdde`
+- :ref:`exhale_function_math_8h_1a4b3fcb7f8ff41f1c4de735a084c27662`
+
+- :ref:`exhale_function_math_8h_1ab3dfc6f552c5a0009e5267ad5e2c252c`
+
+- :ref:`exhale_function_math_8h_1a035091d4d6f308294a59a060d9c00b37`
+
+- :ref:`exhale_function_math_8h_1a399e44a21aec2a9d41e82385d844a940`
 
 
 Typedefs
 --------
 
 
-- :ref:`exhale_typedef_math_8h_1a7fdcc877193964119aad97e11279ae83`
-
-- :ref:`exhale_typedef_math_8h_1aab1f617b16cd7d29b9202ae490f87e50`
-
-- :ref:`exhale_typedef_math_8h_1a732d149f68ae95e45a79402abeae1ec6`
+- :ref:`exhale_typedef_math_8h_1aa3aadc5417f9abbff6fa3b01817ae795`
 

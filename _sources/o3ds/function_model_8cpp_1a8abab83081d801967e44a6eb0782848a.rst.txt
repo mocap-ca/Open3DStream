@@ -1,0 +1,14 @@
+.. _exhale_function_model_8cpp_1a8abab83081d801967e44a6eb0782848a:
+
+Function O3DS::createRoot
+=========================
+
+- Defined in :ref:`file_src_o3ds_model.cpp`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: O3DS::createRoot(flatbuffers::FlatBufferBuilder&, flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::Performer>>>, flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::PerformerUpdate>>>, flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::Rigidbody>>>, flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::RigidbodyUpdate>>>, flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::Camera>>>, flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::CameraUpdate>>>, double, flatbuffers::Offset<flatbuffers::String>, const Context&, const TimeEnvelope&, flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::Curves>>>, flatbuffers::Offset<flatbuffers::Vector<flatbuffers::Offset<O3DS::Data::CurvesUpdate>>>)
+   :project: o3ds

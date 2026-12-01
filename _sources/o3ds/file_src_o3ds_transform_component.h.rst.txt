@@ -30,6 +30,8 @@ Includes
 --------
 
 
+- ``cassert``
+
 - ``o3ds/math.h`` (:ref:`file_src_o3ds_math.h`)
 
 

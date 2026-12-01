@@ -1,0 +1,25 @@
+
+.. _program_listing_file_src_o3ds_o3ds.cpp:
+
+Program Listing for File o3ds.cpp
+=================================
+
+|exhale_lsh| :ref:`Return to documentation for file <file_src_o3ds_o3ds.cpp>` (``src/o3ds/o3ds.cpp``)
+
+.. |exhale_lsh| unicode:: U+021B0 .. UPWARDS ARROW WITH TIP LEFTWARDS
+
+.. code-block:: cpp
+
+   /*
+   #include "o3ds/o3ds.h"
+   
+   
+   
+   const char* O3DS::version       = "0.1.0";
+   const int   O3DS::version_major = 0;
+   const int   O3DS::version_minor = 1;
+   const int   O3DS::version_patch = 0;
+   
+   const char* O3DS::getVersion() { return O3DS::version; }
+   
+   */

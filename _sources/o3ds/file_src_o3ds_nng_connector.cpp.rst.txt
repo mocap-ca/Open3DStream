@@ -32,6 +32,8 @@ Includes
 
 - ``nng/nng.h``
 
+- ``nng/supplemental/tls/tls.h``
+
 - ``nng_connector.h`` (:ref:`file_src_o3ds_nng_connector.h`)
 
 - ``string``

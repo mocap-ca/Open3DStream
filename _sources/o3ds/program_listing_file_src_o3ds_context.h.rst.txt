@@ -10,34 +10,112 @@ Program Listing for File context.h
 
 .. code-block:: cpp
 
+   /*
+   Open 3D Stream
+   
+   Copyright 2022 Alastair Macleod
+   
+   Permission is hereby granted, free of charge, to any person obtaining a copy of
+   this software and associated documentation files (the "Software"), to deal in
+   the Software without restriction, including without limitation the rights to
+   use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+   of the Software, and to permit persons to whom the Software is furnished to do
+   so, subject to the following conditions:
+   
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+   
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+   */
+   
    #ifndef O3DS_CONTEXT_H
    #define O3DS_CONTEXT_H
+   
+   #include <array>
+   #include <Eigen/Dense>
    
    namespace O3DS
    {
    
+       class Context;
    
-       enum Direction { None = 0, Left, Right, Forward, Back, Up, Down, Last };
+       class ConversionContext
+       {
+       public:
+           ConversionContext();
    
+           ConversionContext(const Context& from, const Context& to);
+   
+           std::array<int, 3>   axisRemap = { 0, 1, 2 };  // identity
+           std::array<float, 3> axisSign = { 1, 1, 1 };  // no negation
+           float                unitScale = 1.0f;
+   
+           void convertMatrix(Eigen::Matrix<double, 4, 4, Eigen::ColMajor> & m) const;
+   
+           void convertTranslation(Eigen::Vector3d&) const;
+   
+           void convertRotation(Eigen::Quaterniond&) const;
+   
+           void convertScale(Eigen::Vector3d& s) const;
+   
+           bool isIdentity() const;
+   
+           bool IsValid() const { return mValid; }
+   
+           void Initialize();
+   
+       private:
+   
+           Eigen::Matrix<double, 4, 4, Eigen::ColMajor> mBasis;
+   
+           Eigen::Matrix<double, 4, 4, Eigen::ColMajor> mBasisInv;
+   
+           bool mValid;
+   
+       };
+   
+       enum class Direction { Unknown = 0, Left, Right, Forward, Back, Up, Down, Last };
+   
+       enum class DistanceUnit { Unknown = 0, Millimeter, Centimeter, Meter, Kilometer, Inch, Foot, Mile, LightYear, Parsec };
    
    
        class Context
        {
        public:
+           Context(Direction x, Direction y, Direction z, DistanceUnit d)
+               : mX(x)
+               , mY(y)
+               , mZ(z)
+               , mDistance(d)
+           {};
+   
            Context()
-               : mX(None)
-               , mY(None)
-               , mZ(None)
+               : mX(Direction::Unknown)
+               , mY(Direction::Unknown)
+               , mZ(Direction::Unknown)
+               , mDistance(DistanceUnit::Unknown)
            {};
    
            Context(const Context &other)
                : mX(other.mX)
                , mY(other.mY)
                , mZ(other.mZ)
+               , mDistance(other.mDistance)
            {}
    
-           bool valid()
+           bool valid() const
            {
+               if (mX == Direction::Unknown || mY == Direction::Unknown || mZ == Direction::Unknown || mDistance == DistanceUnit::Unknown)
+               {
+                   return false;
+               }
+           
                int aX = axisId(mX);
                int aY = axisId(mY);
                int aZ = axisId(mZ);
@@ -47,32 +125,38 @@ Program Listing for File context.h
                return true;
            }
    
-           int axisId(enum Direction d)
+           int axisId(enum Direction d) const
            {
-               if (d == Left || d == Right) return 1;
-               if (d == Up || d == Down)  return 2;
-               if (d == Forward || d == Back) return 3;
+               if (d == Direction::Left || d == Direction::Right) return 1;
+               if (d == Direction::Up || d == Direction::Down)  return 2;
+               if (d == Direction::Forward || d == Direction::Back) return 3;
                return 0;
            }
    
-           Context(Direction x, Direction y, Direction z)
-               : mX(x), mY(y), mZ(z)
-           {}
+           bool computeConversion(const Context& from,
+               std::array<int, 3>& axisRemap,
+               std::array<float, 3>& axisSign,
+               float& unitScale) const;
    
-           Context Mobu()
+           bool operator==(const Context& other) const;
+   
+           static Context Mobu()
            {
-               return Context(Right, Up, Back);
+               return Context(Direction::Right, Direction::Up, Direction::Back,
+                   DistanceUnit::Centimeter);
            }
    
-           Context Unreal()
+           static Context Unreal()
            {
-               return Context(Forward, Right, Up);
+               return Context(Direction::Forward, Direction::Right, Direction::Up,
+                   DistanceUnit::Centimeter);
            }
    
            enum Direction mX;
            enum Direction mY;
            enum Direction mZ;
    
+           DistanceUnit mDistance;
        };
    
    }// namespace

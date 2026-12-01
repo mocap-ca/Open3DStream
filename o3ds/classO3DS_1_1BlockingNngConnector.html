@@ -1,31 +1,30 @@
+
+
 <!DOCTYPE html>
-<html class="writer-html5" lang="en" >
+<html class="writer-html5" lang="en" data-content_root="../">
 <head>
-  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Class BlockingNngConnector &mdash; Open3DStream  documentation</title>
-      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/graphviz.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/collapsible-lists/css/tree_view.css" type="text/css" />
-  <!--[if lt IE 9]>
-    <script src="../_static/js/html5shiv.min.js"></script>
-  <![endif]-->
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
   
-        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-        <script src="../_static/jquery.js"></script>
-        <script src="../_static/underscore.js"></script>
-        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
-        <script src="../_static/doctools.js"></script>
-        <script src="../_static/sphinx_highlight.js"></script>
-        <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js"></script>
-        <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js"></script>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Class ClientPair" href="classO3DS_1_1ClientPair.html" />
-    <link rel="prev" title="Class AsyncSubscriber" href="classO3DS_1_1AsyncSubscriber.html" /> 
+    <link rel="next" title="Class CameraBuilder" href="classO3DS_1_1CameraBuilder.html" />
+    <link rel="prev" title="Class BinaryStream" href="classO3DS_1_1BinaryStream.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -33,11 +32,15 @@
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
         <div class="wy-side-nav-search" >
-            <a href="../index.html" class="icon icon-home"> Open3DStream
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Open3DStream
           </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
@@ -56,34 +59,52 @@
 <li class="toctree-l2 current"><a class="reference internal" href="o3ds.html#full-api">Full API</a><ul class="current">
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#namespaces">Namespaces</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="o3ds.html#classes-and-structs">Classes and Structs</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1BuilderSet.html">Struct BuilderSet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1SubjectList_1_1iterator.html">Struct SubjectList::iterator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1SubjectList_1_1RosterEntry.html">Struct SubjectList::RosterEntry</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1TransformList_1_1iterator.html">Struct TransformList::iterator</a></li>
 <li class="toctree-l4"><a class="reference internal" href="structwork.html">Struct work</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncClient.html">Class AsyncClient</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncConnector.html">Class AsyncConnector</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncNngConnector.html">Class AsyncNngConnector</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPair.html">Class AsyncPair</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPairClient.html">Class AsyncPairClient</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPairServer.html">Class AsyncPairServer</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipeline.html">Class AsyncPipeline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipelinePull.html">Class AsyncPipelinePull</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipelinePush.html">Class AsyncPipelinePush</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPublisher.html">Class AsyncPublisher</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncReply.html">Class AsyncReply</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncRequest.html">Class AsyncRequest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncRequestReply.html">Class AsyncRequestReply</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncServer.html">Class AsyncServer</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncSubscriber.html">Class AsyncSubscriber</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1BinaryStream.html">Class BinaryStream</a></li>
 <li class="toctree-l4 current"><a class="current reference internal" href="#">Class BlockingNngConnector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CameraBuilder.html">Class CameraBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CameraSubject.html">Class CameraSubject</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ClientPair.html">Class ClientPair</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Connector.html">Class Connector</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Context.html">Class Context</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Matrix.html">Template Class Matrix</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ConversionContext.html">Class ConversionContext</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CurveSubject.html">Class CurveSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1JointBuilder.html">Class JointBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PerformerSubject.html">Class PerformerSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PipelinePull.html">Class PipelinePull</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PipelinePush.html">Class PipelinePush</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Publisher.html">Class Publisher</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Pull.html">Class Pull</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Push.html">Class Push</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Reply.html">Class Reply</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Request.html">Class Request</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1RigidbodyBuilder.html">Class RigidbodyBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1RigidbodySubject.html">Class RigidbodySubject</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ServerPair.html">Class ServerPair</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Socket.html">Class Socket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SocketAddress.html">Class SocketAddress</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SocketException.html">Class SocketException</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1StreamException.html">Class StreamException</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Subject.html">Class Subject</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SubjectList.html">Class SubjectList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Subscriber.html">Class Subscriber</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TcpSocket.html">Class TcpSocket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="class_structO3DS_1_1TimeEnvelope.html">Class TimeEnvelope</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Transform.html">Class Transform</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformBuilder.html">Class TransformBuilder</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformComponent.html">Class TransformComponent</a></li>
@@ -92,18 +113,15 @@
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformRotation.html">Class TransformRotation</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformScale.html">Class TransformScale</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformTranslation.html">Class TransformTranslation</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Vector3.html">Template Class Vector3</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Vector4.html">Template Class Vector4</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Websocket.html">Class Websocket</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1WebsocketBroadcastServer.html">Class WebsocketBroadcastServer</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1WebsocketClient.html">Class WebsocketClient</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1UdpSocket.html">Class UdpSocket</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classStarts.html">Class Starts</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classVector.html">Class Vector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpCombiner.html">Class UdpCombiner</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpFragmenter.html">Class UdpFragmenter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpMapper.html">Class UdpMapper</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#enums">Enums</a></li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#functions">Functions</a></li>
-<li class="toctree-l3"><a class="reference internal" href="o3ds.html#variables">Variables</a></li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#defines">Defines</a></li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#typedefs">Typedefs</a></li>
 </ul>
@@ -126,9 +144,9 @@
         <div class="rst-content">
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
-          <li><a href="o3ds.html">Reference</a> &raquo;</li>
-      <li>Class BlockingNngConnector</li>
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="o3ds.html">Reference</a></li>
+      <li class="breadcrumb-item active">Class BlockingNngConnector</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/o3ds/classO3DS_1_1BlockingNngConnector.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -139,25 +157,25 @@
            <div itemprop="articleBody">
              
   <section id="class-blockingnngconnector">
-<span id="exhale-class-classo3ds-1-1blockingnngconnector"></span><h1>Class BlockingNngConnector<a class="headerlink" href="#class-blockingnngconnector" title="Permalink to this heading"></a></h1>
+<span id="exhale-class-classo3ds-1-1blockingnngconnector"></span><h1>Class BlockingNngConnector<a class="headerlink" href="#class-blockingnngconnector" title="Link to this heading"></a></h1>
 <ul class="simple">
 <li><p>Defined in <a class="reference internal" href="file_src_o3ds_nng_connector.h.html#file-src-o3ds-nng-connector-h"><span class="std std-ref">File nng_connector.h</span></a></p></li>
 </ul>
 <section id="inheritance-relationships">
-<h2>Inheritance Relationships<a class="headerlink" href="#inheritance-relationships" title="Permalink to this heading"></a></h2>
+<h2>Inheritance Relationships<a class="headerlink" href="#inheritance-relationships" title="Link to this heading"></a></h2>
 <section id="base-type">
-<h3>Base Type<a class="headerlink" href="#base-type" title="Permalink to this heading"></a></h3>
+<h3>Base Type<a class="headerlink" href="#base-type" title="Link to this heading"></a></h3>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">O3DS::Connector</span></code> (<a class="reference internal" href="classO3DS_1_1Connector.html#exhale-class-classo3ds-1-1connector"><span class="std std-ref">Class Connector</span></a>)</p></li>
 </ul>
 </section>
 <section id="derived-types">
-<h3>Derived Types<a class="headerlink" href="#derived-types" title="Permalink to this heading"></a></h3>
+<h3>Derived Types<a class="headerlink" href="#derived-types" title="Link to this heading"></a></h3>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">O3DS::ClientPair</span></code> (<a class="reference internal" href="classO3DS_1_1ClientPair.html#exhale-class-classo3ds-1-1clientpair"><span class="std std-ref">Class ClientPair</span></a>)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">O3DS::PipelinePull</span></code> (<a class="reference internal" href="classO3DS_1_1PipelinePull.html#exhale-class-classo3ds-1-1pipelinepull"><span class="std std-ref">Class PipelinePull</span></a>)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">O3DS::PipelinePush</span></code> (<a class="reference internal" href="classO3DS_1_1PipelinePush.html#exhale-class-classo3ds-1-1pipelinepush"><span class="std std-ref">Class PipelinePush</span></a>)</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">O3DS::Publisher</span></code> (<a class="reference internal" href="classO3DS_1_1Publisher.html#exhale-class-classo3ds-1-1publisher"><span class="std std-ref">Class Publisher</span></a>)</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">O3DS::Pull</span></code> (<a class="reference internal" href="classO3DS_1_1Pull.html#exhale-class-classo3ds-1-1pull"><span class="std std-ref">Class Pull</span></a>)</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">O3DS::Push</span></code> (<a class="reference internal" href="classO3DS_1_1Push.html#exhale-class-classo3ds-1-1push"><span class="std std-ref">Class Push</span></a>)</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">O3DS::Reply</span></code> (<a class="reference internal" href="classO3DS_1_1Reply.html#exhale-class-classo3ds-1-1reply"><span class="std std-ref">Class Reply</span></a>)</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">O3DS::Request</span></code> (<a class="reference internal" href="classO3DS_1_1Request.html#exhale-class-classo3ds-1-1request"><span class="std std-ref">Class Request</span></a>)</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">O3DS::ServerPair</span></code> (<a class="reference internal" href="classO3DS_1_1ServerPair.html#exhale-class-classo3ds-1-1serverpair"><span class="std std-ref">Class ServerPair</span></a>)</p></li>
@@ -166,39 +184,39 @@
 </section>
 </section>
 <section id="class-documentation">
-<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Permalink to this heading"></a></h2>
+<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Link to this heading"></a></h2>
 <dl class="cpp class">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS20BlockingNngConnectorE">
-<span id="_CPPv3N4O3DS20BlockingNngConnectorE"></span><span id="_CPPv2N4O3DS20BlockingNngConnectorE"></span><span id="O3DS::BlockingNngConnector"></span><span class="target" id="classO3DS_1_1BlockingNngConnector"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">BlockingNngConnector</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">O3DS</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="classO3DS_1_1Connector.html#_CPPv4N4O3DS9ConnectorE" title="O3DS::Connector"><span class="n"><span class="pre">Connector</span></span></a><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnectorE" title="Permalink to this definition"></a><br /></dt>
-<dd><p>Subclassed by <a class="reference internal" href="classO3DS_1_1ClientPair.html#classO3DS_1_1ClientPair"><span class="std std-ref">O3DS::ClientPair</span></a>, <a class="reference internal" href="classO3DS_1_1Publisher.html#classO3DS_1_1Publisher"><span class="std std-ref">O3DS::Publisher</span></a>, <a class="reference internal" href="classO3DS_1_1Pull.html#classO3DS_1_1Pull"><span class="std std-ref">O3DS::Pull</span></a>, <a class="reference internal" href="classO3DS_1_1Push.html#classO3DS_1_1Push"><span class="std std-ref">O3DS::Push</span></a>, <a class="reference internal" href="classO3DS_1_1Reply.html#classO3DS_1_1Reply"><span class="std std-ref">O3DS::Reply</span></a>, <a class="reference internal" href="classO3DS_1_1Request.html#classO3DS_1_1Request"><span class="std std-ref">O3DS::Request</span></a>, <a class="reference internal" href="classO3DS_1_1ServerPair.html#classO3DS_1_1ServerPair"><span class="std std-ref">O3DS::ServerPair</span></a>, <a class="reference internal" href="classO3DS_1_1Subscriber.html#classO3DS_1_1Subscriber"><span class="std std-ref">O3DS::Subscriber</span></a></p>
+<span id="_CPPv3N4O3DS20BlockingNngConnectorE"></span><span id="_CPPv2N4O3DS20BlockingNngConnectorE"></span><span id="O3DS::BlockingNngConnector"></span><span class="target" id="classO3DS_1_1BlockingNngConnector"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">BlockingNngConnector</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">O3DS</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="classO3DS_1_1Connector.html#_CPPv4N4O3DS9ConnectorE" title="O3DS::Connector"><span class="n"><span class="pre">Connector</span></span></a><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnectorE" title="Link to this definition"></a><br /></dt>
+<dd><p>Subclassed by <a class="reference internal" href="classO3DS_1_1ClientPair.html#classO3DS_1_1ClientPair"><span class="std std-ref">O3DS::ClientPair</span></a>, <a class="reference internal" href="classO3DS_1_1PipelinePull.html#classO3DS_1_1PipelinePull"><span class="std std-ref">O3DS::PipelinePull</span></a>, <a class="reference internal" href="classO3DS_1_1PipelinePush.html#classO3DS_1_1PipelinePush"><span class="std std-ref">O3DS::PipelinePush</span></a>, <a class="reference internal" href="classO3DS_1_1Publisher.html#classO3DS_1_1Publisher"><span class="std std-ref">O3DS::Publisher</span></a>, <a class="reference internal" href="classO3DS_1_1Reply.html#classO3DS_1_1Reply"><span class="std std-ref">O3DS::Reply</span></a>, <a class="reference internal" href="classO3DS_1_1Request.html#classO3DS_1_1Request"><span class="std std-ref">O3DS::Request</span></a>, <a class="reference internal" href="classO3DS_1_1ServerPair.html#classO3DS_1_1ServerPair"><span class="std std-ref">O3DS::ServerPair</span></a>, <a class="reference internal" href="classO3DS_1_1Subscriber.html#classO3DS_1_1Subscriber"><span class="std std-ref">O3DS::Subscriber</span></a></p>
 <div class="breathe-sectiondef docutils container">
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS20BlockingNngConnectorD0Ev">
-<span id="_CPPv3N4O3DS20BlockingNngConnectorD0Ev"></span><span id="_CPPv2N4O3DS20BlockingNngConnectorD0Ev"></span><span id="O3DS::BlockingNngConnector::~BlockingNngConnector"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1a583526dd3e34eee0586ddc49d290d296"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">~BlockingNngConnector</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnectorD0Ev" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS20BlockingNngConnectorD0Ev"></span><span id="_CPPv2N4O3DS20BlockingNngConnectorD0Ev"></span><span id="O3DS::BlockingNngConnector::~BlockingNngConnector"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1a583526dd3e34eee0586ddc49d290d296"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">~BlockingNngConnector</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnectorD0Ev" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS20BlockingNngConnector5writeEPKc6size_t">
-<span id="_CPPv3N4O3DS20BlockingNngConnector5writeEPKc6size_t"></span><span id="_CPPv2N4O3DS20BlockingNngConnector5writeEPKc6size_t"></span><span id="O3DS::BlockingNngConnector::write__cCP.s"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1ad45f27e6bfca38cc03d18324a173f75a"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">write</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">data</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">len</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnector5writeEPKc6size_t" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS20BlockingNngConnector5writeEPKc6size_t"></span><span id="_CPPv2N4O3DS20BlockingNngConnector5writeEPKc6size_t"></span><span id="O3DS::BlockingNngConnector::write__cCP.s"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1ad45f27e6bfca38cc03d18324a173f75a"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">write</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">data</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">len</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnector5writeEPKc6size_t" title="Link to this definition"></a><br /></dt>
 <dd><p>Writes an nng message. </p>
 </dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS20BlockingNngConnector4readEPc6size_t">
-<span id="_CPPv3N4O3DS20BlockingNngConnector4readEPc6size_t"></span><span id="_CPPv2N4O3DS20BlockingNngConnector4readEPc6size_t"></span><span id="O3DS::BlockingNngConnector::read__cP.s"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1ab9e9d6c8b7ec0ee53dda1b7ef5dd776e"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">read</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">data</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">len</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnector4readEPc6size_t" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS20BlockingNngConnector4readEPc6size_t"></span><span id="_CPPv2N4O3DS20BlockingNngConnector4readEPc6size_t"></span><span id="O3DS::BlockingNngConnector::read__cP.s"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1ab9e9d6c8b7ec0ee53dda1b7ef5dd776e"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">read</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">data</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">len</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnector4readEPc6size_t" title="Link to this definition"></a><br /></dt>
 <dd><p>Read bytes - len is the size of data. </p>
 </dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS20BlockingNngConnector4readEPPcP6size_t">
-<span id="_CPPv3N4O3DS20BlockingNngConnector4readEPPcP6size_t"></span><span id="_CPPv2N4O3DS20BlockingNngConnector4readEPPcP6size_t"></span><span id="O3DS::BlockingNngConnector::read__cPP.sP"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1ae3f3803be7cae993b5b8131f7efb9fe1"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">read</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">data</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">len</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnector4readEPPcP6size_t" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS20BlockingNngConnector4readEPPcP6size_t"></span><span id="_CPPv2N4O3DS20BlockingNngConnector4readEPPcP6size_t"></span><span id="O3DS::BlockingNngConnector::read__cPP.sP"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1ae3f3803be7cae993b5b8131f7efb9fe1"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">read</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">data</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">len</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnector4readEPPcP6size_t" title="Link to this definition"></a><br /></dt>
 <dd><p>Read bytes, resize data if needed. </p>
 </dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS20BlockingNngConnector8setErrorEPKci">
-<span id="_CPPv3N4O3DS20BlockingNngConnector8setErrorEPKci"></span><span id="_CPPv2N4O3DS20BlockingNngConnector8setErrorEPKci"></span><span id="O3DS::BlockingNngConnector::setError__cCP.i"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1a9068c3d3fae7459ab342e2b2864d93fb"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setError</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">msg</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">ret</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnector8setErrorEPKci" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS20BlockingNngConnector8setErrorEPKci"></span><span id="_CPPv2N4O3DS20BlockingNngConnector8setErrorEPKci"></span><span id="O3DS::BlockingNngConnector::setError__cCP.i"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1a9068c3d3fae7459ab342e2b2864d93fb"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setError</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">msg</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">ret</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnector8setErrorEPKci" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 </div>
@@ -206,12 +224,12 @@
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-protected-attributes">Protected Attributes</p>
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS20BlockingNngConnector7mSocketE">
-<span id="_CPPv3N4O3DS20BlockingNngConnector7mSocketE"></span><span id="_CPPv2N4O3DS20BlockingNngConnector7mSocketE"></span><span id="O3DS::BlockingNngConnector::mSocket__nng_socket"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1a6a094ffa7746947a847df40225698668"></span><span class="n"><span class="pre">nng_socket</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mSocket</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnector7mSocketE" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS20BlockingNngConnector7mSocketE"></span><span id="_CPPv2N4O3DS20BlockingNngConnector7mSocketE"></span><span id="O3DS::BlockingNngConnector::mSocket__nng_socket"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1a6a094ffa7746947a847df40225698668"></span><span class="n"><span class="pre">nng_socket</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mSocket</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnector7mSocketE" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS20BlockingNngConnector5mutexE">
-<span id="_CPPv3N4O3DS20BlockingNngConnector5mutexE"></span><span id="_CPPv2N4O3DS20BlockingNngConnector5mutexE"></span><span id="O3DS::BlockingNngConnector::mutex__std::mutex"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1a3b04032a6fa94dfbc6854db49b6d0204"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">mutex</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mutex</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnector5mutexE" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS20BlockingNngConnector5mutexE"></span><span id="_CPPv2N4O3DS20BlockingNngConnector5mutexE"></span><span id="O3DS::BlockingNngConnector::mutex__std::mutex"></span><span class="target" id="classO3DS_1_1BlockingNngConnector_1a3b04032a6fa94dfbc6854db49b6d0204"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">mutex</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mutex</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS20BlockingNngConnector5mutexE" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 </div>
@@ -224,8 +242,8 @@
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="classO3DS_1_1AsyncSubscriber.html" class="btn btn-neutral float-left" title="Class AsyncSubscriber" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="classO3DS_1_1ClientPair.html" class="btn btn-neutral float-right" title="Class ClientPair" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="classO3DS_1_1BinaryStream.html" class="btn btn-neutral float-left" title="Class BinaryStream" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="classO3DS_1_1CameraBuilder.html" class="btn btn-neutral float-right" title="Class CameraBuilder" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

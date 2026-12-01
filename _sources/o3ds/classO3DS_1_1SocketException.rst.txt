@@ -1,0 +1,17 @@
+.. _exhale_class_classO3DS_1_1SocketException:
+
+Class SocketException
+=====================
+
+- Defined in :ref:`file_src_o3ds_socket_exception.h`
+
+
+Class Documentation
+-------------------
+
+
+.. doxygenclass:: O3DS::SocketException
+   :project: o3ds
+   :members:
+   :protected-members:
+   :undoc-members:

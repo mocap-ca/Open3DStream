@@ -1,0 +1,209 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Function O3DS::operator&lt;&lt;(BinaryStream&amp;, uint32_t) &mdash; Open3DStream  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Function O3DS::operator&lt;&lt;(BinaryStream&amp;, uint64_t)" href="function_binary__stream_8cpp_1a0f24a542128f1e9818fe1c2737a1a71f.html" />
+    <link rel="prev" title="Function O3DS::operator&lt;&lt;(BinaryStream&amp;, uint16_t)" href="function_binary__stream_8cpp_1ad78439ff5686c9e398f8fa943d838829.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Open3DStream
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../background.html">Background</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../downloads.html">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../connectors.html">Connector Classes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../model.html">Model</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../utilities.html">Utilities</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="o3ds.html">Reference</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="o3ds.html#class-hierarchy">Class Hierarchy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="o3ds.html#file-hierarchy">File Hierarchy</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="o3ds.html#full-api">Full API</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#namespaces">Namespaces</a></li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#classes-and-structs">Classes and Structs</a></li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#enums">Enums</a></li>
+<li class="toctree-l3 current"><a class="reference internal" href="o3ds.html#functions">Functions</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="function_o3ds__pingServer_8c_1a42b1d5fa71ea309cc3f98c8dae572fd6.html">Function alloc_work</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_o3ds__ping_8c_1ac192943c1c0308c2e14dd82eb0bcab53.html">Function client</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_CMakeLists_8txt_1a853e86fb1a4d3c35c041600ae6db7cb5.html">Function cmake_minimum_required</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1ac954a1bbcf64b225a828b758a5127402.html">Function dir(enum O3DS::Direction)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1a4c37a4afc6a8864489291feefc5b9164.html">Function dir(O3DS::Data::Direction)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1a5cc2bc5d50bbdcf6904471aa8b29bc1d.html">Function distUnit(enum O3DS::DistanceUnit)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1a77390e187a095536c54de91cd647587f.html">Function distUnit(O3DS::Data::DistanceUnit)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_o3ds__ping_8c_1a283501cac6859a7911aa08a14ea86a11.html">Function fatal(const char *, int)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_o3ds__pingServer_8c_1a283501cac6859a7911aa08a14ea86a11.html">Function fatal(const char *, int)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_CMakeLists_8txt_1a9c1a5f2d15e6fd5b809c8c9a50c2a1e4.html">Function find_package</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_getTime_8cpp_1a0e47c74b5a3e6246b9936d96ff4c66b1.html">Function GetTime()</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_getTime_8h_1a0e47c74b5a3e6246b9936d96ff4c66b1.html">Function GetTime()</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_o3ds__ping_8c_1a3c04138a5bfe5d72780bb7e82a18e627.html">Function main(int, char **)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_o3ds__pingServer_8c_1a3c04138a5bfe5d72780bb7e82a18e627.html">Function main(int, char **)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_context_8cpp_1af688058e6ca1a96b2ae4ff08f8a3d9ed.html">Function O3DS::axisSign</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1a8abab83081d801967e44a6eb0782848a.html">Function O3DS::createRoot</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1aa1d2d166bff618fdf38d4c1cf4e9c745.html">Function O3DS::finalize</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_context_8cpp_1afddf05018fa7475b24c474d3285e0f10.html">Function O3DS::findAxis</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_math_8h_1a130eeff542050e30b4f4f1fd0f2bff8e.html">Function O3DS::fromQuaternion</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_o3ds__version_8h_1af1ae06265a5c5e533498b7e1d31571c7.html">Function O3DS::getVersion</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1a95f94ac6998b730d35ec6d783f2dc722.html">Function O3DS::operator&lt;&lt;(BinaryStream&amp;, float)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1a2fe915ffa83e0ba69ae735b70bd7891e.html">Function O3DS::operator&lt;&lt;(BinaryStream&amp;, double)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1aebc3cafd3c225c56d13789b8f4baa539.html">Function O3DS::operator&lt;&lt;(BinaryStream&amp;, std::string)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1ad78439ff5686c9e398f8fa943d838829.html">Function O3DS::operator&lt;&lt;(BinaryStream&amp;, uint16_t)</a></li>
+<li class="toctree-l4 current"><a class="current reference internal" href="#">Function O3DS::operator&lt;&lt;(BinaryStream&amp;, uint32_t)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1a0f24a542128f1e9818fe1c2737a1a71f.html">Function O3DS::operator&lt;&lt;(BinaryStream&amp;, uint64_t)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1a217e4d9b562a6bbbdfec8627cf0d767d.html">Function O3DS::operator&lt;&lt;(BinaryStream&amp;, uint8_t)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1add30b75efa76f7b308abaf3337372dc6.html">Function O3DS::operator&lt;&lt;(BinaryStream&amp;, const std::vector&lt;uint8_t&gt;&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1a2dcf5d23d83e8515ad6b782632a3e2ca.html">Function O3DS::operator&gt;&gt;(BinaryStream&amp;, float&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1ab297fb262ea85119b36e2addb63bc6f5.html">Function O3DS::operator&gt;&gt;(BinaryStream&amp;, double&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1ab9cb86b2e302849068898b6201f74f71.html">Function O3DS::operator&gt;&gt;(BinaryStream&amp;, std::string&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1a99bb9197f92069fc6bca2577c7885e8b.html">Function O3DS::operator&gt;&gt;(BinaryStream&amp;, uint16_t&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1a69a5fa581552486e9c2a71f4228ac528.html">Function O3DS::operator&gt;&gt;(BinaryStream&amp;, uint32_t&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1a8bd6f90cf81df9158e7fcf66a46f41c2.html">Function O3DS::operator&gt;&gt;(BinaryStream&amp;, uint64_t&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1a8429ab2eaf7c9b05ea9b472f5aa4a234.html">Function O3DS::operator&gt;&gt;(BinaryStream&amp;, uint8_t&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8cpp_1a7ed12d7260ede0898eea009db29adaf3.html">Function O3DS::operator&gt;&gt;(BinaryStream&amp;, std::vector&lt;uint8_t&gt;&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_math_8h_1a302281879be1f58b7287602af4f61de3.html">Function O3DS::rad</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_math_8h_1aa45241324945ec88c4846ad7496428e6.html">Function O3DS::rotateX</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_math_8h_1a844706245127c7afe8e1eb4c38275ad4.html">Function O3DS::rotateY</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_math_8h_1a822e5b0eb57cb453b5f7d96bc1167011.html">Function O3DS::rotateZ</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_math_8h_1a4b3fcb7f8ff41f1c4de735a084c27662.html">Function O3DS::scale</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8h_1a4275f09e7e128d4d4fe8c41bc7b7aa9c.html">Function O3DS::swap(uint64_t)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8h_1ad02fa437ccb14d0ef4c590c588adf0fc.html">Function O3DS::swap(uint32_t)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8h_1a1a817606d0b7d2442245eda84292c7f7.html">Function O3DS::swap(uint16_t)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8h_1a56e8038b5518020dc5afe8ba7a1a658f.html">Function O3DS::swap(float)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_binary__stream_8h_1a1db4a8d9f21a20d50581abea9ca674d3.html">Function O3DS::swap(double)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_math_8h_1ab3dfc6f552c5a0009e5267ad5e2c252c.html">Function O3DS::toQuaternion</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_math_8h_1a035091d4d6f308294a59a060d9c00b37.html">Function O3DS::translate(double, double, double)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_math_8h_1a399e44a21aec2a9d41e82385d844a940.html">Function O3DS::translate(const Eigen::Vector3d&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_context_8cpp_1a71981d6c97ddb5344c7f83ee8e0c9b65.html">Function O3DS::unitToMetres</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1a84e24322bfb0bbed82fb25b5b1d42370.html">Function operator&gt;&gt;(const O3DS::TransformTranslation&amp;, O3DS::Data::Translation&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1ad40012b3aff24c3caa2b5e657dff477c.html">Function operator&gt;&gt;(const O3DS::Data::Translation&amp;, O3DS::TransformTranslation&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1a2d609c40cb9aeb0344163aa891d0c1d8.html">Function operator&gt;&gt;(const O3DS::Data::TranslationUpdate&amp;, O3DS::TransformTranslation&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1ae31e0c415865cd436ff70f683a99fa76.html">Function operator&gt;&gt;(const O3DS::TransformRotation&amp;, O3DS::Data::Rotation&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1aeaa24242a75aaebacad30c6175a36b19.html">Function operator&gt;&gt;(const O3DS::Data::Rotation&amp;, O3DS::TransformRotation&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1a0b3b556b53d65ead94e4d0c6bdecb8dd.html">Function operator&gt;&gt;(const O3DS::Data::RotationUpdate&amp;, O3DS::TransformRotation&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1a47a27dc54599df534ba431778365957c.html">Function operator&gt;&gt;(const O3DS::TransformScale&amp;, O3DS::Data::Scale&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1a84276a0069e6e4caaa487c2303588549.html">Function operator&gt;&gt;(const O3DS::Data::Scale&amp;, O3DS::TransformScale&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1ae90e7a3a63ba366540fbfe8c9df7189f.html">Function operator&gt;&gt;(const O3DS::Data::ScaleUpdate&amp;, O3DS::TransformScale&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1a2069a4812baff3df69f7d214544fbaeb.html">Function operator&gt;&gt;(const O3DS::TransformMatrix&amp;, O3DS::Data::Matrix&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_model_8cpp_1a5f0b82b3258a989a6815bfde04e6a752.html">Function operator&gt;&gt;(const O3DS::Data::Matrix&amp;, O3DS::TransformMatrix&amp;)</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_o3ds__pingServer_8c_1ab18278a433c6ccfc53fb44fb03c1466f.html">Function server</a></li>
+<li class="toctree-l4"><a class="reference internal" href="function_o3ds__pingServer_8c_1a000d64ca6d7b170099e2090bed3fb770.html">Function server_cb</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#defines">Defines</a></li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#typedefs">Typedefs</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../license.html">License</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Open3DStream</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="o3ds.html">Reference</a></li>
+      <li class="breadcrumb-item active">Function O3DS::operator&lt;&lt;(BinaryStream&amp;, uint32_t)</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/o3ds/function_binary__stream_8cpp_1a86aaae5f07dcfa26835c7cc79f63cdd8.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="function-o3ds-operator-binarystream-uint32-t">
+<span id="exhale-function-binary-stream-8cpp-1a86aaae5f07dcfa26835c7cc79f63cdd8"></span><h1>Function O3DS::operator&lt;&lt;(BinaryStream&amp;, uint32_t)<a class="headerlink" href="#function-o3ds-operator-binarystream-uint32-t" title="Link to this heading"></a></h1>
+<ul class="simple">
+<li><p>Defined in <a class="reference internal" href="file_src_o3ds_binary_stream.cpp.html#file-src-o3ds-binary-stream-cpp"><span class="std std-ref">File binary_stream.cpp</span></a></p></li>
+</ul>
+<section id="function-documentation">
+<h2>Function Documentation<a class="headerlink" href="#function-documentation" title="Link to this heading"></a></h2>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DSlsER12BinaryStream8uint32_t">
+<span id="_CPPv3N4O3DSlsER12BinaryStream8uint32_t"></span><span id="_CPPv2N4O3DSlsER12BinaryStream8uint32_t"></span><span id="O3DS::lshift-operator__BinaryStreamR.uint32_t"></span><span class="target" id="binary__stream_8cpp_1a86aaae5f07dcfa26835c7cc79f63cdd8"></span><a class="reference internal" href="classO3DS_1_1BinaryStream.html#_CPPv4N4O3DS12BinaryStreamE" title="O3DS::BinaryStream"><span class="n"><span class="pre">BinaryStream</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-prename descclassname"><span class="n"><span class="pre">O3DS</span></span><span class="p"><span class="pre">::</span></span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">&lt;&lt;</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="classO3DS_1_1BinaryStream.html#_CPPv4N4O3DS12BinaryStreamE" title="O3DS::BinaryStream"><span class="n"><span class="pre">BinaryStream</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">stream</span></span>, <span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">value</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DSlsER12BinaryStream8uint32_t" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="function_binary__stream_8cpp_1ad78439ff5686c9e398f8fa943d838829.html" class="btn btn-neutral float-left" title="Function O3DS::operator&lt;&lt;(BinaryStream&amp;, uint16_t)" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="function_binary__stream_8cpp_1a0f24a542128f1e9818fe1c2737a1a71f.html" class="btn btn-neutral float-right" title="Function O3DS::operator&lt;&lt;(BinaryStream&amp;, uint64_t)" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2022, Alastair Macleod.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

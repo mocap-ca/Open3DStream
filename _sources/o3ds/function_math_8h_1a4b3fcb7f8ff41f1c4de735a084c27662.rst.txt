@@ -1,0 +1,14 @@
+.. _exhale_function_math_8h_1a4b3fcb7f8ff41f1c4de735a084c27662:
+
+Function O3DS::scale
+====================
+
+- Defined in :ref:`file_src_o3ds_math.h`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: O3DS::scale(const Eigen::Vector3d&)
+   :project: o3ds

@@ -1,26 +1,25 @@
+
+
 <!DOCTYPE html>
-<html class="writer-html5" lang="en" >
+<html class="writer-html5" lang="en" data-content_root="../">
 <head>
-  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Class SubjectList &mdash; Open3DStream  documentation</title>
-      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/graphviz.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/collapsible-lists/css/tree_view.css" type="text/css" />
-  <!--[if lt IE 9]>
-    <script src="../_static/js/html5shiv.min.js"></script>
-  <![endif]-->
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
   
-        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-        <script src="../_static/jquery.js"></script>
-        <script src="../_static/underscore.js"></script>
-        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
-        <script src="../_static/doctools.js"></script>
-        <script src="../_static/sphinx_highlight.js"></script>
-        <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js"></script>
-        <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js"></script>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -33,11 +32,15 @@
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
         <div class="wy-side-nav-search" >
-            <a href="../index.html" class="icon icon-home"> Open3DStream
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Open3DStream
           </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
@@ -56,34 +59,52 @@
 <li class="toctree-l2 current"><a class="reference internal" href="o3ds.html#full-api">Full API</a><ul class="current">
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#namespaces">Namespaces</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="o3ds.html#classes-and-structs">Classes and Structs</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1BuilderSet.html">Struct BuilderSet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1SubjectList_1_1iterator.html">Struct SubjectList::iterator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1SubjectList_1_1RosterEntry.html">Struct SubjectList::RosterEntry</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1TransformList_1_1iterator.html">Struct TransformList::iterator</a></li>
 <li class="toctree-l4"><a class="reference internal" href="structwork.html">Struct work</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncClient.html">Class AsyncClient</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncConnector.html">Class AsyncConnector</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncNngConnector.html">Class AsyncNngConnector</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPair.html">Class AsyncPair</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPairClient.html">Class AsyncPairClient</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPairServer.html">Class AsyncPairServer</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipeline.html">Class AsyncPipeline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipelinePull.html">Class AsyncPipelinePull</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipelinePush.html">Class AsyncPipelinePush</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPublisher.html">Class AsyncPublisher</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncReply.html">Class AsyncReply</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncRequest.html">Class AsyncRequest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncRequestReply.html">Class AsyncRequestReply</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncServer.html">Class AsyncServer</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncSubscriber.html">Class AsyncSubscriber</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1BinaryStream.html">Class BinaryStream</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1BlockingNngConnector.html">Class BlockingNngConnector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CameraBuilder.html">Class CameraBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CameraSubject.html">Class CameraSubject</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ClientPair.html">Class ClientPair</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Connector.html">Class Connector</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Context.html">Class Context</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Matrix.html">Template Class Matrix</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ConversionContext.html">Class ConversionContext</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CurveSubject.html">Class CurveSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1JointBuilder.html">Class JointBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PerformerSubject.html">Class PerformerSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PipelinePull.html">Class PipelinePull</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PipelinePush.html">Class PipelinePush</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Publisher.html">Class Publisher</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Pull.html">Class Pull</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Push.html">Class Push</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Reply.html">Class Reply</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Request.html">Class Request</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1RigidbodyBuilder.html">Class RigidbodyBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1RigidbodySubject.html">Class RigidbodySubject</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ServerPair.html">Class ServerPair</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Socket.html">Class Socket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SocketAddress.html">Class SocketAddress</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SocketException.html">Class SocketException</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1StreamException.html">Class StreamException</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Subject.html">Class Subject</a></li>
 <li class="toctree-l4 current"><a class="current reference internal" href="#">Class SubjectList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Subscriber.html">Class Subscriber</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TcpSocket.html">Class TcpSocket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="class_structO3DS_1_1TimeEnvelope.html">Class TimeEnvelope</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Transform.html">Class Transform</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformBuilder.html">Class TransformBuilder</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformComponent.html">Class TransformComponent</a></li>
@@ -92,18 +113,15 @@
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformRotation.html">Class TransformRotation</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformScale.html">Class TransformScale</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformTranslation.html">Class TransformTranslation</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Vector3.html">Template Class Vector3</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Vector4.html">Template Class Vector4</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Websocket.html">Class Websocket</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1WebsocketBroadcastServer.html">Class WebsocketBroadcastServer</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1WebsocketClient.html">Class WebsocketClient</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1UdpSocket.html">Class UdpSocket</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classStarts.html">Class Starts</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classVector.html">Class Vector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpCombiner.html">Class UdpCombiner</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpFragmenter.html">Class UdpFragmenter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpMapper.html">Class UdpMapper</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#enums">Enums</a></li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#functions">Functions</a></li>
-<li class="toctree-l3"><a class="reference internal" href="o3ds.html#variables">Variables</a></li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#defines">Defines</a></li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#typedefs">Typedefs</a></li>
 </ul>
@@ -126,9 +144,9 @@
         <div class="rst-content">
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
-          <li><a href="o3ds.html">Reference</a> &raquo;</li>
-      <li>Class SubjectList</li>
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="o3ds.html">Reference</a></li>
+      <li class="breadcrumb-item active">Class SubjectList</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/o3ds/classO3DS_1_1SubjectList.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -139,109 +157,271 @@
            <div itemprop="articleBody">
              
   <section id="class-subjectlist">
-<span id="exhale-class-classo3ds-1-1subjectlist"></span><h1>Class SubjectList<a class="headerlink" href="#class-subjectlist" title="Permalink to this heading"></a></h1>
+<span id="exhale-class-classo3ds-1-1subjectlist"></span><h1>Class SubjectList<a class="headerlink" href="#class-subjectlist" title="Link to this heading"></a></h1>
 <ul class="simple">
 <li><p>Defined in <a class="reference internal" href="file_src_o3ds_model.h.html#file-src-o3ds-model-h"><span class="std std-ref">File model.h</span></a></p></li>
 </ul>
+<section id="nested-relationships">
+<h2>Nested Relationships<a class="headerlink" href="#nested-relationships" title="Link to this heading"></a></h2>
+<section id="nested-types">
+<h3>Nested Types<a class="headerlink" href="#nested-types" title="Link to this heading"></a></h3>
+<ul class="simple">
+<li><p><a class="reference internal" href="structO3DS_1_1SubjectList_1_1RosterEntry.html#exhale-struct-structo3ds-1-1subjectlist-1-1rosterentry"><span class="std std-ref">Struct SubjectList::RosterEntry</span></a></p></li>
+<li><p><a class="reference internal" href="structO3DS_1_1SubjectList_1_1iterator.html#exhale-struct-structo3ds-1-1subjectlist-1-1iterator"><span class="std std-ref">Struct SubjectList::iterator</span></a></p></li>
+</ul>
+</section>
+</section>
 <section id="class-documentation">
-<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Permalink to this heading"></a></h2>
+<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Link to this heading"></a></h2>
 <dl class="cpp class">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectListE">
-<span id="_CPPv3N4O3DS11SubjectListE"></span><span id="_CPPv2N4O3DS11SubjectListE"></span><span id="O3DS::SubjectList"></span><span class="target" id="classO3DS_1_1SubjectList"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">SubjectList</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectListE" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS11SubjectListE"></span><span id="_CPPv2N4O3DS11SubjectListE"></span><span id="O3DS::SubjectList"></span><span class="target" id="classO3DS_1_1SubjectList"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">SubjectList</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectListE" title="Link to this definition"></a><br /></dt>
 <dd><p>A collection of subjects. </p>
 <div class="breathe-sectiondef docutils container">
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList11SubjectListEv">
-<span id="_CPPv3N4O3DS11SubjectList11SubjectListEv"></span><span id="_CPPv2N4O3DS11SubjectList11SubjectListEv"></span><span id="O3DS::SubjectList::SubjectList"></span><span class="target" id="classO3DS_1_1SubjectList_1a3a206f35c1a70f3d02f9842007ac26d3"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">SubjectList</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList11SubjectListEv" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS11SubjectList11SubjectListEv"></span><span id="_CPPv2N4O3DS11SubjectList11SubjectListEv"></span><span id="O3DS::SubjectList::SubjectList"></span><span class="target" id="classO3DS_1_1SubjectList_1a3a206f35c1a70f3d02f9842007ac26d3"></span><span class="sig-name descname"><span class="n"><span class="pre">SubjectList</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList11SubjectListEv" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList11SubjectListERK11SubjectList">
-<span id="_CPPv3N4O3DS11SubjectList11SubjectListERK11SubjectList"></span><span id="_CPPv2N4O3DS11SubjectList11SubjectListERK11SubjectList"></span><span id="O3DS::SubjectList::SubjectList__SubjectListCR"></span><span class="target" id="classO3DS_1_1SubjectList_1a008cb6c852b209d556b938f247ad3c8e"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">SubjectList</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS11SubjectList11SubjectListERK11SubjectList" title="O3DS::SubjectList::SubjectList"><span class="n"><span class="pre">SubjectList</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">other</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList11SubjectListERK11SubjectList" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS11SubjectList11SubjectListERK11SubjectList"></span><span id="_CPPv2N4O3DS11SubjectList11SubjectListERK11SubjectList"></span><span id="O3DS::SubjectList::SubjectList__SubjectListCR"></span><span class="target" id="classO3DS_1_1SubjectList_1a26d630a19d05baa142b32c6939894202"></span><span class="sig-name descname"><span class="n"><span class="pre">SubjectList</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS11SubjectList11SubjectListERK11SubjectList" title="O3DS::SubjectList::SubjectList"><span class="n"><span class="pre">SubjectList</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">other</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">delete</span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList11SubjectListERK11SubjectList" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectListD0Ev">
-<span id="_CPPv3N4O3DS11SubjectListD0Ev"></span><span id="_CPPv2N4O3DS11SubjectListD0Ev"></span><span id="O3DS::SubjectList::~SubjectList"></span><span class="target" id="classO3DS_1_1SubjectList_1a35b5f6356318eba653917cd527dea923"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">~SubjectList</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectListD0Ev" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS11SubjectListD0Ev"></span><span id="_CPPv2N4O3DS11SubjectListD0Ev"></span><span id="O3DS::SubjectList::~SubjectList"></span><span class="target" id="classO3DS_1_1SubjectList_1a1200c63f57ca8b146820a98a489fc148"></span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">~SubjectList</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectListD0Ev" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList10addSubjectENSt6stringEPv">
-<span id="_CPPv3N4O3DS11SubjectList10addSubjectENSt6stringEPv"></span><span id="_CPPv2N4O3DS11SubjectList10addSubjectENSt6stringEPv"></span><span id="O3DS::SubjectList::addSubject__ss.voidP"></span><span class="target" id="classO3DS_1_1SubjectList_1ab24cb029f329533d386b76304742eedf"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="classO3DS_1_1Subject.html#_CPPv4N4O3DS7SubjectE" title="O3DS::Subject"><span class="n"><span class="pre">Subject</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="n"><span class="pre">addSubject</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">name</span></span>, <span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">ref</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList10addSubjectENSt6stringEPv" title="Permalink to this definition"></a><br /></dt>
-<dd></dd></dl>
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList9allFiniteEv">
+<span id="_CPPv3N4O3DS11SubjectList9allFiniteEv"></span><span id="_CPPv2N4O3DS11SubjectList9allFiniteEv"></span><span id="O3DS::SubjectList::allFinite"></span><span class="target" id="classO3DS_1_1SubjectList_1a0d037c8e17a172ed004170dbbf7718ad"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">allFinite</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList9allFiniteEv" title="Link to this definition"></a><br /></dt>
+<dd><p>Check for nan or inf. </p>
+</dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList11findSubjectERKNSt6stringE">
-<span id="_CPPv3N4O3DS11SubjectList11findSubjectERKNSt6stringE"></span><span id="_CPPv2N4O3DS11SubjectList11findSubjectERKNSt6stringE"></span><span id="O3DS::SubjectList::findSubject__ssCR"></span><span class="target" id="classO3DS_1_1SubjectList_1aa2a1e2dc23703c9fb2d65f363bae7ca4"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="classO3DS_1_1Subject.html#_CPPv4N4O3DS7SubjectE" title="O3DS::Subject"><span class="n"><span class="pre">Subject</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="n"><span class="pre">findSubject</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">name</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList11findSubjectERKNSt6stringE" title="Permalink to this definition"></a><br /></dt>
-<dd></dd></dl>
+<dt class="sig sig-object cpp" id="_CPPv4I0EN4O3DS11SubjectList16findOrAddSubjectEP1TRKNSt6stringE">
+<span id="_CPPv3I0EN4O3DS11SubjectList16findOrAddSubjectERKNSt6stringE"></span><span id="_CPPv2I0EN4O3DS11SubjectList16findOrAddSubjectERKNSt6stringE"></span><span class="k"><span class="pre">template</span></span><span class="p"><span class="pre">&lt;</span></span><span class="k"><span class="pre">typename</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">T</span></span></span><span class="p"><span class="pre">&gt;</span></span><br /><span class="target" id="classO3DS_1_1SubjectList_1acdaea7365a2b31f70a5da2359c00af12"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I0EN4O3DS11SubjectList16findOrAddSubjectEP1TRKNSt6stringE" title="O3DS::SubjectList::findOrAddSubject::T"><span class="n"><span class="pre">T</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="n"><span class="pre">findOrAddSubject</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">uuid</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4I0EN4O3DS11SubjectList16findOrAddSubjectEP1TRKNSt6stringE" title="Link to this definition"></a><br /></dt>
+<dd><p>Add a new subject to the list. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4I0EN4O3DS11SubjectList17findSubjectByNameEP1TRKNSt6stringE">
+<span id="_CPPv3I0EN4O3DS11SubjectList17findSubjectByNameERKNSt6stringE"></span><span id="_CPPv2I0EN4O3DS11SubjectList17findSubjectByNameERKNSt6stringE"></span><span class="k"><span class="pre">template</span></span><span class="p"><span class="pre">&lt;</span></span><span class="k"><span class="pre">typename</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">T</span></span></span><span class="p"><span class="pre">&gt;</span></span><br /><span class="target" id="classO3DS_1_1SubjectList_1aa1d2f80a4311d6a8c2b01d5fe60f549d"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I0EN4O3DS11SubjectList17findSubjectByNameEP1TRKNSt6stringE" title="O3DS::SubjectList::findSubjectByName::T"><span class="n"><span class="pre">T</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="n"><span class="pre">findSubjectByName</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">name</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4I0EN4O3DS11SubjectList17findSubjectByNameEP1TRKNSt6stringE" title="Link to this definition"></a><br /></dt>
+<dd><p>Find a subject by name. nullptr if not found. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4I0EN4O3DS11SubjectList17findSubjectByUuidEP1TRKNSt6stringE">
+<span id="_CPPv3I0EN4O3DS11SubjectList17findSubjectByUuidERKNSt6stringE"></span><span id="_CPPv2I0EN4O3DS11SubjectList17findSubjectByUuidERKNSt6stringE"></span><span class="k"><span class="pre">template</span></span><span class="p"><span class="pre">&lt;</span></span><span class="k"><span class="pre">typename</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">T</span></span></span><span class="p"><span class="pre">&gt;</span></span><br /><span class="target" id="classO3DS_1_1SubjectList_1a6815d30559f4ed7a77c13ead379a7cf6"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4I0EN4O3DS11SubjectList17findSubjectByUuidEP1TRKNSt6stringE" title="O3DS::SubjectList::findSubjectByUuid::T"><span class="n"><span class="pre">T</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="n"><span class="pre">findSubjectByUuid</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">uuid</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4I0EN4O3DS11SubjectList17findSubjectByUuidEP1TRKNSt6stringE" title="Link to this definition"></a><br /></dt>
+<dd><p>Find a subject by unique id. nullptr if not found. </p>
+</dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList6updateEv">
-<span id="_CPPv3N4O3DS11SubjectList6updateEv"></span><span id="_CPPv2N4O3DS11SubjectList6updateEv"></span><span id="O3DS::SubjectList::update"></span><span class="target" id="classO3DS_1_1SubjectList_1a101e5aac66999bc3d7c76bf87e2d971a"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">update</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList6updateEv" title="Permalink to this definition"></a><br /></dt>
-<dd></dd></dl>
+<span id="_CPPv3N4O3DS11SubjectList6updateEv"></span><span id="_CPPv2N4O3DS11SubjectList6updateEv"></span><span id="O3DS::SubjectList::update"></span><span class="target" id="classO3DS_1_1SubjectList_1a101e5aac66999bc3d7c76bf87e2d971a"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">update</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList6updateEv" title="Link to this definition"></a><br /></dt>
+<dd><p>update transforms (virtual) </p>
+</dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList4sizeEv">
-<span id="_CPPv3N4O3DS11SubjectList4sizeEv"></span><span id="_CPPv2N4O3DS11SubjectList4sizeEv"></span><span id="O3DS::SubjectList::size"></span><span class="target" id="classO3DS_1_1SubjectList_1ad89de9216394d6b168d53cb2693209cf"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">size</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList4sizeEv" title="Permalink to this definition"></a><br /></dt>
-<dd></dd></dl>
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList12calcMatricesEv">
+<span id="_CPPv3N4O3DS11SubjectList12calcMatricesEv"></span><span id="_CPPv2N4O3DS11SubjectList12calcMatricesEv"></span><span id="O3DS::SubjectList::calcMatrices"></span><span class="target" id="classO3DS_1_1SubjectList_1a4385701e128dfd9cf0f770b27a6f5b2e"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">calcMatrices</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList12calcMatricesEv" title="Link to this definition"></a><br /></dt>
+<dd><p>Calculate the world matrices, with conversions applied. </p>
+</dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList5beginEv">
-<span id="_CPPv3N4O3DS11SubjectList5beginEv"></span><span id="_CPPv2N4O3DS11SubjectList5beginEv"></span><span id="O3DS::SubjectList::begin"></span><span class="target" id="classO3DS_1_1SubjectList_1af394995f9c711f31f514eee2b4d083ee"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="classO3DS_1_1Subject.html#_CPPv4N4O3DS7SubjectE" title="O3DS::Subject"><span class="n"><span class="pre">Subject</span></span></a><span class="p"><span class="pre">*</span></span><span class="p"><span class="pre">&gt;</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">iterator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">begin</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList5beginEv" title="Permalink to this definition"></a><br /></dt>
-<dd></dd></dl>
+<span id="_CPPv3N4O3DS11SubjectList5beginEv"></span><span id="_CPPv2N4O3DS11SubjectList5beginEv"></span><span id="O3DS::SubjectList::begin"></span><span class="target" id="classO3DS_1_1SubjectList_1a4ca578431ee2b60a2c83ba332a7cc8ef"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS11SubjectList8iteratorE" title="O3DS::SubjectList::iterator"><span class="n"><span class="pre">iterator</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">begin</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList5beginEv" title="Link to this definition"></a><br /></dt>
+<dd><p>Raw pointer begin. </p>
+</dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList3endEv">
-<span id="_CPPv3N4O3DS11SubjectList3endEv"></span><span id="_CPPv2N4O3DS11SubjectList3endEv"></span><span id="O3DS::SubjectList::end"></span><span class="target" id="classO3DS_1_1SubjectList_1ad4348b198cfc764958e31fe896234a86"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="classO3DS_1_1Subject.html#_CPPv4N4O3DS7SubjectE" title="O3DS::Subject"><span class="n"><span class="pre">Subject</span></span></a><span class="p"><span class="pre">*</span></span><span class="p"><span class="pre">&gt;</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">iterator</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">end</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList3endEv" title="Permalink to this definition"></a><br /></dt>
-<dd></dd></dl>
+<span id="_CPPv3N4O3DS11SubjectList3endEv"></span><span id="_CPPv2N4O3DS11SubjectList3endEv"></span><span id="O3DS::SubjectList::end"></span><span class="target" id="classO3DS_1_1SubjectList_1a29959c190e820185f8693d712001cd1c"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS11SubjectList8iteratorE" title="O3DS::SubjectList::iterator"><span class="n"><span class="pre">iterator</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">end</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList3endEv" title="Link to this definition"></a><br /></dt>
+<dd><p>Raw pointer end. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList4sizeEv">
+<span id="_CPPv3N4O3DS11SubjectList4sizeEv"></span><span id="_CPPv2N4O3DS11SubjectList4sizeEv"></span><span id="O3DS::SubjectList::size"></span><span class="target" id="classO3DS_1_1SubjectList_1ad89de9216394d6b168d53cb2693209cf"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">size</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList4sizeEv" title="Link to this definition"></a><br /></dt>
+<dd><p>Number of subjects. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK4O3DS11SubjectList11activeCountEv">
+<span id="_CPPv3NK4O3DS11SubjectList11activeCountEv"></span><span id="_CPPv2NK4O3DS11SubjectList11activeCountEv"></span><span id="O3DS::SubjectList::activeCountC"></span><span class="target" id="classO3DS_1_1SubjectList_1a1dd72b0e8be56b7de19f00b8a99e9174"></span><span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">activeCount</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK4O3DS11SubjectList11activeCountEv" title="Link to this definition"></a><br /></dt>
+<dd><p>Number of active Subjects. </p>
+</dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectListixEi">
-<span id="_CPPv3N4O3DS11SubjectListixEi"></span><span id="_CPPv2N4O3DS11SubjectListixEi"></span><span id="O3DS::SubjectList::subscript-operator__i"></span><span class="target" id="classO3DS_1_1SubjectList_1a5b7f77f5a53240a95953a55fe1f9b232"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="classO3DS_1_1Subject.html#_CPPv4N4O3DS7SubjectE" title="O3DS::Subject"><span class="n"><span class="pre">Subject</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">[]</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">ref</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectListixEi" title="Permalink to this definition"></a><br /></dt>
-<dd></dd></dl>
+<span id="_CPPv3N4O3DS11SubjectListixEi"></span><span id="_CPPv2N4O3DS11SubjectListixEi"></span><span id="O3DS::SubjectList::subscript-operator__i"></span><span class="target" id="classO3DS_1_1SubjectList_1a963d1e87fc4cea0b81fc7e1baaa03cda"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="classO3DS_1_1Subject.html#_CPPv4N4O3DS7SubjectE" title="O3DS::Subject"><span class="n"><span class="pre">Subject</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">[]</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">i</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectListixEi" title="Link to this definition"></a><br /></dt>
+<dd><p>Raw pointer getter. </p>
+</dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList9SerializeERNSt6vectorIcEEd">
-<span id="_CPPv3N4O3DS11SubjectList9SerializeERNSt6vectorIcEEd"></span><span id="_CPPv2N4O3DS11SubjectList9SerializeERNSt6vectorIcEEd"></span><span id="O3DS::SubjectList::Serialize__std::vector:c:R.double"></span><span class="target" id="classO3DS_1_1SubjectList_1a59472d7378cc4150d6e84314a86dedba"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Serialize</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">char</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">outbuf</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">timestamp</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0.0</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList9SerializeERNSt6vectorIcEEd" title="Permalink to this definition"></a><br /></dt>
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList15serializeRosterERNSt6vectorIcEERKNSt6stringE">
+<span id="_CPPv3N4O3DS11SubjectList15serializeRosterERNSt6vectorIcEERKNSt6stringE"></span><span id="_CPPv2N4O3DS11SubjectList15serializeRosterERNSt6vectorIcEERKNSt6stringE"></span><span id="O3DS::SubjectList::serializeRoster__std::vector:c:R.ssCR"></span><span class="target" id="classO3DS_1_1SubjectList_1a05cfdaa0f33ed4d6c156737331585035"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">serializeRoster</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">char</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">outbuf</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">senderId</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList15serializeRosterERNSt6vectorIcEERKNSt6stringE" title="Link to this definition"></a><br /></dt>
+<dd><p>Encode a roster packet: the uuid and name of every ENABLED subject, under ‘senderId’, which a receiver keeps one roster per. It carries the coordinate context but no subjects and no sample time - it is a statement about membership, not data. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList9serializeERNSt6vectorIcEEdRKNSt6stringE">
+<span id="_CPPv3N4O3DS11SubjectList9serializeERNSt6vectorIcEEdRKNSt6stringE"></span><span id="_CPPv2N4O3DS11SubjectList9serializeERNSt6vectorIcEEdRKNSt6stringE"></span><span id="O3DS::SubjectList::serialize__std::vector:c:R.double.ssCR"></span><span class="target" id="classO3DS_1_1SubjectList_1a221301cdb1997c8a7908f588cd9220d9"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">serialize</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">char</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">outbuf</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">timestamp</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0.0</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">timcode</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">(</span></span><span class="p"><span class="pre">)</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList9serializeERNSt6vectorIcEEdRKNSt6stringE" title="Link to this definition"></a><br /></dt>
 <dd><p>Encode all of the items in the subject list as binary data. </p>
 </dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList15SerializeUpdateERNSt6vectorIcEEd">
-<span id="_CPPv3N4O3DS11SubjectList15SerializeUpdateERNSt6vectorIcEEd"></span><span id="_CPPv2N4O3DS11SubjectList15SerializeUpdateERNSt6vectorIcEEd"></span><span id="O3DS::SubjectList::SerializeUpdate__std::vector:c:R.double"></span><span class="target" id="classO3DS_1_1SubjectList_1aabdb08d7ed95db8cb09d71f6a19eeb11"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">SerializeUpdate</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">char</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">outbuf</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">timestamp</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0.0</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList15SerializeUpdateERNSt6vectorIcEEd" title="Permalink to this definition"></a><br /></dt>
-<dd></dd></dl>
-
-<dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList5ParseEPKc6size_tP16TransformBuilder">
-<span id="_CPPv3N4O3DS11SubjectList5ParseEPKc6size_tP16TransformBuilder"></span><span id="_CPPv2N4O3DS11SubjectList5ParseEPKc6size_tP16TransformBuilder"></span><span id="O3DS::SubjectList::Parse__cCP.s.TransformBuilderP"></span><span class="target" id="classO3DS_1_1SubjectList_1a4c5e87fc638f0a9a30ad587e029424a0"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Parse</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">data</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">len</span></span>, <a class="reference internal" href="classO3DS_1_1TransformBuilder.html#_CPPv4N4O3DS16TransformBuilderE" title="O3DS::TransformBuilder"><span class="n"><span class="pre">TransformBuilder</span></span></a><span class="p"><span class="pre">*</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList5ParseEPKc6size_tP16TransformBuilder" title="Permalink to this definition"></a><br /></dt>
-<dd><p>Populate or update the subject list with the binary data provided (created by Serialize) </p>
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList15serializeUpdateERNSt6vectorIcEER6size_tdRKNSt6stringE">
+<span id="_CPPv3N4O3DS11SubjectList15serializeUpdateERNSt6vectorIcEER6size_tdRKNSt6stringE"></span><span id="_CPPv2N4O3DS11SubjectList15serializeUpdateERNSt6vectorIcEER6size_tdRKNSt6stringE"></span><span id="O3DS::SubjectList::serializeUpdate__std::vector:c:R.sR.double.ssCR"></span><span class="target" id="classO3DS_1_1SubjectList_1a0ada8e7da0e568bc9338da01957846d6"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">serializeUpdate</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">char</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">outbuf</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">count</span></span>, <span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">timestamp</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0.0</span></span>, <span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">timcode</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">(</span></span><span class="p"><span class="pre">)</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList15serializeUpdateERNSt6vectorIcEER6size_tdRKNSt6stringE" title="Link to this definition"></a><br /></dt>
+<dd><p>Serialize changes to translation and rotation since last send. </p>
 </dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList12ParseSubjectEPKN4O3DS4Data7SubjectEP16TransformBuilder">
-<span id="_CPPv3N4O3DS11SubjectList12ParseSubjectEPKN4O3DS4Data7SubjectEP16TransformBuilder"></span><span id="_CPPv2N4O3DS11SubjectList12ParseSubjectEPKN4O3DS4Data7SubjectEP16TransformBuilder"></span><span id="O3DS::SubjectList::ParseSubject__O3DS::Data::SubjectCP.TransformBuilderP"></span><span class="target" id="classO3DS_1_1SubjectList_1a2af9587d92895ec37d94f1e5228d552a"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ParseSubject</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">O3DS</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Data</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Subject</span></span><span class="p"><span class="pre">*</span></span>, <a class="reference internal" href="classO3DS_1_1TransformBuilder.html#_CPPv4N4O3DS16TransformBuilderE" title="O3DS::TransformBuilder"><span class="n"><span class="pre">TransformBuilder</span></span></a><span class="p"><span class="pre">*</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList12ParseSubjectEPKN4O3DS4Data7SubjectEP16TransformBuilder" title="Permalink to this definition"></a><br /></dt>
-<dd></dd></dl>
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList5parseEPKc6size_tP10BuilderSetb">
+<span id="_CPPv3N4O3DS11SubjectList5parseEPKc6size_tP10BuilderSetb"></span><span id="_CPPv2N4O3DS11SubjectList5parseEPKc6size_tP10BuilderSetb"></span><span id="O3DS::SubjectList::parse__cCP.s.BuilderSetP.b"></span><span class="target" id="classO3DS_1_1SubjectList_1a57e406ab24a98c6e2f0e21836117ef32"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">parse</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">data</span></span>, <span class="n"><span class="pre">size_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">len</span></span>, <a class="reference internal" href="structO3DS_1_1BuilderSet.html#_CPPv4N4O3DS10BuilderSetE" title="O3DS::BuilderSet"><span class="n"><span class="pre">BuilderSet</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">builders</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span>, <span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">clearInactive</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList5parseEPKc6size_tP10BuilderSetb" title="Link to this definition"></a><br /></dt>
+<dd><p>Populate or update the subject list with the binary data provided (created by Serialize). </p>
+</dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList11ParseUpdateEPKN4O3DS4Data13SubjectUpdateEP16TransformBuilder">
-<span id="_CPPv3N4O3DS11SubjectList11ParseUpdateEPKN4O3DS4Data13SubjectUpdateEP16TransformBuilder"></span><span id="_CPPv2N4O3DS11SubjectList11ParseUpdateEPKN4O3DS4Data13SubjectUpdateEP16TransformBuilder"></span><span id="O3DS::SubjectList::ParseUpdate__O3DS::Data::SubjectUpdateCP.TransformBuilderP"></span><span class="target" id="classO3DS_1_1SubjectList_1a04f9afed31685575a712a9dc8ff09e88"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ParseUpdate</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="n"><span class="pre">O3DS</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">Data</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">SubjectUpdate</span></span><span class="p"><span class="pre">*</span></span>, <a class="reference internal" href="classO3DS_1_1TransformBuilder.html#_CPPv4N4O3DS16TransformBuilderE" title="O3DS::TransformBuilder"><span class="n"><span class="pre">TransformBuilder</span></span></a><span class="p"><span class="pre">*</span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">nullptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList11ParseUpdateEPKN4O3DS4Data13SubjectUpdateEP16TransformBuilder" title="Permalink to this definition"></a><br /></dt>
-<dd></dd></dl>
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList17setDeltaThresholdEd">
+<span id="_CPPv3N4O3DS11SubjectList17setDeltaThresholdEd"></span><span id="_CPPv2N4O3DS11SubjectList17setDeltaThresholdEd"></span><span id="O3DS::SubjectList::setDeltaThreshold__double"></span><span class="target" id="classO3DS_1_1SubjectList_1ab7a28a1add821539966d72c1f0bb1ee1"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">setDeltaThreshold</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">newThreshold</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList17setDeltaThresholdEd" title="Link to this definition"></a><br /></dt>
+<dd><p>Change distance threshold below which O3DS skips transmitting a transform update. </p>
+</dd></dl>
 
 </div>
 <div class="breathe-sectiondef docutils container">
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList6mItemsE">
-<span id="_CPPv3N4O3DS11SubjectList6mItemsE"></span><span id="_CPPv2N4O3DS11SubjectList6mItemsE"></span><span id="O3DS::SubjectList::mItems__std::vector:SubjectP:"></span><span class="target" id="classO3DS_1_1SubjectList_1a9d1b0ecd61d3401d22f71b03d02df682"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="classO3DS_1_1Subject.html#_CPPv4N4O3DS7SubjectE" title="O3DS::Subject"><span class="n"><span class="pre">Subject</span></span></a><span class="p"><span class="pre">*</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mItems</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList6mItemsE" title="Permalink to this definition"></a><br /></dt>
-<dd></dd></dl>
+<span id="_CPPv3N4O3DS11SubjectList6mItemsE"></span><span id="_CPPv2N4O3DS11SubjectList6mItemsE"></span><span id="O3DS::SubjectList::mItems__std::deque:std::unique_ptr:Subject::"></span><span class="target" id="classO3DS_1_1SubjectList_1a127b199f25e1ec4cee1c5cd02c710bd2"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">deque</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">unique_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="classO3DS_1_1Subject.html#_CPPv4N4O3DS7SubjectE" title="O3DS::Subject"><span class="n"><span class="pre">Subject</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mItems</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList6mItemsE" title="Link to this definition"></a><br /></dt>
+<dd><p><a class="reference internal" href="classO3DS_1_1Subject.html#classO3DS_1_1Subject"><span class="std std-ref">Subject</span></a> item list (owned). </p>
+</dd></dl>
 
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList5mTimeE">
-<span id="_CPPv3N4O3DS11SubjectList5mTimeE"></span><span id="_CPPv2N4O3DS11SubjectList5mTimeE"></span><span id="O3DS::SubjectList::mTime__double"></span><span class="target" id="classO3DS_1_1SubjectList_1abc60752f111a5cf1239389edab19ec78"></span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mTime</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList5mTimeE" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS11SubjectList5mTimeE"></span><span id="_CPPv2N4O3DS11SubjectList5mTimeE"></span><span id="O3DS::SubjectList::mTime__double"></span><span class="target" id="classO3DS_1_1SubjectList_1abc60752f111a5cf1239389edab19ec78"></span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mTime</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList5mTimeE" title="Link to this definition"></a><br /></dt>
+<dd><p>Time stamp of last serialization. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList9mTimecodeE">
+<span id="_CPPv3N4O3DS11SubjectList9mTimecodeE"></span><span id="_CPPv2N4O3DS11SubjectList9mTimecodeE"></span><span id="O3DS::SubjectList::mTimecode__ss"></span><span class="target" id="classO3DS_1_1SubjectList_1a9eadf89d5175e331f346feb6efa18611"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mTimecode</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList9mTimecodeE" title="Link to this definition"></a><br /></dt>
+<dd><p>Timecode of the frame/update. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList13mTimeEnvelopeE">
+<span id="_CPPv3N4O3DS11SubjectList13mTimeEnvelopeE"></span><span id="_CPPv2N4O3DS11SubjectList13mTimeEnvelopeE"></span><span id="O3DS::SubjectList::mTimeEnvelope__TimeEnvelope"></span><span class="target" id="classO3DS_1_1SubjectList_1ac41d478e1fe210bd4eb51bbef9c75315"></span><a class="reference internal" href="class_structO3DS_1_1TimeEnvelope.html#_CPPv4N4O3DS12TimeEnvelopeE" title="O3DS::TimeEnvelope"><span class="n"><span class="pre">TimeEnvelope</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mTimeEnvelope</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList13mTimeEnvelopeE" title="Link to this definition"></a><br /></dt>
+<dd><p>What mTime and mTimecode actually are - clock, quality, rate, drop-frame. A sender sets this before <a class="reference internal" href="#classO3DS_1_1SubjectList_1a221301cdb1997c8a7908f588cd9220d9"><span class="std std-ref">serialize()</span></a>/serializeUpdate() the same way it sets mContext; <a class="reference internal" href="#classO3DS_1_1SubjectList_1a57e406ab24a98c6e2f0e21836117ef32"><span class="std std-ref">parse()</span></a> fills it from the packet, or leaves version 0 when the sender predates it. See <a class="reference internal" href="class_structO3DS_1_1TimeEnvelope.html#structO3DS_1_1TimeEnvelope"><span class="std std-ref">TimeEnvelope</span></a>. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList15mDeltaThresholdE">
+<span id="_CPPv3N4O3DS11SubjectList15mDeltaThresholdE"></span><span id="_CPPv2N4O3DS11SubjectList15mDeltaThresholdE"></span><span id="O3DS::SubjectList::mDeltaThreshold__double"></span><span class="target" id="classO3DS_1_1SubjectList_1acd79e712d415a38a6ccfc7c4543c5e3f"></span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mDeltaThreshold</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList15mDeltaThresholdE" title="Link to this definition"></a><br /></dt>
+<dd><p>Threshold for delta updates. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList6mErrorE">
+<span id="_CPPv3N4O3DS11SubjectList6mErrorE"></span><span id="_CPPv2N4O3DS11SubjectList6mErrorE"></span><span id="O3DS::SubjectList::mError__ss"></span><span class="target" id="classO3DS_1_1SubjectList_1a37cb5e4d2f0d93bcc045aa526d6c27c7"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mError</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList6mErrorE" title="Link to this definition"></a><br /></dt>
+<dd><p>Error string from last parse. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList12mPacketUuidsE">
+<span id="_CPPv3N4O3DS11SubjectList12mPacketUuidsE"></span><span id="_CPPv2N4O3DS11SubjectList12mPacketUuidsE"></span><span id="O3DS::SubjectList::mPacketUuids__std::unordered_set:ss:"></span><span class="target" id="classO3DS_1_1SubjectList_1a6a8d8fc7f060f4920edbb985c82b3e31"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">unordered_set</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mPacketUuids</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList12mPacketUuidsE" title="Link to this definition"></a><br /></dt>
+<dd><p>The uuids of the subjects the last <a class="reference internal" href="#classO3DS_1_1SubjectList_1a57e406ab24a98c6e2f0e21836117ef32"><span class="std std-ref">parse()</span></a> actually carried (full or update). mItems keeps every subject ever seen, so “held” is not “in this packet” - and a sender that puts one subject per packet needs a receiver that can tell the two apart. Empty after a failed parse. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList14mRosterVersionE">
+<span id="_CPPv3N4O3DS11SubjectList14mRosterVersionE"></span><span id="_CPPv2N4O3DS11SubjectList14mRosterVersionE"></span><span id="O3DS::SubjectList::mRosterVersion__std::uint8_t"></span><span class="target" id="classO3DS_1_1SubjectList_1ac0aa7d2cd23209187bbad02dc78f84e3"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mRosterVersion</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList14mRosterVersionE" title="Link to this definition"></a><br /></dt>
+<dd><p>The roster the last <a class="reference internal" href="#classO3DS_1_1SubjectList_1a57e406ab24a98c6e2f0e21836117ef32"><span class="std std-ref">parse()</span></a> carried: mRosterVersion is 0 when the packet had none (every data packet), and then mRosterSender and mRoster are empty. A roster lists every subject the sender is sending, quiet or not - the authority list a receiver needs before it can tell “removed” from “not streaming right now”. Cleared at the top of every <a class="reference internal" href="#classO3DS_1_1SubjectList_1a57e406ab24a98c6e2f0e21836117ef32"><span class="std std-ref">parse()</span></a>, like mPacketUuids. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList13mRosterSenderE">
+<span id="_CPPv3N4O3DS11SubjectList13mRosterSenderE"></span><span id="_CPPv2N4O3DS11SubjectList13mRosterSenderE"></span><span id="O3DS::SubjectList::mRosterSender__ss"></span><span class="target" id="classO3DS_1_1SubjectList_1a1de51dc422570a21eba640914b3f602c"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mRosterSender</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList13mRosterSenderE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList7mRosterE">
+<span id="_CPPv3N4O3DS11SubjectList7mRosterE"></span><span id="_CPPv2N4O3DS11SubjectList7mRosterE"></span><span id="O3DS::SubjectList::mRoster__std::vector:RosterEntry:"></span><span class="target" id="classO3DS_1_1SubjectList_1a8016e7ecd5f3f614bf2cd0bdf70df3c6"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">vector</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="#_CPPv4N4O3DS11SubjectList11RosterEntryE" title="O3DS::SubjectList::RosterEntry"><span class="n"><span class="pre">RosterEntry</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mRoster</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList7mRosterE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList8mContextE">
+<span id="_CPPv3N4O3DS11SubjectList8mContextE"></span><span id="_CPPv2N4O3DS11SubjectList8mContextE"></span><span id="O3DS::SubjectList::mContext__Context"></span><span class="target" id="classO3DS_1_1SubjectList_1ae33e5e921c1bb87e193b0b657519c59e"></span><a class="reference internal" href="classO3DS_1_1Context.html#_CPPv4N4O3DS7ContextE" title="O3DS::Context"><span class="n"><span class="pre">Context</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mContext</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList8mContextE" title="Link to this definition"></a><br /></dt>
+<dd><p>The context for this stream ( yup / zup etc). </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList10conversionE">
+<span id="_CPPv3N4O3DS11SubjectList10conversionE"></span><span id="_CPPv2N4O3DS11SubjectList10conversionE"></span><span id="O3DS::SubjectList::conversion__std::unique_ptr:ConversionContext:"></span><span class="target" id="classO3DS_1_1SubjectList_1a751d717fe3f1f51403d838283facf6d6"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">unique_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="classO3DS_1_1ConversionContext.html#_CPPv4N4O3DS17ConversionContextE" title="O3DS::ConversionContext"><span class="n"><span class="pre">ConversionContext</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">conversion</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList10conversionE" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 </div>
+<dl class="cpp struct">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList8iteratorE">
+<span id="_CPPv3N4O3DS11SubjectList8iteratorE"></span><span id="_CPPv2N4O3DS11SubjectList8iteratorE"></span><span id="O3DS::SubjectList::iterator"></span><span class="target" id="structO3DS_1_1SubjectList_1_1iterator"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">iterator</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList8iteratorE" title="Link to this definition"></a><br /></dt>
+<dd><p>Raw pointer iterator. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-types">Public Types</p>
+<dl class="cpp type">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList8iterator8inner_itE">
+<span id="_CPPv3N4O3DS11SubjectList8iterator8inner_itE"></span><span id="_CPPv2N4O3DS11SubjectList8iterator8inner_itE"></span><span class="target" id="structO3DS_1_1SubjectList_1_1iterator_1a12c32cb6989548f146cef78e2caaea3a"></span><span class="k"><span class="pre">using</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">inner_it</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">deque</span></span><span class="p"><span class="pre">&lt;</span></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">unique_ptr</span></span><span class="p"><span class="pre">&lt;</span></span><a class="reference internal" href="classO3DS_1_1Subject.html#_CPPv4N4O3DS7SubjectE" title="O3DS::Subject"><span class="n"><span class="pre">Subject</span></span></a><span class="p"><span class="pre">&gt;</span></span><span class="p"><span class="pre">&gt;</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">iterator</span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList8iterator8inner_itE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK4O3DS11SubjectList8iteratormlEv">
+<span id="_CPPv3NK4O3DS11SubjectList8iteratormlEv"></span><span id="_CPPv2NK4O3DS11SubjectList8iteratormlEv"></span><span id="O3DS::SubjectList::iterator::mul-operatorC"></span><span class="target" id="structO3DS_1_1SubjectList_1_1iterator_1a3e95b4c0fe877b4be76c809d80656c9c"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="classO3DS_1_1Subject.html#_CPPv4N4O3DS7SubjectE" title="O3DS::Subject"><span class="n"><span class="pre">Subject</span></span></a><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">*</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK4O3DS11SubjectList8iteratormlEv" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList8iteratorppEv">
+<span id="_CPPv3N4O3DS11SubjectList8iteratorppEv"></span><span id="_CPPv2N4O3DS11SubjectList8iteratorppEv"></span><span id="O3DS::SubjectList::iterator::inc-operator"></span><span class="target" id="structO3DS_1_1SubjectList_1_1iterator_1afc2d8922f2349a281d128df6cfccc179"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS11SubjectList8iteratorE" title="O3DS::SubjectList::iterator"><span class="n"><span class="pre">iterator</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">++</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList8iteratorppEv" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK4O3DS11SubjectList8iteratorneERK8iterator">
+<span id="_CPPv3NK4O3DS11SubjectList8iteratorneERK8iterator"></span><span id="_CPPv2NK4O3DS11SubjectList8iteratorneERK8iterator"></span><span id="O3DS::SubjectList::iterator::neq-operator__iteratorCRC"></span><span class="target" id="structO3DS_1_1SubjectList_1_1iterator_1a85e28439d40ea5ad9b8a31e1acd45aac"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">!=</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS11SubjectList8iteratorE" title="O3DS::SubjectList::iterator"><span class="n"><span class="pre">iterator</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">other</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK4O3DS11SubjectList8iteratorneERK8iterator" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList8iterator2itE">
+<span id="_CPPv3N4O3DS11SubjectList8iterator2itE"></span><span id="_CPPv2N4O3DS11SubjectList8iterator2itE"></span><span id="O3DS::SubjectList::iterator::it__inner_it"></span><span class="target" id="structO3DS_1_1SubjectList_1_1iterator_1a6db645bd50caeafc154dd037c6059026"></span><a class="reference internal" href="#_CPPv4N4O3DS11SubjectList8iterator8inner_itE" title="O3DS::SubjectList::iterator::inner_it"><span class="n"><span class="pre">inner_it</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">it</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList8iterator2itE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+</dd></dl>
+
+<dl class="cpp struct">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList11RosterEntryE">
+<span id="_CPPv3N4O3DS11SubjectList11RosterEntryE"></span><span id="_CPPv2N4O3DS11SubjectList11RosterEntryE"></span><span id="O3DS::SubjectList::RosterEntry"></span><span class="target" id="structO3DS_1_1SubjectList_1_1RosterEntry"></span><span class="k"><span class="pre">struct</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">RosterEntry</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList11RosterEntryE" title="Link to this definition"></a><br /></dt>
+<dd><p>One subject a sender’s roster lists (o3ds.fbs SubjectList.roster). </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList11RosterEntry4uuidE">
+<span id="_CPPv3N4O3DS11SubjectList11RosterEntry4uuidE"></span><span id="_CPPv2N4O3DS11SubjectList11RosterEntry4uuidE"></span><span id="O3DS::SubjectList::RosterEntry::uuid__ss"></span><span class="target" id="structO3DS_1_1SubjectList_1_1RosterEntry_1a14da05d4724f073785209f9b2da2986b"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">uuid</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList11RosterEntry4uuidE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS11SubjectList11RosterEntry4nameE">
+<span id="_CPPv3N4O3DS11SubjectList11RosterEntry4nameE"></span><span id="_CPPv2N4O3DS11SubjectList11RosterEntry4nameE"></span><span id="O3DS::SubjectList::RosterEntry::name__ss"></span><span class="target" id="structO3DS_1_1SubjectList_1_1RosterEntry_1acc7a29f414316b4c8b950378e628edd8"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">string</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">name</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS11SubjectList11RosterEntry4nameE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+</dd></dl>
+
 </dd></dl>
 
 </section>

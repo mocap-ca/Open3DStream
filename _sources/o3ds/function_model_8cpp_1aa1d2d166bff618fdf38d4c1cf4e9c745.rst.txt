@@ -1,0 +1,14 @@
+.. _exhale_function_model_8cpp_1aa1d2d166bff618fdf38d4c1cf4e9c745:
+
+Function O3DS::finalize
+=======================
+
+- Defined in :ref:`file_src_o3ds_model.cpp`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: O3DS::finalize(flatbuffers::FlatBufferBuilder&, std::vector<char>&, std::uint32_t)
+   :project: o3ds

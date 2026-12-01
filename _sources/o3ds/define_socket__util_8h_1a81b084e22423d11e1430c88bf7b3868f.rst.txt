@@ -1,0 +1,14 @@
+.. _exhale_define_socket__util_8h_1a81b084e22423d11e1430c88bf7b3868f:
+
+Define SOCKLENTYPE
+==================
+
+- Defined in :ref:`file_src_o3ds_socket_util.h`
+
+
+Define Documentation
+--------------------
+
+
+.. doxygendefine:: SOCKLENTYPE
+   :project: o3ds

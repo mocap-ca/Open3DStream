@@ -1,26 +1,25 @@
+
+
 <!DOCTYPE html>
-<html class="writer-html5" lang="en" >
+<html class="writer-html5" lang="en" data-content_root="../">
 <head>
-  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Program Listing for File CMakeLists.txt &mdash; Open3DStream  documentation</title>
-      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/graphviz.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/collapsible-lists/css/tree_view.css" type="text/css" />
-  <!--[if lt IE 9]>
-    <script src="../_static/js/html5shiv.min.js"></script>
-  <![endif]-->
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
   
-        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-        <script src="../_static/jquery.js"></script>
-        <script src="../_static/underscore.js"></script>
-        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
-        <script src="../_static/doctools.js"></script>
-        <script src="../_static/sphinx_highlight.js"></script>
-        <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js"></script>
-        <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js"></script>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" /> 
@@ -31,11 +30,15 @@
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
         <div class="wy-side-nav-search" >
-            <a href="../index.html" class="icon icon-home"> Open3DStream
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Open3DStream
           </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
@@ -65,8 +68,8 @@
         <div class="rst-content">
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
-      <li>Program Listing for File CMakeLists.txt</li>
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Program Listing for File CMakeLists.txt</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/o3ds/program_listing_file_src_CMakeLists.txt.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -77,99 +80,136 @@
            <div itemprop="articleBody">
              
   <section id="program-listing-for-file-cmakelists-txt">
-<span id="program-listing-file-src-cmakelists-txt"></span><h1>Program Listing for File CMakeLists.txt<a class="headerlink" href="#program-listing-for-file-cmakelists-txt" title="Permalink to this heading"></a></h1>
+<span id="program-listing-file-src-cmakelists-txt"></span><h1>Program Listing for File CMakeLists.txt<a class="headerlink" href="#program-listing-for-file-cmakelists-txt" title="Link to this heading"></a></h1>
 <p>↰ <a class="reference internal" href="file_src_CMakeLists.txt.html#file-src-cmakelists-txt"><span class="std std-ref">Return to documentation for file</span></a> (<code class="docutils literal notranslate"><span class="pre">src/CMakeLists.txt</span></code>)</p>
-<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="n">cmake_minimum_required</span><span class="p">(</span><span class="n">VERSION</span><span class="w">  </span><span class="mf">3.13</span><span class="p">)</span><span class="w"></span>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="n">cmake_minimum_required</span><span class="p">(</span><span class="n">VERSION</span><span class="w">  </span><span class="mf">3.13</span><span class="p">)</span>
 
-<span class="n">project</span><span class="p">(</span><span class="n">Open3DStreamLib</span><span class="p">)</span><span class="w"></span>
+<span class="n">project</span><span class="p">(</span><span class="n">Open3DStreamLib</span><span class="p">)</span>
 
-<span class="cp">#include_directories( ${CMAKE_CURRENT_LIST_DIR}/../include)</span>
-<span class="cp">#link_directories( ${CMAKE_CURRENT_LIST_DIR}/../lib)</span>
+<span class="n">find_package</span><span class="p">(</span><span class="n">Flatbuffers</span><span class="w"> </span><span class="n">CONFIG</span><span class="w"> </span><span class="n">REQUIRED</span><span class="w"> </span><span class="n">HINTS</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_LIST_DIR</span><span class="p">}</span><span class="o">/</span><span class="p">..</span><span class="o">/</span><span class="n">usr</span><span class="p">)</span>
+<span class="n">find_package</span><span class="p">(</span><span class="n">nng</span><span class="w"> </span><span class="n">CONFIG</span><span class="w"> </span><span class="n">REQUIRED</span><span class="w"> </span><span class="n">HINTS</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_LIST_DIR</span><span class="p">}</span><span class="o">/</span><span class="p">..</span><span class="o">/</span><span class="n">usr</span><span class="p">)</span>
 
-<span class="n">set</span><span class="p">(</span><span class="n">SOURCES</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">getTime</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">getTime</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">model</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">model</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">base_connector</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">base_connector</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">nng_connector</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">nng_connector</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">subscriber</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">subscriber</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_subscriber</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_subscriber</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_publisher</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_publisher</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">pair</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">pair</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_pair</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_pair</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">publisher</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">publisher</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_request</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_request</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">request</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">request</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">pipeline</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">pipeline</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_pipeline</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_pipeline</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">context</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">context</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">math</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">math</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">transform_component</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">o3ds</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">websocket</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">websocket</span><span class="p">.</span><span class="n">cpp</span><span class="w"></span>
-<span class="w">    </span><span class="p">)</span><span class="w"></span>
+<span class="n">add_custom_command</span><span class="p">(</span>
+<span class="w">    </span><span class="n">OUTPUT</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_BINARY_DIR</span><span class="p">}</span><span class="o">/</span><span class="n">_generated</span><span class="o">/</span><span class="n">o3ds_generated</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">COMMAND</span><span class="w"> </span><span class="n">flatbuffers</span><span class="o">::</span><span class="n">flatc</span><span class="w"> </span><span class="o">-</span><span class="n">o</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_BINARY_DIR</span><span class="p">}</span><span class="o">/</span><span class="n">_generated</span><span class="w"> </span><span class="o">--</span><span class="n">cpp</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_LIST_DIR</span><span class="p">}</span><span class="o">/</span><span class="n">o3ds</span><span class="p">.</span><span class="n">fbs</span>
+<span class="w">    </span><span class="n">DEPENDS</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_LIST_DIR</span><span class="p">}</span><span class="o">/</span><span class="n">o3ds</span><span class="p">.</span><span class="n">fbs</span><span class="w"> </span><span class="p">)</span>
 
+<span class="n">add_custom_target</span><span class="p">(</span><span class="n">protocol</span><span class="w"> </span><span class="n">DEPENDS</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_BINARY_DIR</span><span class="p">}</span><span class="o">/</span><span class="n">_generated</span><span class="o">/</span><span class="n">o3ds_generated</span><span class="p">.</span><span class="n">h</span><span class="p">)</span>
 
-<span class="n">set</span><span class="p">(</span><span class="n">libs</span><span class="w"> </span><span class="n">debug</span><span class="w"> </span><span class="n">flatbuffersd</span><span class="w"> </span><span class="n">optimized</span><span class="w"> </span><span class="n">flatbuffers</span><span class="w"> </span><span class="n">debug</span><span class="w"> </span><span class="n">nngd</span><span class="w"> </span><span class="n">optimized</span><span class="w"> </span><span class="n">nng</span><span class="p">)</span><span class="w"></span>
-<span class="k">if</span><span class="p">(</span><span class="n">WIN32</span><span class="p">)</span><span class="w"></span>
-<span class="n">set</span><span class="p">(</span><span class="n">libs</span><span class="w"> </span><span class="n">wsock32</span><span class="w"> </span><span class="n">ws2_32</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">libs</span><span class="p">})</span><span class="w"></span>
-<span class="n">endif</span><span class="p">()</span><span class="w"></span>
+<span class="n">set</span><span class="p">(</span><span class="n">core_headers</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">o3ds</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">getTime</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">model</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">context</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">math</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">o3ds_version</span><span class="p">.</span><span class="n">h</span>
+<span class="p">)</span>
+
+<span class="n">set</span><span class="p">(</span><span class="n">net_headers</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">base_connector</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">nng_connector</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">subscriber</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_subscriber</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_publisher</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">pair</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_pair</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">publisher</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_request</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">transform_component</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">request</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">pipeline</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_pipeline</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">tcp</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">udp_fragment</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">socket_exception</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">socket_util</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">udp</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">socket_address</span><span class="p">.</span><span class="n">h</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">binary_stream</span><span class="p">.</span><span class="n">h</span>
+<span class="p">)</span>
+
+<span class="n">set</span><span class="p">(</span><span class="n">core_sources</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">o3ds</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">getTime</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">model</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">o3ds_version</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">math</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">context</span><span class="p">.</span><span class="n">cpp</span>
+<span class="p">)</span>
+
+<span class="n">set</span><span class="p">(</span><span class="n">net_sources</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">base_connector</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">nng_connector</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">subscriber</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_subscriber</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_publisher</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">pair</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_pair</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">publisher</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_request</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">request</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">pipeline</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_pipeline</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">tcp</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">udp_fragment</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">socket_exception</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">socket_util</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">udp</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">socket_address</span><span class="p">.</span><span class="n">cpp</span>
+<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">binary_stream</span><span class="p">.</span><span class="n">cpp</span>
+<span class="p">)</span>
+
+<span class="k">if</span><span class="p">(</span><span class="n">WIN32</span><span class="p">)</span>
+<span class="n">set</span><span class="p">(</span><span class="n">net_libs</span><span class="w"> </span><span class="n">wsock32</span><span class="w"> </span><span class="n">ws2_32</span><span class="p">)</span>
+<span class="n">endif</span><span class="p">()</span>
 
 <span class="cp"># Shared library</span>
 <span class="cp"># add_library(open3dstream SHARED ${SOURCES})</span>
-<span class="cp">#target_link_libraries(open3dstream PRIVATE ${libs}  )</span>
+<span class="cp"># target_link_libraries(open3dstream PRIVATE ${libs}  )</span>
 <span class="cp"># add_dependencies(open3dstream protocol)</span>
 
-
 <span class="cp"># Static linkable library</span>
-<span class="n">add_library</span><span class="p">(</span><span class="n">open3dstreamstatic</span><span class="w"> </span><span class="n">STATIC</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">SOURCES</span><span class="p">})</span><span class="w"></span>
-<span class="n">target_link_libraries</span><span class="p">(</span><span class="n">open3dstreamstatic</span><span class="w"> </span><span class="n">PRIVATE</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">libs</span><span class="p">})</span><span class="w"></span>
-<span class="n">add_dependencies</span><span class="p">(</span><span class="n">open3dstreamstatic</span><span class="w"> </span><span class="n">protocol</span><span class="p">)</span><span class="w"></span>
+<span class="n">add_library</span><span class="p">(</span><span class="n">o3dscore</span><span class="w"> </span><span class="n">STATIC</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">core_sources</span><span class="p">}</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">core_headers</span><span class="p">})</span>
+<span class="n">add_library</span><span class="p">(</span><span class="n">o3dsnet</span><span class="w">  </span><span class="n">STATIC</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">net_sources</span><span class="p">}</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">net_headers</span><span class="p">})</span>
 
-<span class="n">set</span><span class="p">(</span><span class="n">pub_headers</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">getTime</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">model</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">base_connector</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">nng_connector</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">subscriber</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_subscriber</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_publisher</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">pair</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_pair</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">publisher</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_request</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">request</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">pipeline</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">async_pipeline</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">context</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">math</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">transform_component</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">o3ds</span><span class="p">.</span><span class="n">h</span><span class="w"></span>
-<span class="w">    </span><span class="n">o3ds</span><span class="o">/</span><span class="n">websocket</span><span class="p">.</span><span class="n">h</span><span class="w"> </span><span class="p">)</span><span class="w"></span>
+<span class="n">target_include_directories</span><span class="p">(</span><span class="n">o3dscore</span><span class="w"> </span><span class="n">PUBLIC</span>
+<span class="w">    </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_BINARY_DIR</span><span class="p">}</span><span class="o">/</span><span class="n">_generated</span>
+<span class="w">    </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_LIST_DIR</span><span class="p">}</span><span class="o">/</span><span class="p">..</span><span class="o">/</span><span class="n">usr</span><span class="o">/</span><span class="n">include</span>
+<span class="w">    </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_LIST_DIR</span><span class="p">}</span><span class="o">/</span><span class="p">..</span><span class="o">/</span><span class="n">thirdparty</span><span class="o">/</span><span class="n">eigen</span>
+<span class="w">    </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_LIST_DIR</span><span class="p">}</span><span class="o">/</span><span class="p">..</span><span class="o">/</span><span class="n">thirdparty</span><span class="o">/</span><span class="n">crccpp</span><span class="o">/</span><span class="n">inc</span>
+<span class="w">    </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_LIST_DIR</span><span class="p">}</span>
+<span class="p">)</span>
+
+<span class="n">target_include_directories</span><span class="p">(</span><span class="n">o3dsnet</span><span class="w"> </span><span class="n">PUBLIC</span><span class="w"> </span><span class="n">$</span><span class="p">{</span><span class="n">NNG_INCLUDE_DIRS</span><span class="p">}</span><span class="o">/</span><span class="p">..</span><span class="w"> </span><span class="p">)</span>
+
+<span class="n">target_link_libraries</span><span class="p">(</span><span class="n">o3dscore</span><span class="w"> </span><span class="n">PRIVATE</span><span class="w"> </span><span class="n">flatbuffers</span><span class="o">::</span><span class="n">flatbuffers</span><span class="w">  </span><span class="p">)</span>
+<span class="n">target_link_libraries</span><span class="p">(</span><span class="n">o3dsnet</span><span class="w"> </span><span class="n">PRIVATE</span><span class="w"> </span><span class="n">flatbuffers</span><span class="o">::</span><span class="n">flatbuffers</span><span class="w"> </span><span class="n">o3dscore</span><span class="w"> </span><span class="p">)</span>
 
 
-<span class="n">list</span><span class="p">(</span><span class="n">JOIN</span><span class="w"> </span><span class="n">pub_headers</span><span class="w"> </span><span class="s">&quot;;&quot;</span><span class="w"> </span><span class="n">pub_headers_str</span><span class="p">)</span><span class="w"></span>
-<span class="n">set_target_properties</span><span class="p">(</span><span class="n">open3dstreamstatic</span><span class="w"> </span><span class="n">PROPERTIES</span><span class="w"> </span><span class="n">PUBLIC_HEADER</span><span class="w"> </span><span class="s">&quot;${pub_headers_str}&quot;</span><span class="p">)</span><span class="w"></span>
 
-<span class="n">install</span><span class="p">(</span><span class="n">TARGETS</span><span class="w"> </span><span class="n">open3dstreamstatic</span><span class="w"></span>
-<span class="w">    </span><span class="n">LIBRARY</span><span class="w"> </span><span class="n">DESTINATION</span><span class="w"> </span><span class="n">lib</span><span class="w"></span>
-<span class="w">    </span><span class="n">PUBLIC_HEADER</span><span class="w"> </span><span class="n">DESTINATION</span><span class="w"> </span><span class="n">include</span><span class="o">/</span><span class="n">o3ds</span><span class="p">)</span><span class="w"></span>
+<span class="cp"># target_link_libraries(open3dstreamstatic PRIVATE ${NNG_LIBRARIES} ${FLATBUFFERS_LIBRARIES} ${xtralibs})</span>
+<span class="n">add_dependencies</span><span class="p">(</span><span class="n">o3dscore</span><span class="w"> </span><span class="n">protocol</span><span class="p">)</span>
+
+<span class="cp"># list(JOIN pub_headers &quot;;&quot; pub_headers_str)</span>
+<span class="cp">#set_target_properties(open3dstreamstatic PROPERTIES PUBLIC_HEADER &quot;${pub_headers_str}&quot;)</span>
+
+<span class="k">if</span><span class="p">(</span><span class="n">NOT</span><span class="w"> </span><span class="n">DEFINED</span><span class="w"> </span><span class="n">O3DS_VERSION_TAG</span><span class="p">)</span>
+<span class="w">    </span><span class="n">message</span><span class="p">(</span><span class="n">FATAL</span><span class="w"> </span><span class="s">&quot;No version defined&quot;</span><span class="p">)</span>
+<span class="n">endif</span><span class="p">()</span>
+<span class="n">target_compile_definitions</span><span class="p">(</span><span class="n">o3dscore</span><span class="w"> </span><span class="n">PUBLIC</span><span class="w"> </span><span class="n">O3DS_VERSION_TAG</span><span class="o">=</span><span class="n">$</span><span class="p">{</span><span class="n">O3DS_VERSION_TAG</span><span class="p">})</span>
+<span class="n">target_compile_definitions</span><span class="p">(</span><span class="n">o3dsnet</span><span class="w"> </span><span class="n">PUBLIC</span><span class="w"> </span><span class="n">NNG_STATIC_LIB</span><span class="w"> </span><span class="n">O3DS_VERSION_TAG</span><span class="o">=</span><span class="n">$</span><span class="p">{</span><span class="n">O3DS_VERSION_TAG</span><span class="p">})</span>
+
+<span class="cp">#install(TARGETS o3dscore</span>
+<span class="cp">#   LIBRARY DESTINATION lib</span>
+<span class="cp">#   PUBLIC_HEADER DESTINATION include/o3ds</span>
+<span class="cp">#   CONFIGURATIONS RelWithDebInfo Debug)</span>
+
+<span class="cp">#install(TARGETS o3dsnet</span>
+<span class="cp">#   LIBRARY DESTINATION lib</span>
+<span class="cp">#   PUBLIC_HEADER DESTINATION include/o3ds</span>
+<span class="cp">#   CONFIGURATIONS RelWithDebInfo Debug)</span>
+
+<span class="n">install</span><span class="p">(</span><span class="n">FILES</span><span class="w">   </span><span class="n">$</span><span class="p">{</span><span class="n">CMAKE_CURRENT_BINARY_DIR</span><span class="p">}</span><span class="o">/</span><span class="n">_generated</span><span class="o">/</span><span class="n">o3ds_generated</span><span class="p">.</span><span class="n">h</span><span class="w"> </span><span class="n">DESTINATION</span><span class="w"> </span><span class="n">include</span><span class="p">)</span>
 </pre></div>
 </div>
 </section>

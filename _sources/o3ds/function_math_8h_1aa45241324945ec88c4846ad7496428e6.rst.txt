@@ -1,0 +1,14 @@
+.. _exhale_function_math_8h_1aa45241324945ec88c4846ad7496428e6:
+
+Function O3DS::rotateX
+======================
+
+- Defined in :ref:`file_src_o3ds_math.h`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: O3DS::rotateX(double)
+   :project: o3ds

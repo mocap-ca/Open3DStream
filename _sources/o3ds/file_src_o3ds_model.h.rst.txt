@@ -32,13 +32,19 @@ Includes
 
 - ``context.h`` (:ref:`file_src_o3ds_context.h`)
 
+- ``cstdint``
+
+- ``deque``
+
 - ``math.h`` (:ref:`file_src_o3ds_math.h`)
 
-- ``schema_generated.h``
+- ``o3ds_generated.h``
 
 - ``string``
 
 - ``transform_component.h`` (:ref:`file_src_o3ds_transform_component.h`)
+
+- ``unordered_set``
 
 - ``vector``
 
@@ -64,9 +70,33 @@ Classes
 -------
 
 
+- :ref:`exhale_struct_structO3DS_1_1BuilderSet`
+
+- :ref:`exhale_struct_structO3DS_1_1SubjectList_1_1iterator`
+
+- :ref:`exhale_struct_structO3DS_1_1SubjectList_1_1RosterEntry`
+
+- :ref:`exhale_struct_structO3DS_1_1TransformList_1_1iterator`
+
+- :ref:`exhale_class_classO3DS_1_1CameraBuilder`
+
+- :ref:`exhale_class_classO3DS_1_1CameraSubject`
+
+- :ref:`exhale_class_classO3DS_1_1CurveSubject`
+
+- :ref:`exhale_class_classO3DS_1_1JointBuilder`
+
+- :ref:`exhale_class_classO3DS_1_1PerformerSubject`
+
+- :ref:`exhale_class_classO3DS_1_1RigidbodyBuilder`
+
+- :ref:`exhale_class_classO3DS_1_1RigidbodySubject`
+
 - :ref:`exhale_class_classO3DS_1_1Subject`
 
 - :ref:`exhale_class_classO3DS_1_1SubjectList`
+
+- :ref:`exhale_class_structO3DS_1_1TimeEnvelope`
 
 - :ref:`exhale_class_classO3DS_1_1Transform`
 

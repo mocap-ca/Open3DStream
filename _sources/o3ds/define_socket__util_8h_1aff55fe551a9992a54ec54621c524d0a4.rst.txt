@@ -1,0 +1,14 @@
+.. _exhale_define_socket__util_8h_1aff55fe551a9992a54ec54621c524d0a4:
+
+Define SOCKET
+=============
+
+- Defined in :ref:`file_src_o3ds_socket_util.h`
+
+
+Define Documentation
+--------------------
+
+
+.. doxygendefine:: SOCKET
+   :project: o3ds

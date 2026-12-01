@@ -1,0 +1,14 @@
+.. _exhale_function_CMakeLists_8txt_1a9c1a5f2d15e6fd5b809c8c9a50c2a1e4:
+
+Function find_package
+=====================
+
+- Defined in :ref:`file_src_CMakeLists.txt`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: find_package(nng CONFIG REQUIRED HINTS ${CMAKE_CURRENT_LIST_DIR}/../)
+   :project: o3ds

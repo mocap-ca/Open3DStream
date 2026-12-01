@@ -1,0 +1,14 @@
+.. _exhale_function_binary__stream_8cpp_1a2dcf5d23d83e8515ad6b782632a3e2ca:
+
+Function O3DS::operator>>(BinaryStream&, float&)
+================================================
+
+- Defined in :ref:`file_src_o3ds_binary_stream.cpp`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: O3DS::operator>>(BinaryStream&, float&)
+   :project: o3ds

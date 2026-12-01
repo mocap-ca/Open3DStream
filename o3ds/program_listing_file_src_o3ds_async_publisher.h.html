@@ -1,26 +1,25 @@
+
+
 <!DOCTYPE html>
-<html class="writer-html5" lang="en" >
+<html class="writer-html5" lang="en" data-content_root="../">
 <head>
-  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Program Listing for File async_publisher.h &mdash; Open3DStream  documentation</title>
-      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/graphviz.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/collapsible-lists/css/tree_view.css" type="text/css" />
-  <!--[if lt IE 9]>
-    <script src="../_static/js/html5shiv.min.js"></script>
-  <![endif]-->
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
   
-        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-        <script src="../_static/jquery.js"></script>
-        <script src="../_static/underscore.js"></script>
-        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
-        <script src="../_static/doctools.js"></script>
-        <script src="../_static/sphinx_highlight.js"></script>
-        <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js"></script>
-        <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js"></script>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" /> 
@@ -31,11 +30,15 @@
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
         <div class="wy-side-nav-search" >
-            <a href="../index.html" class="icon icon-home"> Open3DStream
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Open3DStream
           </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
@@ -65,8 +68,8 @@
         <div class="rst-content">
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
-      <li>Program Listing for File async_publisher.h</li>
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Program Listing for File async_publisher.h</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/o3ds/program_listing_file_src_o3ds_async_publisher.h.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -77,24 +80,66 @@
            <div itemprop="articleBody">
              
   <section id="program-listing-for-file-async-publisher-h">
-<span id="program-listing-file-src-o3ds-async-publisher-h"></span><h1>Program Listing for File async_publisher.h<a class="headerlink" href="#program-listing-for-file-async-publisher-h" title="Permalink to this heading"></a></h1>
+<span id="program-listing-file-src-o3ds-async-publisher-h"></span><h1>Program Listing for File async_publisher.h<a class="headerlink" href="#program-listing-for-file-async-publisher-h" title="Link to this heading"></a></h1>
 <p>↰ <a class="reference internal" href="file_src_o3ds_async_publisher.h.html#file-src-o3ds-async-publisher-h"><span class="std std-ref">Return to documentation for file</span></a> (<code class="docutils literal notranslate"><span class="pre">src/o3ds/async_publisher.h</span></code>)</p>
-<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cp">#ifndef O3DS_ASYNC_PUBLISHER_H</span>
+<div class="highlight-cpp notranslate"><div class="highlight"><pre><span></span><span class="cm">/*</span>
+<span class="cm">Open 3D Stream</span>
+
+<span class="cm">Copyright 2022 Alastair Macleod</span>
+
+<span class="cm">Permission is hereby granted, free of charge, to any person obtaining a copy of</span>
+<span class="cm">this software and associated documentation files (the &quot;Software&quot;), to deal in</span>
+<span class="cm">the Software without restriction, including without limitation the rights to</span>
+<span class="cm">use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies</span>
+<span class="cm">of the Software, and to permit persons to whom the Software is furnished to do</span>
+<span class="cm">so, subject to the following conditions:</span>
+
+<span class="cm">The above copyright notice and this permission notice shall be included in all</span>
+<span class="cm">copies or substantial portions of the Software.</span>
+
+<span class="cm">THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR</span>
+<span class="cm">IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,</span>
+<span class="cm">FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE</span>
+<span class="cm">AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER</span>
+<span class="cm">LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,</span>
+<span class="cm">OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE</span>
+<span class="cm">SOFTWARE.</span>
+<span class="cm">*/</span>
+
+<span class="cp">#ifndef O3DS_ASYNC_PUBLISHER_H</span>
 <span class="cp">#define O3DS_ASYNC_PUBLISHER_H</span>
 
-<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;nng/nng.h&gt;</span><span class="cp"></span>
-<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;nng/protocol/pubsub0/pub.h&gt;</span><span class="cp"></span>
-<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;nng_connector.h&quot;</span><span class="cp"></span>
-<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span><span class="cp"></span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;nng/nng.h&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;nng/protocol/pubsub0/pub.h&gt;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;nng_connector.h&quot;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;vector&gt;</span>
 
-<span class="k">namespace</span><span class="w"> </span><span class="nn">O3DS</span><span class="w"></span>
-<span class="p">{</span><span class="w"></span>
+<span class="c1">// Forward-declared rather than pulling in &lt;nng/supplemental/tls/tls.h&gt; here,</span>
+<span class="c1">// so that callers who don&#39;t need TLS (the common case) aren&#39;t dragged into</span>
+<span class="c1">// depending on it. Only startListener()&#39;s caller needs the real definition,</span>
+<span class="c1">// to build the nng_tls_config it passes in.</span>
+<span class="k">struct</span><span class="w"> </span><span class="nc">nng_tls_config</span><span class="p">;</span>
 
-<span class="w">    </span><span class="k">class</span><span class="w"> </span><span class="nc">AsyncPublisher</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">AsyncNngConnector</span><span class="w"></span>
-<span class="w">    </span><span class="p">{</span><span class="w"></span>
-<span class="w">    </span><span class="k">public</span><span class="o">:</span><span class="w"></span>
-<span class="w">        </span><span class="k">virtual</span><span class="w"> </span><span class="kt">bool</span><span class="w"> </span><span class="n">start</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="o">*</span><span class="w"> </span><span class="n">url</span><span class="p">);</span><span class="w"></span>
-<span class="w">    </span><span class="p">};</span><span class="w"></span>
+<span class="k">namespace</span><span class="w"> </span><span class="nn">O3DS</span>
+<span class="p">{</span>
+
+<span class="w">    </span><span class="k">class</span><span class="w"> </span><span class="nc">AsyncPublisher</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="n">AsyncNngConnector</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="o">:</span>
+<span class="w">        </span><span class="k">virtual</span><span class="w"> </span><span class="kt">bool</span><span class="w"> </span><span class="n">start</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="o">*</span><span class="w"> </span><span class="n">url</span><span class="p">);</span>
+
+<span class="w">        </span><span class="kt">bool</span><span class="w"> </span><span class="nf">open</span><span class="p">();</span>
+
+<span class="w">        </span><span class="kt">bool</span><span class="w"> </span><span class="nf">startListener</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="o">*</span><span class="w"> </span><span class="n">url</span><span class="p">,</span><span class="w"> </span><span class="n">nng_tls_config</span><span class="o">*</span><span class="w"> </span><span class="n">tlsConfig</span><span class="p">);</span>
+
+<span class="w">        </span><span class="kt">void</span><span class="w"> </span><span class="nf">closeListener</span><span class="p">();</span>
+
+<span class="w">        </span><span class="kt">bool</span><span class="w"> </span><span class="nf">notifyPipeEvent</span><span class="p">(</span><span class="n">nng_pipe_ev</span><span class="w"> </span><span class="n">event</span><span class="p">,</span><span class="w"> </span><span class="n">nng_pipe_cb</span><span class="w"> </span><span class="n">callback</span><span class="p">,</span><span class="w"> </span><span class="kt">void</span><span class="o">*</span><span class="w"> </span><span class="n">context</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">private</span><span class="o">:</span>
+<span class="w">        </span><span class="n">nng_listener</span><span class="w"> </span><span class="n">mListenerHandle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">NNG_LISTENER_INITIALIZER</span><span class="p">;</span>
+<span class="w">        </span><span class="kt">bool</span><span class="w"> </span><span class="n">mHasListener</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">false</span><span class="p">;</span>
+<span class="w">    </span><span class="p">};</span>
 <span class="p">}</span><span class="w"> </span><span class="c1">// namespace O3DS</span>
 
 <span class="cp">#endif</span>

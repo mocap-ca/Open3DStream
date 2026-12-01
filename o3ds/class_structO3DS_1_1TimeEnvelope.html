@@ -1,0 +1,353 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class TimeEnvelope &mdash; Open3DStream  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Class Transform" href="classO3DS_1_1Transform.html" />
+    <link rel="prev" title="Class TcpSocket" href="classO3DS_1_1TcpSocket.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Open3DStream
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../background.html">Background</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../downloads.html">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../connectors.html">Connector Classes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../model.html">Model</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../utilities.html">Utilities</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="o3ds.html">Reference</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="o3ds.html#class-hierarchy">Class Hierarchy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="o3ds.html#file-hierarchy">File Hierarchy</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="o3ds.html#full-api">Full API</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#namespaces">Namespaces</a></li>
+<li class="toctree-l3 current"><a class="reference internal" href="o3ds.html#classes-and-structs">Classes and Structs</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1BuilderSet.html">Struct BuilderSet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1SubjectList_1_1iterator.html">Struct SubjectList::iterator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1SubjectList_1_1RosterEntry.html">Struct SubjectList::RosterEntry</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1TransformList_1_1iterator.html">Struct TransformList::iterator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structwork.html">Struct work</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncConnector.html">Class AsyncConnector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncNngConnector.html">Class AsyncNngConnector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPair.html">Class AsyncPair</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPairClient.html">Class AsyncPairClient</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPairServer.html">Class AsyncPairServer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipeline.html">Class AsyncPipeline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipelinePull.html">Class AsyncPipelinePull</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipelinePush.html">Class AsyncPipelinePush</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPublisher.html">Class AsyncPublisher</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncReply.html">Class AsyncReply</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncRequest.html">Class AsyncRequest</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncRequestReply.html">Class AsyncRequestReply</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncSubscriber.html">Class AsyncSubscriber</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1BinaryStream.html">Class BinaryStream</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1BlockingNngConnector.html">Class BlockingNngConnector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CameraBuilder.html">Class CameraBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CameraSubject.html">Class CameraSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ClientPair.html">Class ClientPair</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Connector.html">Class Connector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Context.html">Class Context</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ConversionContext.html">Class ConversionContext</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CurveSubject.html">Class CurveSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1JointBuilder.html">Class JointBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PerformerSubject.html">Class PerformerSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PipelinePull.html">Class PipelinePull</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PipelinePush.html">Class PipelinePush</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Publisher.html">Class Publisher</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Reply.html">Class Reply</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Request.html">Class Request</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1RigidbodyBuilder.html">Class RigidbodyBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1RigidbodySubject.html">Class RigidbodySubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ServerPair.html">Class ServerPair</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Socket.html">Class Socket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SocketAddress.html">Class SocketAddress</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SocketException.html">Class SocketException</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1StreamException.html">Class StreamException</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Subject.html">Class Subject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SubjectList.html">Class SubjectList</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Subscriber.html">Class Subscriber</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TcpSocket.html">Class TcpSocket</a></li>
+<li class="toctree-l4 current"><a class="current reference internal" href="#">Class TimeEnvelope</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Transform.html">Class Transform</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformBuilder.html">Class TransformBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformComponent.html">Class TransformComponent</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformList.html">Class TransformList</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformMatrix.html">Class TransformMatrix</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformRotation.html">Class TransformRotation</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformScale.html">Class TransformScale</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformTranslation.html">Class TransformTranslation</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1UdpSocket.html">Class UdpSocket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classStarts.html">Class Starts</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpCombiner.html">Class UdpCombiner</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpFragmenter.html">Class UdpFragmenter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpMapper.html">Class UdpMapper</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#enums">Enums</a></li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#functions">Functions</a></li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#defines">Defines</a></li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#typedefs">Typedefs</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../license.html">License</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Open3DStream</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="o3ds.html">Reference</a></li>
+      <li class="breadcrumb-item active">Class TimeEnvelope</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/o3ds/class_structO3DS_1_1TimeEnvelope.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="class-timeenvelope">
+<span id="exhale-class-structo3ds-1-1timeenvelope"></span><h1>Class TimeEnvelope<a class="headerlink" href="#class-timeenvelope" title="Link to this heading"></a></h1>
+<ul class="simple">
+<li><p>Defined in <a class="reference internal" href="file_src_o3ds_model.h.html#file-src-o3ds-model-h"><span class="std std-ref">File model.h</span></a></p></li>
+</ul>
+<section id="class-documentation">
+<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Link to this heading"></a></h2>
+<dl class="cpp class">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelopeE">
+<span id="_CPPv3N4O3DS12TimeEnvelopeE"></span><span id="_CPPv2N4O3DS12TimeEnvelopeE"></span><span id="O3DS::TimeEnvelope"></span><span class="target" id="structO3DS_1_1TimeEnvelope"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">TimeEnvelope</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelopeE" title="Link to this definition"></a><br /></dt>
+<dd><p>The context a bare timestamp loses: which clock counted it, how far it can be trusted, and - for a timecode - at what rate and whether the frame field is drop-frame.</p>
+<p><a class="reference internal" href="classO3DS_1_1SubjectList.html#classO3DS_1_1SubjectList_1abc60752f111a5cf1239389edab19ec78"><span class="std std-ref">SubjectList::mTime</span></a> is a double of seconds and <a class="reference internal" href="classO3DS_1_1SubjectList.html#classO3DS_1_1SubjectList_1a9eadf89d5175e331f346feb6efa18611"><span class="std std-ref">SubjectList::mTimecode</span></a> a bare “HH:MM:SS:FF”. A sender that has an embedded timecode on one frame and only an arrival time on the next puts two unrelated epochs in mTime under one name, and a receiver cannot tell them apart, nor rebuild the timecode, because a frame field means nothing without its rate. This travels beside them and says what they are.</p>
+<p>A sender fills it in and leaves mTime/mTimecode populated as well, so a receiver built before this existed is unaffected. A receiver reads it only when version != 0; a sender that predates it leaves version 0.</p>
+<p>Field-for-field the appended tail of <a class="reference internal" href="classO3DS_1_1SubjectList.html#classO3DS_1_1SubjectList"><span class="std std-ref">SubjectList</span></a> in o3ds.fbs. Append only - other products persist and exchange this. </p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4NK4O3DS12TimeEnvelope5validEv">
+<span id="_CPPv3NK4O3DS12TimeEnvelope5validEv"></span><span id="_CPPv2NK4O3DS12TimeEnvelope5validEv"></span><span id="O3DS::TimeEnvelope::validC"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1abaa39f1debc7e1316127cfe25f51ed68"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">valid</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK4O3DS12TimeEnvelope5validEv" title="Link to this definition"></a><br /></dt>
+<dd><p>True when a sender actually filled this in. </p>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope7versionE">
+<span id="_CPPv3N4O3DS12TimeEnvelope7versionE"></span><span id="_CPPv2N4O3DS12TimeEnvelope7versionE"></span><span id="O3DS::TimeEnvelope::version__std::uint8_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a6542c6fd31ef867d5ba0fb630cc85361"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">version</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope7versionE" title="Link to this definition"></a><br /></dt>
+<dd><p>Envelope version. 0 means “the sender set none of this”. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope11clockDomainE">
+<span id="_CPPv3N4O3DS12TimeEnvelope11clockDomainE"></span><span id="_CPPv2N4O3DS12TimeEnvelope11clockDomainE"></span><span id="O3DS::TimeEnvelope::clockDomain__std::uint8_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a5b82a96d01bd72590acedfbfc039ce59"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">clockDomain</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope11clockDomainE" title="Link to this definition"></a><br /></dt>
+<dd><p>Which clock counted ns, and the count. Same instant as <a class="reference internal" href="classO3DS_1_1SubjectList.html#classO3DS_1_1SubjectList_1abc60752f111a5cf1239389edab19ec78"><span class="std std-ref">SubjectList::mTime</span></a>, exact rather than rounded through a double. domain: 0 app-steady, 1 host-system, 2 device, 3 SMPTE, 4 PTP, 5 NTP, 6 synthetic. instance separates two clocks of one kind. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope13clockInstanceE">
+<span id="_CPPv3N4O3DS12TimeEnvelope13clockInstanceE"></span><span id="_CPPv2N4O3DS12TimeEnvelope13clockInstanceE"></span><span id="O3DS::TimeEnvelope::clockInstance__std::uint16_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a18c3cdeefee8b5b7968c5874cab70af8"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint16_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">clockInstance</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope13clockInstanceE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope2nsE">
+<span id="_CPPv3N4O3DS12TimeEnvelope2nsE"></span><span id="_CPPv2N4O3DS12TimeEnvelope2nsE"></span><span id="O3DS::TimeEnvelope::ns__std::uint64_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a565a950be309aeed7921b3cea544fc9a"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint64_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ns</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope2nsE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope7qualityE">
+<span id="_CPPv3N4O3DS12TimeEnvelope7qualityE"></span><span id="_CPPv2N4O3DS12TimeEnvelope7qualityE"></span><span id="O3DS::TimeEnvelope::quality__std::uint8_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a607f6acf8c268dabbd192c8900447f77"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">quality</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">2</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope7qualityE" title="Link to this definition"></a><br /></dt>
+<dd><p>0 locked (frame-accurate, genlocked device), 1 counted (derived by counting frames from an anchor - one dropped frame and it is permanently wrong), 2 estimated (accurate to arrival jitter). </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope6sourceE">
+<span id="_CPPv3N4O3DS12TimeEnvelope6sourceE"></span><span id="_CPPv2N4O3DS12TimeEnvelope6sourceE"></span><span id="O3DS::TimeEnvelope::source__std::uint8_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1aedee11cfa7a512a06b67d7f2cf0bf2c2"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">source</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope6sourceE" title="Link to this definition"></a><br /></dt>
+<dd><p>Which of the sender’s stamps ns came from: 0 arrival, 1 device, 2 timecode, 3 restamped. When it is 3 the sender deliberately replaced the time its source gave, and restampReason says why: 1 clock conversion, 2 resample, 3 interpolation, 4 retime, 5 repair. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope13restampReasonE">
+<span id="_CPPv3N4O3DS12TimeEnvelope13restampReasonE"></span><span id="_CPPv2N4O3DS12TimeEnvelope13restampReasonE"></span><span id="O3DS::TimeEnvelope::restampReason__std::uint8_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1ae8ba7a506059cfd5462eeb60367d22a6"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">restampReason</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope13restampReasonE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope13hasDeviceTimeE">
+<span id="_CPPv3N4O3DS12TimeEnvelope13hasDeviceTimeE"></span><span id="_CPPv2N4O3DS12TimeEnvelope13hasDeviceTimeE"></span><span id="O3DS::TimeEnvelope::hasDeviceTime__b"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a69fed4bc2928e9c790a9afebb83c82dc"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">hasDeviceTime</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope13hasDeviceTimeE" title="Link to this definition"></a><br /></dt>
+<dd><p>The device’s own clock, when it reports one - kept beside ns rather than folded into it. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope14deviceInstanceE">
+<span id="_CPPv3N4O3DS12TimeEnvelope14deviceInstanceE"></span><span id="_CPPv2N4O3DS12TimeEnvelope14deviceInstanceE"></span><span id="O3DS::TimeEnvelope::deviceInstance__std::uint16_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1abb806135c326e2e572d6f24f14578983"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint16_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">deviceInstance</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope14deviceInstanceE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope8deviceNsE">
+<span id="_CPPv3N4O3DS12TimeEnvelope8deviceNsE"></span><span id="_CPPv2N4O3DS12TimeEnvelope8deviceNsE"></span><span id="O3DS::TimeEnvelope::deviceNs__std::uint64_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a21c64a1c2390df90868dcc6992d9af19"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint64_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">deviceNs</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope8deviceNsE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope11hasTimecodeE">
+<span id="_CPPv3N4O3DS12TimeEnvelope11hasTimecodeE"></span><span id="_CPPv2N4O3DS12TimeEnvelope11hasTimecodeE"></span><span id="O3DS::TimeEnvelope::hasTimecode__b"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a03fb6730eacde8307bb48c2248376a9a"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">hasTimecode</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope11hasTimecodeE" title="Link to this definition"></a><br /></dt>
+<dd><p>Externally synchronised timecode, when the sample carried one. kind: 0 SMPTE, 1 NTP, 2 PTP, 3 custom. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope12timecodeKindE">
+<span id="_CPPv3N4O3DS12TimeEnvelope12timecodeKindE"></span><span id="_CPPv2N4O3DS12TimeEnvelope12timecodeKindE"></span><span id="O3DS::TimeEnvelope::timecodeKind__std::uint8_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a01f8336f6e6c299ece8d19943dc1092b"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">timecodeKind</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope12timecodeKindE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope16timecodeInstanceE">
+<span id="_CPPv3N4O3DS12TimeEnvelope16timecodeInstanceE"></span><span id="_CPPv2N4O3DS12TimeEnvelope16timecodeInstanceE"></span><span id="O3DS::TimeEnvelope::timecodeInstance__std::uint16_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1abe17c2b8b6c89bdf16781bf6b9315b07"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint16_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">timecodeInstance</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope16timecodeInstanceE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope10timecodeNsE">
+<span id="_CPPv3N4O3DS12TimeEnvelope10timecodeNsE"></span><span id="_CPPv2N4O3DS12TimeEnvelope10timecodeNsE"></span><span id="O3DS::TimeEnvelope::timecodeNs__std::uint64_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1ae0bf7b49a6874cb7218703c5a4df5d79"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint64_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">timecodeNs</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope10timecodeNsE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope8hasSmpteE">
+<span id="_CPPv3N4O3DS12TimeEnvelope8hasSmpteE"></span><span id="_CPPv2N4O3DS12TimeEnvelope8hasSmpteE"></span><span id="O3DS::TimeEnvelope::hasSmpte__b"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a9b80758cf46eb2f93471f6567932df10"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">hasSmpte</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope8hasSmpteE" title="Link to this definition"></a><br /></dt>
+<dd><p>SMPTE fields, valid when hasSmpte. frames is 16-bit because SMPTE is only defined to 60 fps and a mocap rig streaming at 500 Hz needs three digits. rateCode indexes the sender’s own rate table and is only meaningful to a receiver that shares it; rateNum/rateDen are the same rate as an exact rational that anyone can read, and dropFrame is carried on its own so a receiver with neither can still tell “01:00:00;00” from “01:00:00:00”. </p>
+</dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope5hoursE">
+<span id="_CPPv3N4O3DS12TimeEnvelope5hoursE"></span><span id="_CPPv2N4O3DS12TimeEnvelope5hoursE"></span><span id="O3DS::TimeEnvelope::hours__std::uint8_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a4c19d6f0fc707899e8b335e236a1f578"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">hours</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope5hoursE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope7minutesE">
+<span id="_CPPv3N4O3DS12TimeEnvelope7minutesE"></span><span id="_CPPv2N4O3DS12TimeEnvelope7minutesE"></span><span id="O3DS::TimeEnvelope::minutes__std::uint8_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a7857204eb38f9df79a5c2633883a4442"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">minutes</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope7minutesE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope7secondsE">
+<span id="_CPPv3N4O3DS12TimeEnvelope7secondsE"></span><span id="_CPPv2N4O3DS12TimeEnvelope7secondsE"></span><span id="O3DS::TimeEnvelope::seconds__std::uint8_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a556c66985ab3d279d121a95d5b790b27"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">seconds</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope7secondsE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope6framesE">
+<span id="_CPPv3N4O3DS12TimeEnvelope6framesE"></span><span id="_CPPv2N4O3DS12TimeEnvelope6framesE"></span><span id="O3DS::TimeEnvelope::frames__std::uint16_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1aa085b34f4d94c2ce62b32e816649f7a1"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint16_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">frames</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope6framesE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope8subframeE">
+<span id="_CPPv3N4O3DS12TimeEnvelope8subframeE"></span><span id="_CPPv2N4O3DS12TimeEnvelope8subframeE"></span><span id="O3DS::TimeEnvelope::subframe__std::uint16_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1ad47736b4135b9feed90d5c4546451b49"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint16_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">subframe</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope8subframeE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope9subframesE">
+<span id="_CPPv3N4O3DS12TimeEnvelope9subframesE"></span><span id="_CPPv2N4O3DS12TimeEnvelope9subframesE"></span><span id="O3DS::TimeEnvelope::subframes__std::uint16_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a4ffcbb1b51a8bd6372e4870762e373b7"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint16_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">subframes</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope9subframesE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope8rateCodeE">
+<span id="_CPPv3N4O3DS12TimeEnvelope8rateCodeE"></span><span id="_CPPv2N4O3DS12TimeEnvelope8rateCodeE"></span><span id="O3DS::TimeEnvelope::rateCode__std::uint8_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1acd13a6fad9a6bee652bd9429a1436092"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">rateCode</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope8rateCodeE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope9dropFrameE">
+<span id="_CPPv3N4O3DS12TimeEnvelope9dropFrameE"></span><span id="_CPPv2N4O3DS12TimeEnvelope9dropFrameE"></span><span id="O3DS::TimeEnvelope::dropFrame__b"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1ae3216fc723de2d7f6d74d08d4db11196"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">dropFrame</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="k"><span class="pre">false</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope9dropFrameE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope7rateNumE">
+<span id="_CPPv3N4O3DS12TimeEnvelope7rateNumE"></span><span id="_CPPv2N4O3DS12TimeEnvelope7rateNumE"></span><span id="O3DS::TimeEnvelope::rateNum__std::int32_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a929d9df07cdef6e66231cf5405f10c3f"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">int32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">rateNum</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope7rateNumE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS12TimeEnvelope7rateDenE">
+<span id="_CPPv3N4O3DS12TimeEnvelope7rateDenE"></span><span id="_CPPv2N4O3DS12TimeEnvelope7rateDenE"></span><span id="O3DS::TimeEnvelope::rateDen__std::int32_t"></span><span class="target" id="structO3DS_1_1TimeEnvelope_1a8c6b56d4cfe22eaeea3cc3221db409cf"></span><span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">int32_t</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">rateDen</span></span></span><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="m"><span class="pre">0</span></span><a class="headerlink" href="#_CPPv4N4O3DS12TimeEnvelope7rateDenE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+</dd></dl>
+
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="classO3DS_1_1TcpSocket.html" class="btn btn-neutral float-left" title="Class TcpSocket" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="classO3DS_1_1Transform.html" class="btn btn-neutral float-right" title="Class Transform" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2022, Alastair Macleod.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

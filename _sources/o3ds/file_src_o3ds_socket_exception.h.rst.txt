@@ -1,0 +1,66 @@
+
+.. _file_src_o3ds_socket_exception.h:
+
+File socket_exception.h
+=======================
+
+|exhale_lsh| :ref:`Parent directory <dir_src_o3ds>` (``src/o3ds``)
+
+.. |exhale_lsh| unicode:: U+021B0 .. UPWARDS ARROW WITH TIP LEFTWARDS
+
+
+.. contents:: Contents
+   :local:
+   :backlinks: none
+
+Definition (``src/o3ds/socket_exception.h``)
+--------------------------------------------
+
+
+.. toctree::
+   :maxdepth: 1
+
+   program_listing_file_src_o3ds_socket_exception.h.rst
+
+
+
+
+
+Includes
+--------
+
+
+- ``string``
+
+
+
+Included By
+-----------
+
+
+- :ref:`file_src_o3ds_socket_exception.cpp`
+
+- :ref:`file_src_o3ds_socket_util.cpp`
+
+- :ref:`file_src_o3ds_socket_util.h`
+
+- :ref:`file_src_o3ds_tcp.h`
+
+- :ref:`file_src_o3ds_udp.h`
+
+
+
+
+Namespaces
+----------
+
+
+- :ref:`namespace_O3DS`
+
+
+Classes
+-------
+
+
+- :ref:`exhale_class_classO3DS_1_1SocketException`
+

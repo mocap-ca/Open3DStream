@@ -1,0 +1,14 @@
+.. _exhale_function_model_8cpp_1a5cc2bc5d50bbdcf6904471aa8b29bc1d:
+
+Function distUnit(enum O3DS::DistanceUnit)
+==========================================
+
+- Defined in :ref:`file_src_o3ds_model.cpp`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: distUnit(enum O3DS::DistanceUnit)
+   :project: o3ds

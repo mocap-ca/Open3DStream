@@ -32,14 +32,6 @@ Includes
 
 - ``async_subscriber.h`` (:ref:`file_src_o3ds_async_subscriber.h`)
 
-- ``stdio.h``
-
-- ``stdlib.h``
-
-- ``string``
-
-- ``time.h``
-
 
 
 

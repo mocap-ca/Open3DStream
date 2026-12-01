@@ -1,30 +1,29 @@
+
+
 <!DOCTYPE html>
-<html class="writer-html5" lang="en" >
+<html class="writer-html5" lang="en" data-content_root="../">
 <head>
-  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Class Context &mdash; Open3DStream  documentation</title>
-      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/graphviz.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/collapsible-lists/css/tree_view.css" type="text/css" />
-  <!--[if lt IE 9]>
-    <script src="../_static/js/html5shiv.min.js"></script>
-  <![endif]-->
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
   
-        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-        <script src="../_static/jquery.js"></script>
-        <script src="../_static/underscore.js"></script>
-        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
-        <script src="../_static/doctools.js"></script>
-        <script src="../_static/sphinx_highlight.js"></script>
-        <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js"></script>
-        <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js"></script>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="next" title="Template Class Matrix" href="classO3DS_1_1Matrix.html" />
+    <link rel="next" title="Class ConversionContext" href="classO3DS_1_1ConversionContext.html" />
     <link rel="prev" title="Class Connector" href="classO3DS_1_1Connector.html" /> 
 </head>
 
@@ -33,11 +32,15 @@
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
         <div class="wy-side-nav-search" >
-            <a href="../index.html" class="icon icon-home"> Open3DStream
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Open3DStream
           </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
@@ -56,34 +59,52 @@
 <li class="toctree-l2 current"><a class="reference internal" href="o3ds.html#full-api">Full API</a><ul class="current">
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#namespaces">Namespaces</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="o3ds.html#classes-and-structs">Classes and Structs</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1BuilderSet.html">Struct BuilderSet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1SubjectList_1_1iterator.html">Struct SubjectList::iterator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1SubjectList_1_1RosterEntry.html">Struct SubjectList::RosterEntry</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1TransformList_1_1iterator.html">Struct TransformList::iterator</a></li>
 <li class="toctree-l4"><a class="reference internal" href="structwork.html">Struct work</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncClient.html">Class AsyncClient</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncConnector.html">Class AsyncConnector</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncNngConnector.html">Class AsyncNngConnector</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPair.html">Class AsyncPair</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPairClient.html">Class AsyncPairClient</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPairServer.html">Class AsyncPairServer</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipeline.html">Class AsyncPipeline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipelinePull.html">Class AsyncPipelinePull</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipelinePush.html">Class AsyncPipelinePush</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPublisher.html">Class AsyncPublisher</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncReply.html">Class AsyncReply</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncRequest.html">Class AsyncRequest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncRequestReply.html">Class AsyncRequestReply</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncServer.html">Class AsyncServer</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncSubscriber.html">Class AsyncSubscriber</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1BinaryStream.html">Class BinaryStream</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1BlockingNngConnector.html">Class BlockingNngConnector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CameraBuilder.html">Class CameraBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CameraSubject.html">Class CameraSubject</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ClientPair.html">Class ClientPair</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Connector.html">Class Connector</a></li>
 <li class="toctree-l4 current"><a class="current reference internal" href="#">Class Context</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Matrix.html">Template Class Matrix</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ConversionContext.html">Class ConversionContext</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CurveSubject.html">Class CurveSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1JointBuilder.html">Class JointBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PerformerSubject.html">Class PerformerSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PipelinePull.html">Class PipelinePull</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PipelinePush.html">Class PipelinePush</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Publisher.html">Class Publisher</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Pull.html">Class Pull</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Push.html">Class Push</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Reply.html">Class Reply</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Request.html">Class Request</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1RigidbodyBuilder.html">Class RigidbodyBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1RigidbodySubject.html">Class RigidbodySubject</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ServerPair.html">Class ServerPair</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Socket.html">Class Socket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SocketAddress.html">Class SocketAddress</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SocketException.html">Class SocketException</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1StreamException.html">Class StreamException</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Subject.html">Class Subject</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SubjectList.html">Class SubjectList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Subscriber.html">Class Subscriber</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TcpSocket.html">Class TcpSocket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="class_structO3DS_1_1TimeEnvelope.html">Class TimeEnvelope</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Transform.html">Class Transform</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformBuilder.html">Class TransformBuilder</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformComponent.html">Class TransformComponent</a></li>
@@ -92,18 +113,15 @@
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformRotation.html">Class TransformRotation</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformScale.html">Class TransformScale</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformTranslation.html">Class TransformTranslation</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Vector3.html">Template Class Vector3</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Vector4.html">Template Class Vector4</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Websocket.html">Class Websocket</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1WebsocketBroadcastServer.html">Class WebsocketBroadcastServer</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1WebsocketClient.html">Class WebsocketClient</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1UdpSocket.html">Class UdpSocket</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classStarts.html">Class Starts</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classVector.html">Class Vector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpCombiner.html">Class UdpCombiner</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpFragmenter.html">Class UdpFragmenter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpMapper.html">Class UdpMapper</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#enums">Enums</a></li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#functions">Functions</a></li>
-<li class="toctree-l3"><a class="reference internal" href="o3ds.html#variables">Variables</a></li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#defines">Defines</a></li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#typedefs">Typedefs</a></li>
 </ul>
@@ -126,9 +144,9 @@
         <div class="rst-content">
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
-          <li><a href="o3ds.html">Reference</a> &raquo;</li>
-      <li>Class Context</li>
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="o3ds.html">Reference</a></li>
+      <li class="breadcrumb-item active">Class Context</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/o3ds/classO3DS_1_1Context.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -139,58 +157,57 @@
            <div itemprop="articleBody">
              
   <section id="class-context">
-<span id="exhale-class-classo3ds-1-1context"></span><h1>Class Context<a class="headerlink" href="#class-context" title="Permalink to this heading"></a></h1>
+<span id="exhale-class-classo3ds-1-1context"></span><h1>Class Context<a class="headerlink" href="#class-context" title="Link to this heading"></a></h1>
 <ul class="simple">
 <li><p>Defined in <a class="reference internal" href="file_src_o3ds_context.h.html#file-src-o3ds-context-h"><span class="std std-ref">File context.h</span></a></p></li>
 </ul>
 <section id="class-documentation">
-<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Permalink to this heading"></a></h2>
+<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Link to this heading"></a></h2>
 <dl class="cpp class">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS7ContextE">
-<span id="_CPPv3N4O3DS7ContextE"></span><span id="_CPPv2N4O3DS7ContextE"></span><span id="O3DS::Context"></span><span class="target" id="classO3DS_1_1Context"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Context</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS7ContextE" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS7ContextE"></span><span id="_CPPv2N4O3DS7ContextE"></span><span id="O3DS::Context"></span><span class="target" id="classO3DS_1_1Context"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Context</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS7ContextE" title="Link to this definition"></a><br /></dt>
 <dd><p>Describes the axis alignment of the coordinate system. </p>
 <div class="breathe-sectiondef docutils container">
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
 <dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context7ContextE9Direction9Direction9Direction12DistanceUnit">
+<span id="_CPPv3N4O3DS7Context7ContextE9Direction9Direction9Direction12DistanceUnit"></span><span id="_CPPv2N4O3DS7Context7ContextE9Direction9Direction9Direction12DistanceUnit"></span><span id="O3DS::Context::Context__Direction.Direction.Direction.DistanceUnit"></span><span class="target" id="classO3DS_1_1Context_1a619c91d60725cfdf456673c075c4888a"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Context</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">x</span></span>, <a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">y</span></span>, <a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">z</span></span>, <a class="reference internal" href="enum_context_8h_1a0cab3763ef633ae67912281ff69fb82a.html#_CPPv4N4O3DS12DistanceUnitE" title="O3DS::DistanceUnit"><span class="n"><span class="pre">DistanceUnit</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">d</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS7Context7ContextE9Direction9Direction9Direction12DistanceUnit" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context7ContextEv">
-<span id="_CPPv3N4O3DS7Context7ContextEv"></span><span id="_CPPv2N4O3DS7Context7ContextEv"></span><span id="O3DS::Context::Context"></span><span class="target" id="classO3DS_1_1Context_1a2a58c1fb5025ff0fb10d871d61537221"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Context</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS7Context7ContextEv" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS7Context7ContextEv"></span><span id="_CPPv2N4O3DS7Context7ContextEv"></span><span id="O3DS::Context::Context"></span><span class="target" id="classO3DS_1_1Context_1a2a58c1fb5025ff0fb10d871d61537221"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Context</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS7Context7ContextEv" title="Link to this definition"></a><br /></dt>
 <dd><p>All axis set to None. </p>
 </dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context7ContextERK7Context">
-<span id="_CPPv3N4O3DS7Context7ContextERK7Context"></span><span id="_CPPv2N4O3DS7Context7ContextERK7Context"></span><span id="O3DS::Context::Context__ContextCR"></span><span class="target" id="classO3DS_1_1Context_1a2798a292060ce77d195afdeadd77cac1"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Context</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS7Context7ContextERK7Context" title="O3DS::Context::Context"><span class="n"><span class="pre">Context</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">other</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS7Context7ContextERK7Context" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS7Context7ContextERK7Context"></span><span id="_CPPv2N4O3DS7Context7ContextERK7Context"></span><span id="O3DS::Context::Context__ContextCR"></span><span class="target" id="classO3DS_1_1Context_1a2798a292060ce77d195afdeadd77cac1"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Context</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS7Context7ContextERK7Context" title="O3DS::Context::Context"><span class="n"><span class="pre">Context</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">other</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS7Context7ContextERK7Context" title="Link to this definition"></a><br /></dt>
 <dd><p>Copy constructor. </p>
 </dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context5validEv">
-<span id="_CPPv3N4O3DS7Context5validEv"></span><span id="_CPPv2N4O3DS7Context5validEv"></span><span id="O3DS::Context::valid"></span><span class="target" id="classO3DS_1_1Context_1ab35ea3da2bb1ecc01a85bdf1b956fa41"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">valid</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS7Context5validEv" title="Permalink to this definition"></a><br /></dt>
+<dt class="sig sig-object cpp" id="_CPPv4NK4O3DS7Context5validEv">
+<span id="_CPPv3NK4O3DS7Context5validEv"></span><span id="_CPPv2NK4O3DS7Context5validEv"></span><span id="O3DS::Context::validC"></span><span class="target" id="classO3DS_1_1Context_1a7f8b5499d9bef3379e6534d23ce9bf09"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">valid</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK4O3DS7Context5validEv" title="Link to this definition"></a><br /></dt>
 <dd><p>Returns true if all the axis are defined and orthogonal. </p>
 </dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context6axisIdE9Direction">
-<span id="_CPPv3N4O3DS7Context6axisIdE9Direction"></span><span id="_CPPv2N4O3DS7Context6axisIdE9Direction"></span><span id="O3DS::Context::axisId__Direction"></span><span class="target" id="classO3DS_1_1Context_1afbe0309d86b8e8e1fcf95809d5dd106a"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">axisId</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">enum</span></span><span class="w"> </span><a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">d</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS7Context6axisIdE9Direction" title="Permalink to this definition"></a><br /></dt>
+<dt class="sig sig-object cpp" id="_CPPv4NK4O3DS7Context6axisIdE9Direction">
+<span id="_CPPv3NK4O3DS7Context6axisIdE9Direction"></span><span id="_CPPv2NK4O3DS7Context6axisIdE9Direction"></span><span id="O3DS::Context::axisId__DirectionC"></span><span class="target" id="classO3DS_1_1Context_1ab3849528814b42394be53557d83d977d"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">axisId</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">enum</span></span><span class="w"> </span><a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">d</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK4O3DS7Context6axisIdE9Direction" title="Link to this definition"></a><br /></dt>
 <dd><p>Numerical representation for each axis Left/Right =1, Up/Down=2, Forward/Back = 3. </p>
 </dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context7ContextE9Direction9Direction9Direction">
-<span id="_CPPv3N4O3DS7Context7ContextE9Direction9Direction9Direction"></span><span id="_CPPv2N4O3DS7Context7ContextE9Direction9Direction9Direction"></span><span id="O3DS::Context::Context__Direction.Direction.Direction"></span><span class="target" id="classO3DS_1_1Context_1a52fcb6e1e7f7cc1b77d93531d9c970ef"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Context</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">x</span></span>, <a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">y</span></span>, <a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">z</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS7Context7ContextE9Direction9Direction9Direction" title="Permalink to this definition"></a><br /></dt>
-<dd><p>Constuctor to define each axis. </p>
+<dt class="sig sig-object cpp" id="_CPPv4NK4O3DS7Context17computeConversionERK7ContextRNSt5arrayIiXL3EEEERNSt5arrayIfXL3EEEERf">
+<span id="_CPPv3NK4O3DS7Context17computeConversionERK7ContextRNSt5arrayIiXL3EEEERNSt5arrayIfXL3EEEERf"></span><span id="_CPPv2NK4O3DS7Context17computeConversionERK7ContextRNSt5arrayIiX3EEERNSt5arrayIfX3EEERf"></span><span id="O3DS::Context::computeConversion__ContextCR.std::array:i.3:R.std::array:float.3:R.floatRC"></span><span class="target" id="classO3DS_1_1Context_1a1592a3b5a6212dca2020247719a1cce7"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">computeConversion</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS7ContextE" title="O3DS::Context"><span class="n"><span class="pre">Context</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">from</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">array</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">int</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="m"><span class="pre">3</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">axisRemap</span></span>, <span class="n"><span class="pre">std</span></span><span class="p"><span class="pre">::</span></span><span class="n"><span class="pre">array</span></span><span class="p"><span class="pre">&lt;</span></span><span class="kt"><span class="pre">float</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="m"><span class="pre">3</span></span><span class="p"><span class="pre">&gt;</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">axisSign</span></span>, <span class="kt"><span class="pre">float</span></span><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">unitScale</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK4O3DS7Context17computeConversionERK7ContextRNSt5arrayIiXL3EEEERNSt5arrayIfXL3EEEERf" title="Link to this definition"></a><br /></dt>
+<dd><p>Compute the conversion from another context into this one. Returns false if either context is invalid. axisRemap[i] = which source axis (0,1,2) maps to destination axis i axisSign[i] = +1.0 or -1.0 for that mapping unitScale = multiply source distances by this to get destination distances </p>
 </dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context4MobuEv">
-<span id="_CPPv3N4O3DS7Context4MobuEv"></span><span id="_CPPv2N4O3DS7Context4MobuEv"></span><span id="O3DS::Context::Mobu"></span><span class="target" id="classO3DS_1_1Context_1a1986d33da032e6e17a6c2c2ff5540e64"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS7ContextE" title="O3DS::Context"><span class="n"><span class="pre">Context</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Mobu</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS7Context4MobuEv" title="Permalink to this definition"></a><br /></dt>
-<dd><p>X = Right, Y = Up, Z = Back. </p>
-</dd></dl>
-
-<dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context6UnrealEv">
-<span id="_CPPv3N4O3DS7Context6UnrealEv"></span><span id="_CPPv2N4O3DS7Context6UnrealEv"></span><span id="O3DS::Context::Unreal"></span><span class="target" id="classO3DS_1_1Context_1a0b99391e6c1dc12067f5a1c41b0c9992"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS7ContextE" title="O3DS::Context"><span class="n"><span class="pre">Context</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Unreal</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS7Context6UnrealEv" title="Permalink to this definition"></a><br /></dt>
-<dd><p>X = Forward, Y = Right, Z = Up. </p>
+<dt class="sig sig-object cpp" id="_CPPv4NK4O3DS7ContexteqERK7Context">
+<span id="_CPPv3NK4O3DS7ContexteqERK7Context"></span><span id="_CPPv2NK4O3DS7ContexteqERK7Context"></span><span id="O3DS::Context::eq-operator__ContextCRC"></span><span class="target" id="classO3DS_1_1Context_1a57344e4446684b41bfd99fc3aac7991a"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="k"><span class="pre">operator</span></span><span class="o"><span class="pre">==</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS7ContextE" title="O3DS::Context"><span class="n"><span class="pre">Context</span></span></a><span class="w"> </span><span class="p"><span class="pre">&amp;</span></span><span class="n sig-param"><span class="pre">other</span></span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><a class="headerlink" href="#_CPPv4NK4O3DS7ContexteqERK7Context" title="Link to this definition"></a><br /></dt>
+<dd><p>True if this context equals another (same axes, same unit). </p>
 </dd></dl>
 
 </div>
@@ -198,18 +215,38 @@
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context2mXE">
-<span id="_CPPv3N4O3DS7Context2mXE"></span><span id="_CPPv2N4O3DS7Context2mXE"></span><span id="O3DS::Context::mX__Direction"></span><span class="target" id="classO3DS_1_1Context_1ac960b780f8a23bf44ef19091bc6bc81b"></span><span class="k"><span class="pre">enum</span></span><span class="w"> </span><a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mX</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS7Context2mXE" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS7Context2mXE"></span><span id="_CPPv2N4O3DS7Context2mXE"></span><span id="O3DS::Context::mX__Direction"></span><span class="target" id="classO3DS_1_1Context_1ac960b780f8a23bf44ef19091bc6bc81b"></span><span class="k"><span class="pre">enum</span></span><span class="w"> </span><a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mX</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS7Context2mXE" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context2mYE">
-<span id="_CPPv3N4O3DS7Context2mYE"></span><span id="_CPPv2N4O3DS7Context2mYE"></span><span id="O3DS::Context::mY__Direction"></span><span class="target" id="classO3DS_1_1Context_1a184136573b85446167f7f7d7801fda43"></span><span class="k"><span class="pre">enum</span></span><span class="w"> </span><a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mY</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS7Context2mYE" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS7Context2mYE"></span><span id="_CPPv2N4O3DS7Context2mYE"></span><span id="O3DS::Context::mY__Direction"></span><span class="target" id="classO3DS_1_1Context_1a184136573b85446167f7f7d7801fda43"></span><span class="k"><span class="pre">enum</span></span><span class="w"> </span><a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mY</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS7Context2mYE" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context2mZE">
-<span id="_CPPv3N4O3DS7Context2mZE"></span><span id="_CPPv2N4O3DS7Context2mZE"></span><span id="O3DS::Context::mZ__Direction"></span><span class="target" id="classO3DS_1_1Context_1ae241e8216cf7e4bf25c5f65190ea503f"></span><span class="k"><span class="pre">enum</span></span><span class="w"> </span><a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mZ</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS7Context2mZE" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS7Context2mZE"></span><span id="_CPPv2N4O3DS7Context2mZE"></span><span id="O3DS::Context::mZ__Direction"></span><span class="target" id="classO3DS_1_1Context_1ae241e8216cf7e4bf25c5f65190ea503f"></span><span class="k"><span class="pre">enum</span></span><span class="w"> </span><a class="reference internal" href="enum_context_8h_1a424f099dd559d810dfda21d5c85d40bc.html#_CPPv4N4O3DS9DirectionE" title="O3DS::Direction"><span class="n"><span class="pre">Direction</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mZ</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS7Context2mZE" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
+
+<dl class="cpp var">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context9mDistanceE">
+<span id="_CPPv3N4O3DS7Context9mDistanceE"></span><span id="_CPPv2N4O3DS7Context9mDistanceE"></span><span id="O3DS::Context::mDistance__DistanceUnit"></span><span class="target" id="classO3DS_1_1Context_1a873b175d3574ac4d9be0ffefc81b42c6"></span><a class="reference internal" href="enum_context_8h_1a0cab3763ef633ae67912281ff69fb82a.html#_CPPv4N4O3DS12DistanceUnitE" title="O3DS::DistanceUnit"><span class="n"><span class="pre">DistanceUnit</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">mDistance</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS7Context9mDistanceE" title="Link to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-static-functions">Public Static Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context4MobuEv">
+<span id="_CPPv3N4O3DS7Context4MobuEv"></span><span id="_CPPv2N4O3DS7Context4MobuEv"></span><span id="O3DS::Context::Mobu"></span><span class="target" id="classO3DS_1_1Context_1a21b3a131a07cd31f1848e8bd8b20087f"></span><span class="k"><span class="pre">static</span></span><span class="w"> </span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS7ContextE" title="O3DS::Context"><span class="n"><span class="pre">Context</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Mobu</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS7Context4MobuEv" title="Link to this definition"></a><br /></dt>
+<dd><p>X = Right, Y = Up, Z = Back. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS7Context6UnrealEv">
+<span id="_CPPv3N4O3DS7Context6UnrealEv"></span><span id="_CPPv2N4O3DS7Context6UnrealEv"></span><span id="O3DS::Context::Unreal"></span><span class="target" id="classO3DS_1_1Context_1a25b7f51965dcf88a4aadf14763114243"></span><span class="k"><span class="pre">static</span></span><span class="w"> </span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><a class="reference internal" href="#_CPPv4N4O3DS7ContextE" title="O3DS::Context"><span class="n"><span class="pre">Context</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">Unreal</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS7Context6UnrealEv" title="Link to this definition"></a><br /></dt>
+<dd><p>X = Forward, Y = Right, Z = Up. </p>
+</dd></dl>
 
 </div>
 </dd></dl>
@@ -222,7 +259,7 @@
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
         <a href="classO3DS_1_1Connector.html" class="btn btn-neutral float-left" title="Class Connector" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="classO3DS_1_1Matrix.html" class="btn btn-neutral float-right" title="Template Class Matrix" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="classO3DS_1_1ConversionContext.html" class="btn btn-neutral float-right" title="Class ConversionContext" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>

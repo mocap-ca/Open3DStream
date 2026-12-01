@@ -28,6 +28,8 @@ Files
 - :ref:`file_src_o3ds_async_subscriber.h`
 - :ref:`file_src_o3ds_base_connector.cpp`
 - :ref:`file_src_o3ds_base_connector.h`
+- :ref:`file_src_o3ds_binary_stream.cpp`
+- :ref:`file_src_o3ds_binary_stream.h`
 - :ref:`file_src_o3ds_context.cpp`
 - :ref:`file_src_o3ds_context.h`
 - :ref:`file_src_o3ds_getTime.cpp`
@@ -38,7 +40,10 @@ Files
 - :ref:`file_src_o3ds_model.h`
 - :ref:`file_src_o3ds_nng_connector.cpp`
 - :ref:`file_src_o3ds_nng_connector.h`
+- :ref:`file_src_o3ds_o3ds.cpp`
 - :ref:`file_src_o3ds_o3ds.h`
+- :ref:`file_src_o3ds_o3ds_version.cpp`
+- :ref:`file_src_o3ds_o3ds_version.h`
 - :ref:`file_src_o3ds_pair.cpp`
 - :ref:`file_src_o3ds_pair.h`
 - :ref:`file_src_o3ds_pipeline.cpp`
@@ -47,10 +52,20 @@ Files
 - :ref:`file_src_o3ds_publisher.h`
 - :ref:`file_src_o3ds_request.cpp`
 - :ref:`file_src_o3ds_request.h`
+- :ref:`file_src_o3ds_socket_address.cpp`
+- :ref:`file_src_o3ds_socket_address.h`
+- :ref:`file_src_o3ds_socket_exception.cpp`
+- :ref:`file_src_o3ds_socket_exception.h`
+- :ref:`file_src_o3ds_socket_util.cpp`
+- :ref:`file_src_o3ds_socket_util.h`
 - :ref:`file_src_o3ds_subscriber.cpp`
 - :ref:`file_src_o3ds_subscriber.h`
+- :ref:`file_src_o3ds_tcp.cpp`
+- :ref:`file_src_o3ds_tcp.h`
 - :ref:`file_src_o3ds_transform_component.h`
-- :ref:`file_src_o3ds_websocket.cpp`
-- :ref:`file_src_o3ds_websocket.h`
+- :ref:`file_src_o3ds_udp.cpp`
+- :ref:`file_src_o3ds_udp.h`
+- :ref:`file_src_o3ds_udp_fragment.cpp`
+- :ref:`file_src_o3ds_udp_fragment.h`
 
 

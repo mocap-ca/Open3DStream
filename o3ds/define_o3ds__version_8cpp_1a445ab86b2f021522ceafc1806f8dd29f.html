@@ -1,0 +1,158 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Define QUOTE_ &mdash; Open3DStream  documentation</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
+  
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="Define SOCKADDR" href="define_socket__util_8h_1a964e73b2a42e87b1e20c8ffa730952a2.html" />
+    <link rel="prev" title="Define QUOTE" href="define_o3ds__version_8cpp_1adaa95eaa79342095032b43f9394c0860.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Open3DStream
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../background.html">Background</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../downloads.html">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../connectors.html">Connector Classes</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../model.html">Model</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../utilities.html">Utilities</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="o3ds.html">Reference</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="o3ds.html#class-hierarchy">Class Hierarchy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="o3ds.html#file-hierarchy">File Hierarchy</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="o3ds.html#full-api">Full API</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#namespaces">Namespaces</a></li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#classes-and-structs">Classes and Structs</a></li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#enums">Enums</a></li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#functions">Functions</a></li>
+<li class="toctree-l3 current"><a class="reference internal" href="o3ds.html#defines">Defines</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="define_socket__util_8h_1a6bfb006d6c7d310f9c642d00f7b156ff.html">Define CLOSESOCKET</a></li>
+<li class="toctree-l4"><a class="reference internal" href="define_udp__fragment_8cpp_1aed732fc470f974350bb2b3e6acc81885.html">Define HEADERSIZE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="define_socket__util_8h_1a26769957ec1a2beaf223f33b66ee64ab.html">Define INVALID_SOCKET</a></li>
+<li class="toctree-l4"><a class="reference internal" href="define_nng__connector_8h_1ae13cc27b4c11f771420d845b641c09ed.html">Define NNG_ERROR</a></li>
+<li class="toctree-l4"><a class="reference internal" href="define_o3ds__pingServer_8c_1adb2d9505bae635c86de4a47561d7d930.html">Define PARALLEL</a></li>
+<li class="toctree-l4"><a class="reference internal" href="define_o3ds__version_8cpp_1adaa95eaa79342095032b43f9394c0860.html">Define QUOTE</a></li>
+<li class="toctree-l4 current"><a class="current reference internal" href="#">Define QUOTE_</a></li>
+<li class="toctree-l4"><a class="reference internal" href="define_socket__util_8h_1a964e73b2a42e87b1e20c8ffa730952a2.html">Define SOCKADDR</a></li>
+<li class="toctree-l4"><a class="reference internal" href="define_socket__util_8h_1aff55fe551a9992a54ec54621c524d0a4.html">Define SOCKET</a></li>
+<li class="toctree-l4"><a class="reference internal" href="define_socket__util_8h_1a633b0396ff93d336a088412a190a5072.html">Define SOCKET_ERROR</a></li>
+<li class="toctree-l4"><a class="reference internal" href="define_socket__util_8h_1aff67b96affb34fbb2dace4386402202c.html">Define SOCKET_NULL</a></li>
+<li class="toctree-l4"><a class="reference internal" href="define_socket__util_8h_1ad82a8f322ed6b5db8563862d9dc78454.html">Define SOCKET_WOULDBLOCK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="define_socket__util_8h_1a81b084e22423d11e1430c88bf7b3868f.html">Define SOCKLENTYPE</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="o3ds.html#typedefs">Typedefs</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../license.html">License</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Open3DStream</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="o3ds.html">Reference</a></li>
+      <li class="breadcrumb-item active">Define QUOTE_</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="../_sources/o3ds/define_o3ds__version_8cpp_1a445ab86b2f021522ceafc1806f8dd29f.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="define-quote">
+<span id="exhale-define-o3ds-version-8cpp-1a445ab86b2f021522ceafc1806f8dd29f"></span><h1>Define <a href="#id1"><span class="problematic" id="id2">QUOTE_</span></a><a class="headerlink" href="#define-quote" title="Link to this heading"></a></h1>
+<ul class="simple">
+<li><p>Defined in <a class="reference internal" href="file_src_o3ds_o3ds_version.cpp.html#file-src-o3ds-o3ds-version-cpp"><span class="std std-ref">File o3ds_version.cpp</span></a></p></li>
+</ul>
+<section id="define-documentation">
+<h2>Define Documentation<a class="headerlink" href="#define-documentation" title="Link to this heading"></a></h2>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>doxygendefine: Cannot find define “QUOTE_” in doxygen xml output for project “o3ds” from directory: ../xmldoc/xml</p>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="define_o3ds__version_8cpp_1adaa95eaa79342095032b43f9394c0860.html" class="btn btn-neutral float-left" title="Define QUOTE" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="define_socket__util_8h_1a964e73b2a42e87b1e20c8ffa730952a2.html" class="btn btn-neutral float-right" title="Define SOCKADDR" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2022, Alastair Macleod.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -60,7 +60,7 @@ Functions
 ---------
 
 
-- :ref:`exhale_function_o3ds__pingServer_8c_1ac9ca6f5700ea693ebf4cfa4b3556f9ae`
+- :ref:`exhale_function_o3ds__pingServer_8c_1a42b1d5fa71ea309cc3f98c8dae572fd6`
 
 - :ref:`exhale_function_o3ds__pingServer_8c_1a283501cac6859a7911aa08a14ea86a11`
 

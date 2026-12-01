@@ -6,6 +6,17 @@ Class SubjectList
 - Defined in :ref:`file_src_o3ds_model.h`
 
 
+Nested Relationships
+--------------------
+
+
+Nested Types
+************
+
+- :ref:`exhale_struct_structO3DS_1_1SubjectList_1_1RosterEntry`
+- :ref:`exhale_struct_structO3DS_1_1SubjectList_1_1iterator`
+
+
 Class Documentation
 -------------------
 

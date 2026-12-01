@@ -32,15 +32,7 @@ Includes
 
 - ``publisher.h`` (:ref:`file_src_o3ds_async_publisher.h`)
 
-- ``stdio.h``
-
-- ``stdlib.h``
-
 - ``string``
-
-- ``string.h``
-
-- ``time.h``
 
 
 

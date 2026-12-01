@@ -1,0 +1,14 @@
+.. _exhale_function_context_8cpp_1a71981d6c97ddb5344c7f83ee8e0c9b65:
+
+Function O3DS::unitToMetres
+===========================
+
+- Defined in :ref:`file_src_o3ds_context.cpp`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: O3DS::unitToMetres(DistanceUnit)
+   :project: o3ds

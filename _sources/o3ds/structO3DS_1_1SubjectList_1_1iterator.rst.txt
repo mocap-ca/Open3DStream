@@ -1,0 +1,23 @@
+.. _exhale_struct_structO3DS_1_1SubjectList_1_1iterator:
+
+Struct SubjectList::iterator
+============================
+
+- Defined in :ref:`file_src_o3ds_model.h`
+
+
+Nested Relationships
+--------------------
+
+This struct is a nested type of :ref:`exhale_class_classO3DS_1_1SubjectList`.
+
+
+Struct Documentation
+--------------------
+
+
+.. doxygenstruct:: O3DS::SubjectList::iterator
+   :project: o3ds
+   :members:
+   :protected-members:
+   :undoc-members:

@@ -58,7 +58,7 @@ Classes
 -------
 
 
-- :ref:`exhale_class_classO3DS_1_1Pull`
+- :ref:`exhale_class_classO3DS_1_1PipelinePull`
 
-- :ref:`exhale_class_classO3DS_1_1Push`
+- :ref:`exhale_class_classO3DS_1_1PipelinePush`
 

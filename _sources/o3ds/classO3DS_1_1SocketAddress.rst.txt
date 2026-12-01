@@ -1,0 +1,17 @@
+.. _exhale_class_classO3DS_1_1SocketAddress:
+
+Class SocketAddress
+===================
+
+- Defined in :ref:`file_src_o3ds_socket_address.h`
+
+
+Class Documentation
+-------------------
+
+
+.. doxygenclass:: O3DS::SocketAddress
+   :project: o3ds
+   :members:
+   :protected-members:
+   :undoc-members:

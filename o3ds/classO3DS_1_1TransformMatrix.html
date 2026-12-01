@@ -1,26 +1,25 @@
+
+
 <!DOCTYPE html>
-<html class="writer-html5" lang="en" >
+<html class="writer-html5" lang="en" data-content_root="../">
 <head>
-  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Class TransformMatrix &mdash; Open3DStream  documentation</title>
-      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/graphviz.css" type="text/css" />
-      <link rel="stylesheet" href="../_static/collapsible-lists/css/tree_view.css" type="text/css" />
-  <!--[if lt IE 9]>
-    <script src="../_static/js/html5shiv.min.js"></script>
-  <![endif]-->
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+      <link rel="stylesheet" type="text/css" href="../_static/collapsible-lists/css/tree_view.css?v=a885cde7" />
+
   
-        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-        <script src="../_static/jquery.js"></script>
-        <script src="../_static/underscore.js"></script>
-        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
-        <script src="../_static/doctools.js"></script>
-        <script src="../_static/sphinx_highlight.js"></script>
-        <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js"></script>
-        <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js"></script>
+      <script src="../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=5929fcd5"></script>
+      <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="../_static/collapsible-lists/js/CollapsibleLists.compressed.js?v=73120307"></script>
+      <script src="../_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
@@ -33,11 +32,15 @@
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
         <div class="wy-side-nav-search" >
-            <a href="../index.html" class="icon icon-home"> Open3DStream
+
+          
+          
+          <a href="../index.html" class="icon icon-home">
+            Open3DStream
           </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
-    <input type="text" name="q" placeholder="Search docs" />
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
     <input type="hidden" name="check_keywords" value="yes" />
     <input type="hidden" name="area" value="default" />
   </form>
@@ -56,34 +59,52 @@
 <li class="toctree-l2 current"><a class="reference internal" href="o3ds.html#full-api">Full API</a><ul class="current">
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#namespaces">Namespaces</a></li>
 <li class="toctree-l3 current"><a class="reference internal" href="o3ds.html#classes-and-structs">Classes and Structs</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1BuilderSet.html">Struct BuilderSet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1SubjectList_1_1iterator.html">Struct SubjectList::iterator</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1SubjectList_1_1RosterEntry.html">Struct SubjectList::RosterEntry</a></li>
+<li class="toctree-l4"><a class="reference internal" href="structO3DS_1_1TransformList_1_1iterator.html">Struct TransformList::iterator</a></li>
 <li class="toctree-l4"><a class="reference internal" href="structwork.html">Struct work</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncClient.html">Class AsyncClient</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncConnector.html">Class AsyncConnector</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncNngConnector.html">Class AsyncNngConnector</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPair.html">Class AsyncPair</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPairClient.html">Class AsyncPairClient</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPairServer.html">Class AsyncPairServer</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipeline.html">Class AsyncPipeline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipelinePull.html">Class AsyncPipelinePull</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPipelinePush.html">Class AsyncPipelinePush</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncPublisher.html">Class AsyncPublisher</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncReply.html">Class AsyncReply</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncRequest.html">Class AsyncRequest</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncRequestReply.html">Class AsyncRequestReply</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncServer.html">Class AsyncServer</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1AsyncSubscriber.html">Class AsyncSubscriber</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1BinaryStream.html">Class BinaryStream</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1BlockingNngConnector.html">Class BlockingNngConnector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CameraBuilder.html">Class CameraBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CameraSubject.html">Class CameraSubject</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ClientPair.html">Class ClientPair</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Connector.html">Class Connector</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Context.html">Class Context</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Matrix.html">Template Class Matrix</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ConversionContext.html">Class ConversionContext</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1CurveSubject.html">Class CurveSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1JointBuilder.html">Class JointBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PerformerSubject.html">Class PerformerSubject</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PipelinePull.html">Class PipelinePull</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1PipelinePush.html">Class PipelinePush</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Publisher.html">Class Publisher</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Pull.html">Class Pull</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Push.html">Class Push</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Reply.html">Class Reply</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Request.html">Class Request</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1RigidbodyBuilder.html">Class RigidbodyBuilder</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1RigidbodySubject.html">Class RigidbodySubject</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1ServerPair.html">Class ServerPair</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Socket.html">Class Socket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SocketAddress.html">Class SocketAddress</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SocketException.html">Class SocketException</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1StreamException.html">Class StreamException</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Subject.html">Class Subject</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1SubjectList.html">Class SubjectList</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Subscriber.html">Class Subscriber</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TcpSocket.html">Class TcpSocket</a></li>
+<li class="toctree-l4"><a class="reference internal" href="class_structO3DS_1_1TimeEnvelope.html">Class TimeEnvelope</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Transform.html">Class Transform</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformBuilder.html">Class TransformBuilder</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformComponent.html">Class TransformComponent</a></li>
@@ -92,18 +113,15 @@
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformRotation.html">Class TransformRotation</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformScale.html">Class TransformScale</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1TransformTranslation.html">Class TransformTranslation</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Vector3.html">Template Class Vector3</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Vector4.html">Template Class Vector4</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1Websocket.html">Class Websocket</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1WebsocketBroadcastServer.html">Class WebsocketBroadcastServer</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1WebsocketClient.html">Class WebsocketClient</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classO3DS_1_1UdpSocket.html">Class UdpSocket</a></li>
 <li class="toctree-l4"><a class="reference internal" href="classStarts.html">Class Starts</a></li>
-<li class="toctree-l4"><a class="reference internal" href="classVector.html">Class Vector</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpCombiner.html">Class UdpCombiner</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpFragmenter.html">Class UdpFragmenter</a></li>
+<li class="toctree-l4"><a class="reference internal" href="classUdpMapper.html">Class UdpMapper</a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#enums">Enums</a></li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#functions">Functions</a></li>
-<li class="toctree-l3"><a class="reference internal" href="o3ds.html#variables">Variables</a></li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#defines">Defines</a></li>
 <li class="toctree-l3"><a class="reference internal" href="o3ds.html#typedefs">Typedefs</a></li>
 </ul>
@@ -126,9 +144,9 @@
         <div class="rst-content">
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
-      <li><a href="../index.html" class="icon icon-home"></a> &raquo;</li>
-          <li><a href="o3ds.html">Reference</a> &raquo;</li>
-      <li>Class TransformMatrix</li>
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="o3ds.html">Reference</a></li>
+      <li class="breadcrumb-item active">Class TransformMatrix</li>
       <li class="wy-breadcrumbs-aside">
             <a href="../_sources/o3ds/classO3DS_1_1TransformMatrix.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -139,54 +157,54 @@
            <div itemprop="articleBody">
              
   <section id="class-transformmatrix">
-<span id="exhale-class-classo3ds-1-1transformmatrix"></span><h1>Class TransformMatrix<a class="headerlink" href="#class-transformmatrix" title="Permalink to this heading"></a></h1>
+<span id="exhale-class-classo3ds-1-1transformmatrix"></span><h1>Class TransformMatrix<a class="headerlink" href="#class-transformmatrix" title="Link to this heading"></a></h1>
 <ul class="simple">
 <li><p>Defined in <a class="reference internal" href="file_src_o3ds_transform_component.h.html#file-src-o3ds-transform-component-h"><span class="std std-ref">File transform_component.h</span></a></p></li>
 </ul>
 <section id="inheritance-relationships">
-<h2>Inheritance Relationships<a class="headerlink" href="#inheritance-relationships" title="Permalink to this heading"></a></h2>
+<h2>Inheritance Relationships<a class="headerlink" href="#inheritance-relationships" title="Link to this heading"></a></h2>
 <section id="base-type">
-<h3>Base Type<a class="headerlink" href="#base-type" title="Permalink to this heading"></a></h3>
+<h3>Base Type<a class="headerlink" href="#base-type" title="Link to this heading"></a></h3>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">public</span> <span class="pre">O3DS::TransformComponent</span></code> (<a class="reference internal" href="classO3DS_1_1TransformComponent.html#exhale-class-classo3ds-1-1transformcomponent"><span class="std std-ref">Class TransformComponent</span></a>)</p></li>
 </ul>
 </section>
 </section>
 <section id="class-documentation">
-<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Permalink to this heading"></a></h2>
+<h2>Class Documentation<a class="headerlink" href="#class-documentation" title="Link to this heading"></a></h2>
 <dl class="cpp class">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS15TransformMatrixE">
-<span id="_CPPv3N4O3DS15TransformMatrixE"></span><span id="_CPPv2N4O3DS15TransformMatrixE"></span><span id="O3DS::TransformMatrix"></span><span class="target" id="classO3DS_1_1TransformMatrix"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">TransformMatrix</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">O3DS</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="classO3DS_1_1TransformComponent.html#_CPPv4N4O3DS18TransformComponentE" title="O3DS::TransformComponent"><span class="n"><span class="pre">TransformComponent</span></span></a><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrixE" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS15TransformMatrixE"></span><span id="_CPPv2N4O3DS15TransformMatrixE"></span><span id="O3DS::TransformMatrix"></span><span class="target" id="classO3DS_1_1TransformMatrix"></span><span class="k"><span class="pre">class</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">TransformMatrix</span></span></span><span class="w"> </span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="k"><span class="pre">public</span></span><span class="w"> </span><span class="n"><span class="pre">O3DS</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="classO3DS_1_1TransformComponent.html#_CPPv4N4O3DS18TransformComponentE" title="O3DS::TransformComponent"><span class="n"><span class="pre">TransformComponent</span></span></a><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrixE" title="Link to this definition"></a><br /></dt>
 <dd><div class="breathe-sectiondef docutils container">
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-functions">Public Functions</p>
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS15TransformMatrix15TransformMatrixEN4O3DS7MatrixdE">
-<span id="_CPPv3N4O3DS15TransformMatrix15TransformMatrixEN4O3DS7MatrixdE"></span><span id="_CPPv2N4O3DS15TransformMatrix15TransformMatrixEN4O3DS7MatrixdE"></span><span id="O3DS::TransformMatrix::TransformMatrix__O3DS::Matrixd"></span><span class="target" id="classO3DS_1_1TransformMatrix_1aecf2cfd87a4c60410c024c2c7ec3ffc8"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">TransformMatrix</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">O3DS</span></span><span class="p"><span class="pre">::</span></span><a class="reference internal" href="typedef_math_8h_1a7fdcc877193964119aad97e11279ae83.html#_CPPv4N4O3DS7MatrixdE" title="O3DS::Matrixd"><span class="n"><span class="pre">Matrixd</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">m</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrix15TransformMatrixEN4O3DS7MatrixdE" title="Permalink to this definition"></a><br /></dt>
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS15TransformMatrix15TransformMatrixE6Matrix">
+<span id="_CPPv3N4O3DS15TransformMatrix15TransformMatrixE6Matrix"></span><span id="_CPPv2N4O3DS15TransformMatrix15TransformMatrixE6Matrix"></span><span id="O3DS::TransformMatrix::TransformMatrix__Matrix"></span><span class="target" id="classO3DS_1_1TransformMatrix_1af51b00e21ca9dcab0d97491596b74678"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">TransformMatrix</span></span></span><span class="sig-paren">(</span><a class="reference internal" href="typedef_math_8h_1aa3aadc5417f9abbff6fa3b01817ae795.html#_CPPv4N4O3DS6MatrixE" title="O3DS::Matrix"><span class="n"><span class="pre">Matrix</span></span></a><span class="w"> </span><span class="n sig-param"><span class="pre">m</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrix15TransformMatrixE6Matrix" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS15TransformMatrix15TransformMatrixEA_d">
-<span id="_CPPv3N4O3DS15TransformMatrix15TransformMatrixEA_d"></span><span id="_CPPv2N4O3DS15TransformMatrix15TransformMatrixEA_d"></span><span id="O3DS::TransformMatrix::TransformMatrix__doubleA"></span><span class="target" id="classO3DS_1_1TransformMatrix_1af12a5f15990362d01ec2ed156c6c5bd0"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">TransformMatrix</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">m</span></span><span class="p"><span class="pre">[</span></span><span class="p"><span class="pre">]</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrix15TransformMatrixEA_d" title="Permalink to this definition"></a><br /></dt>
+<dt class="sig sig-object cpp" id="_CPPv4N4O3DS15TransformMatrix15TransformMatrixEPKd">
+<span id="_CPPv3N4O3DS15TransformMatrix15TransformMatrixEPKd"></span><span id="_CPPv2N4O3DS15TransformMatrix15TransformMatrixEPKd"></span><span id="O3DS::TransformMatrix::TransformMatrix__doubleCP"></span><span class="target" id="classO3DS_1_1TransformMatrix_1aa12d2edaeaa68ada4270cc382f5de806"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">TransformMatrix</span></span></span><span class="sig-paren">(</span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">m</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrix15TransformMatrixEPKd" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS15TransformMatrix15TransformMatrixEv">
-<span id="_CPPv3N4O3DS15TransformMatrix15TransformMatrixEv"></span><span id="_CPPv2N4O3DS15TransformMatrix15TransformMatrixEv"></span><span id="O3DS::TransformMatrix::TransformMatrix"></span><span class="target" id="classO3DS_1_1TransformMatrix_1ae00770a092714254ac137d91a1425406"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">TransformMatrix</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrix15TransformMatrixEv" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS15TransformMatrix15TransformMatrixEv"></span><span id="_CPPv2N4O3DS15TransformMatrix15TransformMatrixEv"></span><span id="O3DS::TransformMatrix::TransformMatrix"></span><span class="target" id="classO3DS_1_1TransformMatrix_1ae00770a092714254ac137d91a1425406"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">TransformMatrix</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrix15TransformMatrixEv" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS15TransformMatrixD0Ev">
-<span id="_CPPv3N4O3DS15TransformMatrixD0Ev"></span><span id="_CPPv2N4O3DS15TransformMatrixD0Ev"></span><span id="O3DS::TransformMatrix::~TransformMatrix"></span><span class="target" id="classO3DS_1_1TransformMatrix_1ae6b6e06724a483e781deccab32b468b2"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">~TransformMatrix</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrixD0Ev" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS15TransformMatrixD0Ev"></span><span id="_CPPv2N4O3DS15TransformMatrixD0Ev"></span><span id="O3DS::TransformMatrix::~TransformMatrix"></span><span class="target" id="classO3DS_1_1TransformMatrix_1ae6b6e06724a483e781deccab32b468b2"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">~TransformMatrix</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrixD0Ev" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp function">
-<dt class="sig sig-object cpp" id="_CPPv4N4O3DS15TransformMatrix8asMatrixEv">
-<span id="_CPPv3N4O3DS15TransformMatrix8asMatrixEv"></span><span id="_CPPv2N4O3DS15TransformMatrix8asMatrixEv"></span><span id="O3DS::TransformMatrix::asMatrix"></span><span class="target" id="classO3DS_1_1TransformMatrix_1a060027a8dad25abe7478abfa9ef7c9f1"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><a class="reference internal" href="typedef_math_8h_1a7fdcc877193964119aad97e11279ae83.html#_CPPv4N4O3DS7MatrixdE" title="O3DS::Matrixd"><span class="n"><span class="pre">Matrixd</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">asMatrix</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrix8asMatrixEv" title="Permalink to this definition"></a><br /></dt>
+<dt class="sig sig-object cpp" id="_CPPv4NK4O3DS15TransformMatrix8asMatrixEv">
+<span id="_CPPv3NK4O3DS15TransformMatrix8asMatrixEv"></span><span id="_CPPv2NK4O3DS15TransformMatrix8asMatrixEv"></span><span id="O3DS::TransformMatrix::asMatrixC"></span><span class="target" id="classO3DS_1_1TransformMatrix_1adf55455ea59af48fe677dd76751171aa"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><a class="reference internal" href="typedef_math_8h_1aa3aadc5417f9abbff6fa3b01817ae795.html#_CPPv4N4O3DS6MatrixE" title="O3DS::Matrix"><span class="n"><span class="pre">Matrix</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">asMatrix</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4NK4O3DS15TransformMatrix8asMatrixEv" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 <dl class="cpp function">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS15TransformMatrix13transformTypeEv">
-<span id="_CPPv3N4O3DS15TransformMatrix13transformTypeEv"></span><span id="_CPPv2N4O3DS15TransformMatrix13transformTypeEv"></span><span id="O3DS::TransformMatrix::transformType"></span><span class="target" id="classO3DS_1_1TransformMatrix_1a2e194e3d35b5fc5116a892903e5edd69"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="k"><span class="pre">enum</span></span><span class="w"> </span><a class="reference internal" href="enum_transform__component_8h_1a9a53d2736864994af7555aab266d0060.html#_CPPv4N4O3DS13ComponentTypeE" title="O3DS::ComponentType"><span class="n"><span class="pre">ComponentType</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">transformType</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrix13transformTypeEv" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS15TransformMatrix13transformTypeEv"></span><span id="_CPPv2N4O3DS15TransformMatrix13transformTypeEv"></span><span id="O3DS::TransformMatrix::transformType"></span><span class="target" id="classO3DS_1_1TransformMatrix_1a2e194e3d35b5fc5116a892903e5edd69"></span><span class="k"><span class="pre">inline</span></span><span class="w"> </span><span class="k"><span class="pre">virtual</span></span><span class="w"> </span><span class="k"><span class="pre">enum</span></span><span class="w"> </span><a class="reference internal" href="enum_transform__component_8h_1a9a53d2736864994af7555aab266d0060.html#_CPPv4N4O3DS13ComponentTypeE" title="O3DS::ComponentType"><span class="n"><span class="pre">ComponentType</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">transformType</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><span class="w"> </span><span class="k"><span class="pre">override</span></span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrix13transformTypeEv" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 </div>
@@ -194,7 +212,7 @@
 <p class="breathe-sectiondef-title rubric" id="breathe-section-title-public-members">Public Members</p>
 <dl class="cpp var">
 <dt class="sig sig-object cpp" id="_CPPv4N4O3DS15TransformMatrix5valueE">
-<span id="_CPPv3N4O3DS15TransformMatrix5valueE"></span><span id="_CPPv2N4O3DS15TransformMatrix5valueE"></span><span id="O3DS::TransformMatrix::value__Matrixd"></span><span class="target" id="classO3DS_1_1TransformMatrix_1a4898beb5f60850a34e6b70257069513f"></span><a class="reference internal" href="typedef_math_8h_1a7fdcc877193964119aad97e11279ae83.html#_CPPv4N4O3DS7MatrixdE" title="O3DS::Matrixd"><span class="n"><span class="pre">Matrixd</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">value</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrix5valueE" title="Permalink to this definition"></a><br /></dt>
+<span id="_CPPv3N4O3DS15TransformMatrix5valueE"></span><span id="_CPPv2N4O3DS15TransformMatrix5valueE"></span><span id="O3DS::TransformMatrix::value__Matrix"></span><span class="target" id="classO3DS_1_1TransformMatrix_1aa7ebcf96ae327bdd9f6d16d8e003aebc"></span><a class="reference internal" href="typedef_math_8h_1aa3aadc5417f9abbff6fa3b01817ae795.html#_CPPv4N4O3DS6MatrixE" title="O3DS::Matrix"><span class="n"><span class="pre">Matrix</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">value</span></span></span><a class="headerlink" href="#_CPPv4N4O3DS15TransformMatrix5valueE" title="Link to this definition"></a><br /></dt>
 <dd></dd></dl>
 
 </div>

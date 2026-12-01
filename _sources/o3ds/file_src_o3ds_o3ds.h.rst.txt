@@ -30,39 +30,3 @@ Definition (``src/o3ds/o3ds.h``)
 
 
 
-
-Namespaces
-----------
-
-
-- :ref:`namespace_O3DS`
-
-
-Functions
----------
-
-
-- :ref:`exhale_function_o3ds_8h_1ae98defb1ab2bc90e4668af35fa783a6e`
-
-
-Defines
--------
-
-
-- :ref:`exhale_define_o3ds_8h_1a2a72d77aa7ad240b27d41af393dc888a`
-
-- :ref:`exhale_define_o3ds_8h_1ab608e0d4d822391b370bb994e4f2871b`
-
-- :ref:`exhale_define_o3ds_8h_1a5d659fbf3a9cfae9bfd03767e4be2197`
-
-
-Variables
----------
-
-
-- :ref:`exhale_variable_o3ds_8h_1a5f302fa9f793a52bc835393ca7f7a731`
-
-- :ref:`exhale_variable_o3ds_8h_1a68a7a0d907130dd00eaa8bf2621731c6`
-
-- :ref:`exhale_variable_o3ds_8h_1a701c38251cf8061bd34cb28c03e00733`
-

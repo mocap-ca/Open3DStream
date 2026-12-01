@@ -1,0 +1,14 @@
+.. _exhale_function_math_8h_1ab3dfc6f552c5a0009e5267ad5e2c252c:
+
+Function O3DS::toQuaternion
+===========================
+
+- Defined in :ref:`file_src_o3ds_math.h`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: O3DS::toQuaternion(const Matrix&)
+   :project: o3ds

@@ -13,7 +13,7 @@ Program Listing for File model.h
    /*
    Open 3D Stream
    
-   Copyright 2020 Alastair Macleod
+   Copyright 2026 Alastair Macleod
    
    Permission is hereby granted, free of charge, to any person obtaining a copy of
    this software and associated documentation files (the "Software"), to deal in
@@ -38,44 +38,104 @@ Program Listing for File model.h
    #define OPEN3D_STREAM_MODEL_H
    
    #include <vector>
+   #include <deque>
    #include <string>
+   #include <unordered_set>
+   #include <cstdint>
    
-   #include "math.h"
    #include "context.h"
    #include "transform_component.h"
-   #include "schema_generated.h"
-   
+   #include "o3ds_generated.h"
+   #include "math.h"
    
    namespace O3DS
    {
    
+       struct TimeEnvelope
+       {
+           std::uint8_t  version = 0;
+   
+           std::uint8_t  clockDomain   = 0;
+           std::uint16_t clockInstance = 0;
+           std::uint64_t ns            = 0;
+   
+           std::uint8_t  quality = 2;
+   
+           std::uint8_t  source        = 0;
+           std::uint8_t  restampReason = 0;
+   
+           bool          hasDeviceTime  = false;
+           std::uint16_t deviceInstance = 0;
+           std::uint64_t deviceNs       = 0;
+   
+           bool          hasTimecode      = false;
+           std::uint8_t  timecodeKind     = 0;
+           std::uint16_t timecodeInstance = 0;
+           std::uint64_t timecodeNs       = 0;
+   
+           bool          hasSmpte  = false;
+           std::uint8_t  hours     = 0;
+           std::uint8_t  minutes   = 0;
+           std::uint8_t  seconds   = 0;
+           std::uint16_t frames    = 0;
+           std::uint16_t subframe  = 0;
+           std::uint16_t subframes = 0;
+           std::uint8_t  rateCode  = 0;
+           bool          dropFrame = false;
+           std::int32_t  rateNum   = 0;
+           std::int32_t  rateDen   = 0;
+   
+           bool valid() const { return version != 0; }
+       };
    
        class Transform
        {
        public:
-           Transform(std::string& name, int parentId, void *ref = nullptr);
+   
+           EIGEN_MAKE_ALIGNED_OPERATOR_NEW
+   
+           Transform(const std::string& name, int parentId, void *ref = nullptr);
+           
+           Transform(const Transform&);
    
            Transform(int parentId);
    
            Transform();
    
-           virtual ~Transform();
+           virtual ~Transform() = default;
+           
+           flatbuffers::Offset<O3DS::Data::Transform> serialize(flatbuffers::FlatBufferBuilder& builder);
    
-           virtual void update() {}
+           void parse(const O3DS::Data::Transform* data);
+   
+           virtual void update();
+   
            virtual std::string info() { return std::string(); }
    
+           bool allFinite();
+   
+           void setOrderTRS();
+   
+           bool operator == (const Transform &other) const;
+   
            TransformTranslation translation;
+   
            TransformRotation    rotation;
+   
            TransformScale       scale;
    
-           Matrixd       mMatrix;
-           Matrixd       mWorldMatrix;
-           bool          bWorldMatrix;
+           Matrix      mMatrix;
    
-           std::vector<TransformMatrix> matrices;
-           std::vector<enum ComponentType> transformOrder;
+           Matrix      mWorldMatrix;
+   
+           bool        bWorldMatrix;
+   
+           std::vector<TransformMatrix> mMatrices;
+   
+           std::vector<enum ComponentType> mTransformOrder;
    
            std::string mName;
+   
            int mParentId;
    
            void *mReference;
@@ -84,174 +144,338 @@ Program Listing for File model.h
    
        class TransformBuilder
        {
+           public:
+           virtual std::unique_ptr<Transform> build() = 0;
+       };
+   
+       class RigidbodyBuilder : public TransformBuilder
+       {
+       };
+   
+       class JointBuilder : public TransformBuilder
+       {
+       };
+   
+       class CameraBuilder : public TransformBuilder
+       {
        public:
-           virtual Transform* build(std::string name, int parentId) = 0;
+       };
+   
+       struct BuilderSet {
+           JointBuilder* joint = nullptr;
+           RigidbodyBuilder* rigidbody = nullptr;
+           CameraBuilder* camera = nullptr;
        };
    
    
        class TransformList
        {
        private:
-           TransformList(const TransformList &other)
-           {}
+           TransformList(const TransformList&) = delete;
+           TransformList& operator=(const TransformList&) = delete;
+           TransformList(TransformList&&) = delete;
+           TransformList& operator=(TransformList&&) = delete;
    
        public:
            TransformList() {}
    
-           virtual ~TransformList()
-           {
-               for (auto i : mItems)
-                   delete i;
-           }
+           ~TransformList();
    
-           size_t size() { return mItems.size(); }
+           size_t size() const;
    
-           void clear()
-           {
-               for (auto i : mItems)
-                   delete i;
-               mItems.clear();
-           }
+           void clear();
    
-           void update()
-           {
-               for (auto i : mItems)
-                   i->update();
-           }
+           void update();
    
-           std::vector <Transform*>::iterator begin() { return mItems.begin(); }
-           std::vector <Transform*>::iterator end()   { return mItems.end(); }
-           Transform *operator[](size_t id)           { return mItems[id]; }
+           struct iterator {
+               using inner_it = std::deque<std::unique_ptr<Transform>>::iterator;
+               inner_it it;
    
-           std::vector<Transform*> mItems;
+               Transform* operator*() const { return it->get(); }
+               iterator& operator++() { ++it; return *this; }
+               bool operator!=(const iterator& other) const { return it != other.it; }
+           };
    
-           Transform* find(const std::string &name)
-           {
-               for (auto i = 0; i < mItems.size(); i++)
-               {
-                   if (mItems[i]->mName == name)
-                       return mItems[i];
-               }
-               return nullptr;
-           }
+           iterator begin();
+   
+           iterator end();
+   
+           Transform* at(size_t id);
+   
+           Transform* operator[](size_t id);
+   
+           Transform* find(const std::string& name);
+   
+           bool operator ==(const TransformList& other) const;
+   
+           std::deque<std::unique_ptr<Transform>> mItems;
        };
    
    
        class Subject
        {
        public:
-           Subject(void *info = nullptr) : mReference(info) {}
+           Subject(void* ref = nullptr);
    
-           Subject(std::string name, void *info = nullptr)
-               : mName(name)
-               , mReference(info) 
-           {}
+           Subject(const std::string& name, const std::string& uuid, void* ref = nullptr);
+   
+           virtual ~Subject() = default;
+   
+           void parse(const O3DS::Data::SubjectData* data, TransformBuilder* builder);
+   
+           void parseUpdate(const O3DS::Data::SubjectUpdate* inUpdate);
+   
+           flatbuffers::Offset<O3DS::Data::SubjectData> serialize(flatbuffers::FlatBufferBuilder& builder);
+   
+           flatbuffers::Offset<O3DS::Data::SubjectUpdate> serializeUpdate(flatbuffers::FlatBufferBuilder& builder, size_t& count, double deltaThreshold);
+   
+           void setOrderTRS();
    
            std::string   mName;
-           std::vector<std::string> mJoints;
+   
+           std::string   mUuid;
    
            TransformList mTransforms;
+   
            void*         mReference;
-           Context       mContext;
    
-           Transform* addTransform(std::string &name, int parentId, TransformBuilder *builder = nullptr)
-           {
-               Transform *ret;
-               if (builder) ret = builder->build(name, parentId);
-               else         ret = new Transform(name, parentId);
-               mTransforms.mItems.push_back(ret);
-               return ret;
-           }
+           std::string   mError;
    
-           void addTransform(Transform* item)
-           {
-               mTransforms.mItems.push_back(item);
-           }
+           bool allFinite();
    
-           void clear()
-           {
-               mTransforms.clear();
-           }
+           Transform* addTransform(TransformBuilder* builder = nullptr);
    
-           void update()
-           {
-               mTransforms.update();
-           }
+           Transform* addTransform(const std::string& name, int parentId, TransformBuilder* builder = nullptr);
+   
+           void addTransform(std::unique_ptr<Transform> item);
+   
+           void clearAll();
+   
+           void clearTransforms();
+   
+           void update();
            
-           size_t size()
-           {
-               return mTransforms.mItems.size();
-           }
+           size_t size();
    
-           void CalcMatrices();
+           bool calcMatrices(O3DS::ConversionContext *conv);
    
+           bool mEnabled;
+   
+           std::vector<std::string> mCurveNames;
+           std::vector<float>       mCurveValues;
+   
+           flatbuffers::Offset<O3DS::Data::Curves> serializeCurves(flatbuffers::FlatBufferBuilder& builder);
+   
+           flatbuffers::Offset<O3DS::Data::CurvesUpdate> serializeCurvesUpdate(flatbuffers::FlatBufferBuilder& builder, size_t& count);
+   
+           bool hasCurves() const { return !mCurveNames.empty() && mCurveValues.size() == mCurveNames.size(); }
        };
+   
+   
+   
+       class RigidbodySubject : public Subject
+       {
+       public:
+   
+           RigidbodySubject(void* ref = nullptr);
+   
+           RigidbodySubject(const std::string& name, const std::string& uuid, void* ref = nullptr);
+   
+           void parse(const O3DS::Data::Rigidbody* data, RigidbodyBuilder* builder = nullptr);
+   
+           void parseUpdate(const O3DS::Data::RigidbodyUpdate* inUpdate);
+   
+           flatbuffers::Offset<O3DS::Data::Rigidbody> serialize(flatbuffers::FlatBufferBuilder& builder);
+   
+           flatbuffers::Offset<O3DS::Data::RigidbodyUpdate> serializeUpdate(flatbuffers::FlatBufferBuilder& builder, size_t& count, double deltaThreshold);
+       };
+   
+   
+   
+       class PerformerSubject : public Subject
+       {
+       public:
+   
+           PerformerSubject(void* ref = nullptr);
+   
+           PerformerSubject(const std::string& name, const std::string& uuid, void* ref = nullptr);
+   
+           void parse(const O3DS::Data::Performer* data, JointBuilder* builder = nullptr);
+   
+           void parseUpdate(const O3DS::Data::PerformerUpdate* inUpdate);
+   
+           flatbuffers::Offset<O3DS::Data::Performer> serialize(flatbuffers::FlatBufferBuilder& builder);
+   
+           flatbuffers::Offset<O3DS::Data::PerformerUpdate> serializeUpdate(flatbuffers::FlatBufferBuilder& builder, size_t& count, double deltaThreshold);
+   
+           std::vector<std::string> mJoints;
+       };
+   
+   
+   
+       class CameraSubject : public Subject
+       {
+       public:
+   
+           EIGEN_MAKE_ALIGNED_OPERATOR_NEW
+   
+           CameraSubject(void* ref = nullptr);
+   
+           CameraSubject(const std::string& name, const std::string& uuid, void* ref = nullptr);
+   
+           flatbuffers::Offset<O3DS::Data::Camera> serialize(flatbuffers::FlatBufferBuilder& builder);
+   
+           void parse(const O3DS::Data::Camera* data, CameraBuilder* camera = nullptr);
+   
+           void parseUpdate(const O3DS::Data::CameraUpdate*);
+   
+           flatbuffers::Offset<O3DS::Data::CameraUpdate> serializeUpdate(flatbuffers::FlatBufferBuilder& builder, size_t& count, double deltaThreshold);
+   
+           float filmBackWidth;
+   
+           float filmBackHeight;
+   
+           float focalLength;
+   
+           float aspect;
+   
+           float focusDistance;
+   
+           float aperture;
+   
+       private:
+           float sentFocalLength;
+           float sentFocusDistance;
+           float sentAperture;
+       };
+   
+   
+   
+       class CurveSubject : public Subject
+       {
+       public:
+           CurveSubject(void* ref = nullptr) : Subject(ref) {}
+           CurveSubject(const std::string& name, const std::string& uuid, void* ref = nullptr)
+               : Subject(name, uuid, ref) {}
+       };
+   
+   
    
        class SubjectList
        {
        public:
    
-           SubjectList()
-           {}
+           SubjectList();
    
-           SubjectList(const SubjectList &other)
-           {}
+           SubjectList(const SubjectList& other) = delete;
    
-           virtual ~SubjectList()
+           virtual ~SubjectList();
+   
+           bool allFinite();
+   
+           template<typename T>
+           T* findOrAddSubject(const std::string& uuid)
            {
-               for (auto i : mItems)
-               {
-                   delete i;
-               }
+               T* subject = findSubjectByUuid<T>(uuid);
+               if (subject) { return subject; }
+               auto s = std::make_unique<T>();
+               s->mUuid = uuid;
+               T* sptr = s.get();
+               mItems.push_back(std::move(s));
+               return sptr;
            }
    
-           Subject* addSubject(std::string name, void* ref=nullptr)
+           template<typename T>
+           T* findSubjectByName(const std::string& name)
            {
-               auto s = new Subject(name, ref);
-               mItems.push_back(s);
-               return s;
-           }
-   
-           Subject* findSubject(const std::string &name)
-           {
-               for (auto i : mItems)
+               for (auto& i : mItems)
                {
-                   if (i->mName == name)
-                       return i;
+                   if (i->mName == name) {
+                       return dynamic_cast<T*>(i.get());
+                   }
                }
                return nullptr;
            }
    
-           void update()
+           template<typename T>
+           T* findSubjectByUuid(const std::string& uuid)
            {
-               for (auto i : mItems)
-               {
-                   i->update();
+               for (auto& i : mItems) {
+                   if (i->mUuid == uuid) {
+                       return dynamic_cast<T*>(i.get());
+                   }
                }
+               return nullptr;
            }
    
-           std::vector<Subject*> mItems;
+           void update();
+   
+           bool calcMatrices();
+   
+           std::deque<std::unique_ptr<Subject>> mItems;
+   
+           struct iterator {
+               using inner_it = std::deque<std::unique_ptr<Subject>>::iterator;
+               inner_it it;
+   
+               Subject* operator*() const { return it->get(); }
+               iterator& operator++() { ++it; return *this; }
+               bool operator!=(const iterator& other) const { return it != other.it; }
+           };
+   
+           iterator begin() { return { mItems.begin() }; }
+           
+           iterator end() { return { mItems.end() }; }
    
            size_t size() { return mItems.size(); }
-           std::vector <Subject*>::iterator begin() { return mItems.begin(); }
-           std::vector <Subject*>::iterator end() { return mItems.end(); }
-           Subject* operator [] (int ref) { return mItems.operator[](ref); }
+   
+           size_t activeCount() const;
+   
+           Subject* operator [] (int i) { return mItems[i].get(); }
    
            double mTime;
    
+           std::string mTimecode;
    
-           int Serialize(std::vector<char> &outbuf, double timestamp=0.0);
+           TimeEnvelope mTimeEnvelope;
    
-           int SerializeUpdate(std::vector<char>& outbuf, double timestamp = 0.0);
+           double mDeltaThreshold;
    
-           void Parse(const char *data, size_t len, TransformBuilder* = nullptr);
+           std::string mError;
    
-           void ParseSubject(const O3DS::Data::Subject*, TransformBuilder* = nullptr);
+           std::unordered_set<std::string> mPacketUuids;
    
-           void ParseUpdate(const O3DS::Data::SubjectUpdate*, TransformBuilder* = nullptr);
+           struct RosterEntry
+           {
+               std::string uuid;
+               std::string name;
+           };
+   
+           std::uint8_t             mRosterVersion = 0;
+           std::string              mRosterSender;
+           std::vector<RosterEntry> mRoster;
+   
+           [[nodiscard]] bool serializeRoster(std::vector<char>& outbuf, const std::string& senderId);
+   
+           [[nodiscard]] bool serialize(std::vector<char> &outbuf, double timestamp=0.0, const std::string& timcode = std::string());
+   
+           [[nodiscard]] bool serializeUpdate(std::vector<char>& outbuf, size_t& count, double timestamp=0.0, const std::string& timcode = std::string());
+   
+           [[nodiscard]] bool parse(const char *data,
+               size_t len, 
+               BuilderSet* builders = nullptr,
+               bool clearInactive = false);
+   
+           void setDeltaThreshold(double newThreshold) { mDeltaThreshold = newThreshold; }
+   
+           Context       mContext;
+   
+           std::unique_ptr<ConversionContext> conversion;
    
    
        };
+   
+       void finalize(flatbuffers::FlatBufferBuilder& builder, std::vector<char>& outbuf, std::uint32_t flags);
    
    
    } // O3DS

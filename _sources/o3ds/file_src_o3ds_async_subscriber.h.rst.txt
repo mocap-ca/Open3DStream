@@ -30,6 +30,8 @@ Includes
 --------
 
 
+- ``atomic``
+
 - ``nng/nng.h``
 
 - ``nng/protocol/pubsub0/sub.h``

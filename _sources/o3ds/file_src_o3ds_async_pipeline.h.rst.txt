@@ -32,7 +32,9 @@ Includes
 
 - ``nng/nng.h``
 
-- ``nng/protocol/pair1/pair.h``
+- ``nng/protocol/pipeline0/pull.h``
+
+- ``nng/protocol/pipeline0/push.h``
 
 - ``nng_connector.h`` (:ref:`file_src_o3ds_nng_connector.h`)
 
@@ -60,9 +62,9 @@ Classes
 -------
 
 
-- :ref:`exhale_class_classO3DS_1_1AsyncClient`
-
 - :ref:`exhale_class_classO3DS_1_1AsyncPipeline`
 
-- :ref:`exhale_class_classO3DS_1_1AsyncServer`
+- :ref:`exhale_class_classO3DS_1_1AsyncPipelinePull`
+
+- :ref:`exhale_class_classO3DS_1_1AsyncPipelinePush`
 

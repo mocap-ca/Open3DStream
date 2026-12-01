@@ -1,0 +1,17 @@
+.. _exhale_class_classUdpMapper:
+
+Class UdpMapper
+===============
+
+- Defined in :ref:`file_src_o3ds_udp_fragment.h`
+
+
+Class Documentation
+-------------------
+
+
+.. doxygenclass:: UdpMapper
+   :project: o3ds
+   :members:
+   :protected-members:
+   :undoc-members:

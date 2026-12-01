@@ -1,0 +1,14 @@
+.. _exhale_function_binary__stream_8h_1a56e8038b5518020dc5afe8ba7a1a658f:
+
+Function O3DS::swap(float)
+==========================
+
+- Defined in :ref:`file_src_o3ds_binary_stream.h`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: O3DS::swap(float)
+   :project: o3ds

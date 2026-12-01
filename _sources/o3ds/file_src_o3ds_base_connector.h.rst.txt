@@ -44,11 +44,9 @@ Included By
 -----------
 
 
-- :ref:`file_src_o3ds_nng_connector.h`
-
 - :ref:`file_src_o3ds_base_connector.cpp`
 
-- :ref:`file_src_o3ds_websocket.h`
+- :ref:`file_src_o3ds_nng_connector.h`
 
 
 

@@ -1,0 +1,14 @@
+.. _exhale_function_math_8h_1a035091d4d6f308294a59a060d9c00b37:
+
+Function O3DS::translate(double, double, double)
+================================================
+
+- Defined in :ref:`file_src_o3ds_math.h`
+
+
+Function Documentation
+----------------------
+
+
+.. doxygenfunction:: O3DS::translate(double, double, double)
+   :project: o3ds

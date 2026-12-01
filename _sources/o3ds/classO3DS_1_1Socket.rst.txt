@@ -1,0 +1,27 @@
+.. _exhale_class_classO3DS_1_1Socket:
+
+Class Socket
+============
+
+- Defined in :ref:`file_src_o3ds_socket_util.h`
+
+
+Inheritance Relationships
+-------------------------
+
+Derived Types
+*************
+
+- ``public O3DS::TcpSocket`` (:ref:`exhale_class_classO3DS_1_1TcpSocket`)
+- ``public O3DS::UdpSocket`` (:ref:`exhale_class_classO3DS_1_1UdpSocket`)
+
+
+Class Documentation
+-------------------
+
+
+.. doxygenclass:: O3DS::Socket
+   :project: o3ds
+   :members:
+   :protected-members:
+   :undoc-members:
