@@ -479,6 +479,15 @@ namespace O3DS
 
 		//! Aperture in f-stops
 		float aperture;
+
+	private:
+		//! The lens as last written by serializeUpdate. A lens change counts
+		//! as a change in the update, so a camera whose lens moves while its
+		//! transform does not (a VCam zooming on a tripod) is not suppressed
+		//! as an empty update. NaN until the first one is written.
+		float sentFocalLength;
+		float sentFocusDistance;
+		float sentAperture;
 	};
 
 

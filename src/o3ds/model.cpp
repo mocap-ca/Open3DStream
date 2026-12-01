@@ -25,6 +25,7 @@ SOFTWARE.
 #include "model.h"
 #include "getTime.h"
 #include "CRC.h"
+#include <limits>
 #include <algorithm>
 #include <iterator>
 #include <sstream>
@@ -936,6 +937,9 @@ namespace O3DS
 		, aspect(0.f)
 		, focusDistance(0.f)
 		, aperture(0.f)
+		, sentFocalLength(std::numeric_limits<float>::quiet_NaN())
+		, sentFocusDistance(std::numeric_limits<float>::quiet_NaN())
+		, sentAperture(std::numeric_limits<float>::quiet_NaN())
 	{}
 
 	CameraSubject::CameraSubject(const std::string& name, const std::string& uuid, void* ref)
@@ -946,6 +950,9 @@ namespace O3DS
 		, aspect(0.f)
 		, focusDistance(0.f)
 		, aperture(0.f)
+		, sentFocalLength(std::numeric_limits<float>::quiet_NaN())
+		, sentFocusDistance(std::numeric_limits<float>::quiet_NaN())
+		, sentAperture(std::numeric_limits<float>::quiet_NaN())
 	{}
 
 	void CameraSubject::parse(const O3DS::Data::Camera* inCamera, CameraBuilder* builder)
@@ -976,6 +983,17 @@ namespace O3DS
 		double deltaThreshold)
 	{
 		auto updateData = Subject::serializeUpdate(builder, count, deltaThreshold);
+		// The lens always rides in the update; a change in it counts, so an
+		// update whose only news is the lens is not an "empty" one that the
+		// sender drops. Any change counts (lens values are not on the
+		// transform's scale, so the transform threshold does not apply).
+		if (focalLength != sentFocalLength || focusDistance != sentFocusDistance || aperture != sentAperture)
+		{
+			sentFocalLength = focalLength;
+			sentFocusDistance = focusDistance;
+			sentAperture = aperture;
+			count++;
+		}
 		return CreateCameraUpdate(builder, updateData, focalLength, focusDistance, aperture);
 	}
 
