@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>&lt;no title&gt; &mdash; Open3DStream  documentation</title>
+  <title>Plugins &mdash; Open3DStream  documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
@@ -22,7 +22,9 @@
       <script src="_static/collapsible-lists/js/apply-collapsible-lists.js?v=660e4f45"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
-    <link rel="search" title="Search" href="search.html" /> 
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Connector Classes" href="connectors.html" />
+    <link rel="prev" title="Downloads" href="downloads.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -45,9 +47,16 @@
 </div>
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
-<ul>
+<ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="background.html">Background</a></li>
+<li class="toctree-l1"><a class="reference internal" href="gettingstarted.html">Getting Started</a></li>
 <li class="toctree-l1"><a class="reference internal" href="downloads.html">Downloads</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Plugins</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#unreal-engine">Unreal Engine</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#motionbuilder">MotionBuilder</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#maya">Maya</a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="connectors.html">Connector Classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="model.html">Model</a></li>
 <li class="toctree-l1"><a class="reference internal" href="utilities.html">Utilities</a></li>
@@ -69,7 +78,7 @@
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
       <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
-      <li class="breadcrumb-item active">&lt;no title&gt;</li>
+      <li class="breadcrumb-item active">Plugins</li>
       <li class="wy-breadcrumbs-aside">
             <a href="_sources/plugins.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -79,16 +88,38 @@
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
            <div itemprop="articleBody">
              
-  
+  <section id="plugins">
+<h1>Plugins<a class="headerlink" href="#plugins" title="Link to this heading"></a></h1>
+<section id="unreal-engine">
+<h2>Unreal Engine<a class="headerlink" href="#unreal-engine" title="Link to this heading"></a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">plugins/unreal</span></code> is a Live Link source plugin, provided as source. It is being
+brought up to date for Unreal Engine 5.3 and later.</p>
+</section>
+<section id="motionbuilder">
+<h2>MotionBuilder<a class="headerlink" href="#motionbuilder" title="Link to this heading"></a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">plugins/mobu</span></code> is a device plugin that streams MotionBuilder data. It is built
+for each installed MotionBuilder version found (set <code class="docutils literal notranslate"><span class="pre">O3DS_BUILD_MOBU=OFF</span></code> to
+skip). Versions from 2024 onwards use the <code class="docutils literal notranslate"><span class="pre">ORSDK&lt;version&gt;</span></code> product define.</p>
+</section>
+<section id="maya">
+<h2>Maya<a class="headerlink" href="#maya" title="Link to this heading"></a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">plugins/maya</span></code> is not maintained and is off by default
+(<code class="docutils literal notranslate"><span class="pre">O3DS_BUILD_MAYA</span></code>).</p>
+</section>
+</section>
+
 
            </div>
           </div>
-          <footer>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="downloads.html" class="btn btn-neutral float-left" title="Downloads" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="connectors.html" class="btn btn-neutral float-right" title="Connector Classes" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
 
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2022, Alastair Macleod.</p>
+    <p>&#169; Copyright 2022-2026, Alastair Macleod.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a

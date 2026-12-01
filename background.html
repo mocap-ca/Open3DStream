@@ -23,7 +23,7 @@
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="Downloads" href="downloads.html" />
+    <link rel="next" title="Getting Started" href="gettingstarted.html" />
     <link rel="prev" title="Open 3D Stream" href="index.html" /> 
 </head>
 
@@ -49,7 +49,9 @@
               <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
 <ul class="current">
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Background</a></li>
+<li class="toctree-l1"><a class="reference internal" href="gettingstarted.html">Getting Started</a></li>
 <li class="toctree-l1"><a class="reference internal" href="downloads.html">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugins.html">Plugins</a></li>
 <li class="toctree-l1"><a class="reference internal" href="connectors.html">Connector Classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="model.html">Model</a></li>
 <li class="toctree-l1"><a class="reference internal" href="utilities.html">Utilities</a></li>
@@ -86,7 +88,7 @@
 <p>This project creates a simple and unified way to allow devices and
 software applications to easily exchange 3d realtime animation data.  Communication
 classes are provided to simplify the setup of network connections and math routines
-are provided to convert data between representations (euler/quaternion, z-up/y-up)</p>
+are provided to convert data between coordinate spaces and units (z-up/y-up, cm/m)</p>
 <p>While theoretically any time sampled or event data that is taken from the real world
 and needs to be transmitted is considered, the focus of this project is on data
 captured by mobile devices (AR Kit, Accelerometer, GPS), Motion/Performance capture
@@ -102,7 +104,7 @@ and Virtual Production (Camera Intrinsic/Extrinsic)</p>
 <li><p>Define the wire protocol for real-time streaming applications</p></li>
 <li><p>A standard library may be used to achieve this rather than writing a new one</p></li>
 <li><p>Abstract the data from the context providing automatic type conversion and range checking (units, coordinate systems, euler/quaternions)</p></li>
-<li><p>Define an extensible system that so system itself doesn’t need to change in order to add new data types</p></li>
+<li><p>Define an extensible system so the system itself doesn’t need to change in order to add new data types</p></li>
 <li><p>Optimize transmission by sending the schemas or hierarchy separate from the data. This can be sent once at the start, at an interval, on request, or whenever a change is made</p></li>
 <li><p>The per frame message can contain data that alerts the endpoints that the structure has changed (for instance)</p></li>
 <li><p>Send real-time data as a buffer of plain data that can be correlated to the template/schema on the receiving end.</p></li>
@@ -118,7 +120,7 @@ and Virtual Production (Camera Intrinsic/Extrinsic)</p>
 <li><p>Lightweight - bare minimum of dependencies for building</p></li>
 <li><p>Easy to implement and use</p></li>
 <li><p>Platform and transport agnostic</p></li>
-<li><p>Transport options include zeromq and nng</p></li>
+<li><p>Transport is provided by nng (pub/sub, pair, pipeline, request/reply) over TCP, IPC or TLS</p></li>
 <li><p>Transport binary messages</p></li>
 <li><p>Allow encryption of binary messages</p></li>
 <li><p>Define a set of network transports used to send a block of data</p></li>
@@ -137,13 +139,13 @@ and Virtual Production (Camera Intrinsic/Extrinsic)</p>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
         <a href="index.html" class="btn btn-neutral float-left" title="Open 3D Stream" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="downloads.html" class="btn btn-neutral float-right" title="Downloads" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="gettingstarted.html" class="btn btn-neutral float-right" title="Getting Started" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2022, Alastair Macleod.</p>
+    <p>&#169; Copyright 2022-2026, Alastair Macleod.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a

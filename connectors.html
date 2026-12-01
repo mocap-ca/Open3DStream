@@ -24,7 +24,7 @@
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
     <link rel="next" title="Model" href="model.html" />
-    <link rel="prev" title="Downloads" href="downloads.html" /> 
+    <link rel="prev" title="Plugins" href="plugins.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -49,7 +49,9 @@
               <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="background.html">Background</a></li>
+<li class="toctree-l1"><a class="reference internal" href="gettingstarted.html">Getting Started</a></li>
 <li class="toctree-l1"><a class="reference internal" href="downloads.html">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugins.html">Plugins</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Connector Classes</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="#base">Base</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#async">Async</a></li>
@@ -88,15 +90,18 @@
              
   <section id="connector-classes">
 <h1>Connector Classes<a class="headerlink" href="#connector-classes" title="Link to this heading"></a></h1>
-<p>The connector classes provide message communication using nng.</p>
-<p>Most of the nng patterns have been wrapped in a class structure
-with a common interface to allow easy swapping out of network methods.</p>
+<p>The connector classes provide message communication using nng, over TCP, IPC
+or TLS.</p>
+<p>Most of the nng patterns are wrapped in a class structure with a common
+interface (<code class="docutils literal notranslate"><span class="pre">start</span></code>, <code class="docutils literal notranslate"><span class="pre">write</span></code>, <code class="docutils literal notranslate"><span class="pre">read</span></code>) to allow easy swapping of network
+methods.</p>
 <section id="base">
 <h2>Base<a class="headerlink" href="#base" title="Link to this heading"></a></h2>
 <ul class="simple">
 <li><p><a class="reference internal" href="o3ds/classO3DS_1_1Connector.html#exhale-class-classo3ds-1-1connector"><span class="std std-ref">Class Connector</span></a></p></li>
-<li><p><span class="xref std std-ref">exhale_class_classO3DS_1_1BlockingConnector</span></p></li>
+<li><p><a class="reference internal" href="o3ds/classO3DS_1_1BlockingNngConnector.html#exhale-class-classo3ds-1-1blockingnngconnector"><span class="std std-ref">Class BlockingNngConnector</span></a></p></li>
 <li><p><a class="reference internal" href="o3ds/classO3DS_1_1AsyncConnector.html#exhale-class-classo3ds-1-1asyncconnector"><span class="std std-ref">Class AsyncConnector</span></a></p></li>
+<li><p><a class="reference internal" href="o3ds/classO3DS_1_1AsyncNngConnector.html#exhale-class-classo3ds-1-1asyncnngconnector"><span class="std std-ref">Class AsyncNngConnector</span></a></p></li>
 </ul>
 </section>
 <section id="async">
@@ -108,6 +113,8 @@ with a common interface to allow easy swapping out of network methods.</p>
 <li><p><a class="reference internal" href="o3ds/classO3DS_1_1AsyncReply.html#exhale-class-classo3ds-1-1asyncreply"><span class="std std-ref">Class AsyncReply</span></a></p></li>
 <li><p><a class="reference internal" href="o3ds/classO3DS_1_1AsyncPublisher.html#exhale-class-classo3ds-1-1asyncpublisher"><span class="std std-ref">Class AsyncPublisher</span></a></p></li>
 <li><p><a class="reference internal" href="o3ds/classO3DS_1_1AsyncPipeline.html#exhale-class-classo3ds-1-1asyncpipeline"><span class="std std-ref">Class AsyncPipeline</span></a></p></li>
+<li><p><a class="reference internal" href="o3ds/classO3DS_1_1AsyncPipelinePush.html#exhale-class-classo3ds-1-1asyncpipelinepush"><span class="std std-ref">Class AsyncPipelinePush</span></a></p></li>
+<li><p><a class="reference internal" href="o3ds/classO3DS_1_1AsyncPipelinePull.html#exhale-class-classo3ds-1-1asyncpipelinepull"><span class="std std-ref">Class AsyncPipelinePull</span></a></p></li>
 <li><p><a class="reference internal" href="o3ds/classO3DS_1_1AsyncPair.html#exhale-class-classo3ds-1-1asyncpair"><span class="std std-ref">Class AsyncPair</span></a></p></li>
 <li><p><a class="reference internal" href="o3ds/classO3DS_1_1AsyncPairClient.html#exhale-class-classo3ds-1-1asyncpairclient"><span class="std std-ref">Class AsyncPairClient</span></a></p></li>
 <li><p><a class="reference internal" href="o3ds/classO3DS_1_1AsyncPairServer.html#exhale-class-classo3ds-1-1asyncpairserver"><span class="std std-ref">Class AsyncPairServer</span></a></p></li>
@@ -116,8 +123,8 @@ with a common interface to allow easy swapping out of network methods.</p>
 <section id="blocking">
 <h2>Blocking<a class="headerlink" href="#blocking" title="Link to this heading"></a></h2>
 <ul class="simple">
-<li><p><span class="xref std std-ref">exhale_class_classO3DS_1_1Push</span></p></li>
-<li><p><span class="xref std std-ref">exhale_class_classO3DS_1_1Pull</span></p></li>
+<li><p><a class="reference internal" href="o3ds/classO3DS_1_1PipelinePush.html#exhale-class-classo3ds-1-1pipelinepush"><span class="std std-ref">Class PipelinePush</span></a></p></li>
+<li><p><a class="reference internal" href="o3ds/classO3DS_1_1PipelinePull.html#exhale-class-classo3ds-1-1pipelinepull"><span class="std std-ref">Class PipelinePull</span></a></p></li>
 <li><p><a class="reference internal" href="o3ds/classO3DS_1_1ClientPair.html#exhale-class-classo3ds-1-1clientpair"><span class="std std-ref">Class ClientPair</span></a></p></li>
 <li><p><a class="reference internal" href="o3ds/classO3DS_1_1ServerPair.html#exhale-class-classo3ds-1-1serverpair"><span class="std std-ref">Class ServerPair</span></a></p></li>
 <li><p><a class="reference internal" href="o3ds/classO3DS_1_1Publisher.html#exhale-class-classo3ds-1-1publisher"><span class="std std-ref">Class Publisher</span></a></p></li>
@@ -132,14 +139,14 @@ with a common interface to allow easy swapping out of network methods.</p>
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="downloads.html" class="btn btn-neutral float-left" title="Downloads" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="plugins.html" class="btn btn-neutral float-left" title="Plugins" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
         <a href="model.html" class="btn btn-neutral float-right" title="Model" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2022, Alastair Macleod.</p>
+    <p>&#169; Copyright 2022-2026, Alastair Macleod.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a

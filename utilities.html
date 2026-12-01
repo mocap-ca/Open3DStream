@@ -49,10 +49,13 @@
               <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="background.html">Background</a></li>
+<li class="toctree-l1"><a class="reference internal" href="gettingstarted.html">Getting Started</a></li>
 <li class="toctree-l1"><a class="reference internal" href="downloads.html">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugins.html">Plugins</a></li>
 <li class="toctree-l1"><a class="reference internal" href="connectors.html">Connector Classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="model.html">Model</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Utilities</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#_CPPv47GetTimev"><code class="docutils literal notranslate"><span class="pre">GetTime()</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="#math">Math</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#apps">Apps</a></li>
 </ul>
@@ -87,12 +90,17 @@
              
   <section id="utilities">
 <h1>Utilities<a class="headerlink" href="#utilities" title="Link to this heading"></a></h1>
-<ul class="simple">
-<li><p><a class="reference internal" href="o3ds/function_getTime_8cpp_1a0e47c74b5a3e6246b9936d96ff4c66b1.html#exhale-function-gettime-8cpp-1a0e47c74b5a3e6246b9936d96ff4c66b1"><span class="std std-ref">Function GetTime()</span></a></p></li>
-</ul>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv47GetTimev">
+<span id="_CPPv37GetTimev"></span><span id="_CPPv27GetTimev"></span><span id="GetTime"></span><span class="target" id="getTime_8h_1a0e47c74b5a3e6246b9936d96ff4c66b1"></span><span class="kt"><span class="pre">double</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">GetTime</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><br /></dt>
+<dd><p>function GetTime getTime.h o3ds/getTime.h</p>
+<p>Returns the current time, in seconds </p>
+</dd></dl>
+
 <section id="math">
 <h2>Math<a class="headerlink" href="#math" title="Link to this heading"></a></h2>
 <ul class="simple">
+<li><p><span class="xref std std-ref">exhale_class_classO3DS_1_1Vector3</span></p></li>
 <li><p><span class="xref std std-ref">exhale_class_classO3DS_1_1Vector4</span></p></li>
 <li><p><span class="xref std std-ref">exhale_class_classO3DS_1_1Matrix</span></p></li>
 </ul>
@@ -100,13 +108,19 @@
 <section id="apps">
 <h2>Apps<a class="headerlink" href="#apps" title="Link to this heading"></a></h2>
 <p><strong>FbxStream</strong></p>
-<p>This application as a way to broadcast a fbx file playing on loop.  It
-is useful for testing connectivity.</p>
-<blockquote>
-<div><p>usage: fbxstream file.fbx protocol url</p>
-</div></blockquote>
-<p>Protocol can be pub, client or server</p>
-<p>see apps/FbxStream/main.cpp</p>
+<p>Broadcasts an FBX file playing on a loop, which is useful for testing
+connectivity. It publishes with <code class="docutils literal notranslate"><span class="pre">AsyncPublisher</span></code>. Needs the FBX SDK.</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>fbxstream file.fbx url
+</pre></div>
+</div>
+<p><strong>SubscribeTest</strong></p>
+<p>Receives packets and prints the name of each subject. Each packet is also
+written to <code class="docutils literal notranslate"><span class="pre">data.&lt;n&gt;.dat</span></code>.</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>subscribetest protocol url
+</pre></div>
+</div>
+<p>Protocol can be <code class="docutils literal notranslate"><span class="pre">sub</span></code>, <code class="docutils literal notranslate"><span class="pre">client</span></code> or <code class="docutils literal notranslate"><span class="pre">server</span></code>.</p>
+<p>See <code class="docutils literal notranslate"><span class="pre">apps/FbxStream/main.cpp</span></code> and <code class="docutils literal notranslate"><span class="pre">apps/SubscribeTest/main.cpp</span></code>.</p>
 </section>
 </section>
 
@@ -121,7 +135,7 @@ is useful for testing connectivity.</p>
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2022, Alastair Macleod.</p>
+    <p>&#169; Copyright 2022-2026, Alastair Macleod.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a

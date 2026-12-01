@@ -48,7 +48,9 @@
               <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="background.html">Background</a></li>
+<li class="toctree-l1"><a class="reference internal" href="gettingstarted.html">Getting Started</a></li>
 <li class="toctree-l1"><a class="reference internal" href="downloads.html">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugins.html">Plugins</a></li>
 <li class="toctree-l1"><a class="reference internal" href="connectors.html">Connector Classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="model.html">Model</a></li>
 <li class="toctree-l1"><a class="reference internal" href="utilities.html">Utilities</a></li>
@@ -82,14 +84,71 @@
              
   <section id="open-3d-stream">
 <h1>Open 3D Stream<a class="headerlink" href="#open-3d-stream" title="Link to this heading"></a></h1>
-<p>Alastair Macleod, 2022</p>
+<p>Alastair Macleod, 2022-2026</p>
 <p>Open3DStream provides a simple and unified way to stream realtime
-animation for 3d content between devices, applications and locations.</p>
+animation (skeletons, rigid bodies and cameras) between devices, applications
+and locations. Data is sent unmodified and annotated with its axes, units and
+time; a receiver can ask for it converted into its own coordinate space.</p>
+<section id="why-it-exists">
+<h2>Why it exists<a class="headerlink" href="#why-it-exists" title="Link to this heading"></a></h2>
+<p>Every 3D application has its own idea of what a position means. MotionBuilder
+is right-handed with X right, Y up, Z back, in centimetres. Unreal is
+left-handed with X forward, Y right, Z up, also in centimetres. Maya, Blender,
+game engines and capture systems each choose differently again, and may work in
+metres, millimetres or inches. Stream raw numbers between two of them and the
+character lies on its back, faces the wrong way, is mirrored, or is a hundred
+times too large or too small.</p>
+<p>The usual fix is a hand-written conversion in every plugin, which then has to
+be right about axis permutations, sign flips, handedness and units. Open3DStream
+puts that in one tested place.</p>
+</section>
+<section id="how-it-works">
+<h2>How it works<a class="headerlink" href="#how-it-works" title="Link to this heading"></a></h2>
+<p><strong>The sender describes its data and sends it unmodified.</strong> Each packet carries a
+<em>context</em>: which direction X, Y and Z point (left, right, forward, back, up,
+down) and the distance unit. Nothing is converted on the way out, so no
+information is lost and the sender needs no knowledge of its receivers.</p>
+<p><strong>The receiver converts on request.</strong> A receiver names the context it wants, for
+example Unreal’s, and the library works out the axis remapping, sign flips and
+unit scale between the two and applies it as it parses. A receiver that wants
+the data as sent gets exactly that. Different receivers can take the same
+stream in different spaces.</p>
+<p><strong>Handedness is handled.</strong> Converting between right- and left-handed systems
+flips the winding of rotations, which is where hand-rolled conversions usually
+go wrong. Rotations are carried as quaternions, so they are free of
+euler-order ambiguity, and the conversion adjusts them for the handedness
+change.</p>
+<p><strong>Time is annotated, never converted.</strong> Packets carry the sender’s clock,
+timecode, frame rate and drop-frame flag, so a receiver can line data up with
+its own timeline rather than guessing.</p>
+</section>
+<section id="what-is-streamed">
+<h2>What is streamed<a class="headerlink" href="#what-is-streamed" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>Performers (skeletons), rigid bodies and cameras, each as a hierarchy of
+transforms identified by a stable UUID.</p></li>
+<li><p>Named curves, such as blendshape or facial values.</p></li>
+<li><p>After the first full frame only the transforms that changed are sent, using a
+compact FlatBuffers encoding.</p></li>
+<li><p>Transport is nng: pub/sub, pair or pipeline, over TCP, IPC or TLS.</p></li>
+</ul>
+<p>A typical use is capturing in MotionBuilder (or any source that can describe its
+own axes and units) and driving a character live in Unreal through Live Link,
+with no per-application conversion code.</p>
+</section>
+<section id="limits">
+<h2>Limits<a class="headerlink" href="#limits" title="Link to this heading"></a></h2>
+<p>Conversion currently applies to world matrices. Local translation, rotation and
+scale values stay in the sender’s space. Rotations are quaternion-only on the
+wire, so a sender whose source data is euler converts before sending. See the
+project <code class="docutils literal notranslate"><span class="pre">ROADMAP.md</span></code>.</p>
 <div class="toctree-wrapper compound">
 <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="background.html">Background</a></li>
+<li class="toctree-l1"><a class="reference internal" href="gettingstarted.html">Getting Started</a></li>
 <li class="toctree-l1"><a class="reference internal" href="downloads.html">Downloads</a></li>
+<li class="toctree-l1"><a class="reference internal" href="plugins.html">Plugins</a></li>
 <li class="toctree-l1"><a class="reference internal" href="connectors.html">Connector Classes</a></li>
 <li class="toctree-l1"><a class="reference internal" href="model.html">Model</a></li>
 <li class="toctree-l1"><a class="reference internal" href="utilities.html">Utilities</a></li>
@@ -97,6 +156,7 @@ animation for 3d content between devices, applications and locations.</p>
 <li class="toctree-l1"><a class="reference internal" href="license.html">License</a></li>
 </ul>
 </div>
+</section>
 </section>
 <section id="links">
 <h1>Links<a class="headerlink" href="#links" title="Link to this heading"></a></h1>
@@ -133,7 +193,7 @@ animation for 3d content between devices, applications and locations.</p>
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright 2022, Alastair Macleod.</p>
+    <p>&#169; Copyright 2022-2026, Alastair Macleod.</p>
   </div>
 
   Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a

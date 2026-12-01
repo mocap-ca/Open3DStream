@@ -5,7 +5,7 @@ Background
 This project creates a simple and unified way to allow devices and 
 software applications to easily exchange 3d realtime animation data.  Communication
 classes are provided to simplify the setup of network connections and math routines 
-are provided to convert data between representations (euler/quaternion, z-up/y-up)
+are provided to convert data between coordinate spaces and units (z-up/y-up, cm/m)
 
 While theoretically any time sampled or event data that is taken from the real world
 and needs to be transmitted is considered, the focus of this project is on data
@@ -23,7 +23,7 @@ and Virtual Production (Camera Intrinsic/Extrinsic)
 * Define the wire protocol for real-time streaming applications
 * A standard library may be used to achieve this rather than writing a new one
 * Abstract the data from the context providing automatic type conversion and range checking (units, coordinate systems, euler/quaternions)
-* Define an extensible system that so system itself doesn’t need to change in order to add new data types
+* Define an extensible system so the system itself doesn’t need to change in order to add new data types
 * Optimize transmission by sending the schemas or hierarchy separate from the data. This can be sent once at the start, at an interval, on request, or whenever a change is made
 * The per frame message can contain data that alerts the endpoints that the structure has changed (for instance)
 * Send real-time data as a buffer of plain data that can be correlated to the template/schema on the receiving end.
@@ -39,7 +39,7 @@ and Virtual Production (Camera Intrinsic/Extrinsic)
 * Lightweight - bare minimum of dependencies for building
 * Easy to implement and use
 * Platform and transport agnostic
-* Transport options include zeromq and nng
+* Transport is provided by nng (pub/sub, pair, pipeline, request/reply) over TCP, IPC or TLS
 * Transport binary messages
 * Allow encryption of binary messages
 * Define a set of network transports used to send a block of data
